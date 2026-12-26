@@ -1,0 +1,148 @@
+{
+  "categories": [
+    {
+      "id": "pakistani-dramas",
+      "title": "Pakistani Dramas",
+      "sources": [
+        {
+          "name": "HUM TV",
+          "handle": "@HUMTV"
+        },
+        {
+          "name": "Har Pal Geo",
+          "handle": "@HarPalGeo"
+        },
+        {
+          "name": "ARY Digital",
+          "handle": "@ARYDigitalasia"
+        },
+        {
+          "name": "Green Entertainment",
+          "handle": "@GreenEntertainmentTV"
+        },
+        {
+          "name": "Express Entertainment",
+          "handle": "@ExpressEntertainment"
+        }
+      ]
+    },
+    {
+      "id": "movies-tv",
+      "title": "Movies & TV",
+      "sources": [
+        {
+          "name": "Variety Film",
+          "url": "https://variety.com/v/film/feed/"
+        },
+        {
+          "name": "Deadline Film",
+          "url": "https://deadline.com/v/film/feed/"
+        },
+        {
+          "name": "Collider",
+          "url": "https://collider.com/feed/"
+        },
+        {
+          "name": "MovieWeb",
+          "url": "https://movieweb.com/feed/"
+        },
+        {
+          "name": "What's on Netflix",
+          "url": "https://www.whats-on-netflix.com/feed/"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://feeds.feedburner.com/TheHackersNews"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/feed/"
+        },
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/feed/"
+        },
+        {
+          "name": "PortSwigger Research",
+          "url": "https://portswigger.net/research/rss"
+        },
+        {
+          "name": "CISA Advisories",
+          "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+        }
+      ]
+    },
+    {
+      "id": "technology-ai",
+      "title": "Technology & AI",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/feed/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/rss/index.xml"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://feeds.arstechnica.com/arstechnica/index"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/feed/rss"
+        }
+      ]
+    },
+    {
+      "id": "linux-open-source",
+      "title": "Linux & Open Source",
+      "sources": [
+        {
+          "name": "It's FOSS",
+          "url": "https://itsfoss.com/feed/"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/rss.php"
+        },
+        {
+          "name": "GitHub Blog",
+          "url": "https://github.blog/feed/"
+        },
+        {
+          "name": "OMG Ubuntu",
+          "url": "https://www.omgubuntu.co.uk/feed"
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "title": "Gaming",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/rss/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://feeds.feedburner.com/ign/all"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/feed"
+        }
+      ]
+    }
+  ]
+}
