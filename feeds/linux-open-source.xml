@@ -1,2 +1,610 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>BH Media Feeds - Initialising</title><link>https://github.com/</link><description>Run the GitHub Actions workflow to populate this feed.</description></channel></rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>BH Media Feeds - Linux &amp; Open Source</title>
+<link>https://github.com/</link>
+<description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
+<lastBuildDate>Sat, 26 Dec 2026 16:41:43 +0000</lastBuildDate>
+<atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Omarchy&apos;s Easy Install Process On Qualcomm Snapdragon X2 Hardware</title>
+<link>https://www.phoronix.com/review/omarchy-snapdragon-x2</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/omarchy-snapdragon-x2</guid>
+<description>One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, graphics, and sound. Few Snapdragon X laptop vendors have upstreamed their system-specific firmware files to linux-firmware.git. Omarchy Linux has rolled out Snapdragon X laptop support with an interesting approach of bypassing the qcom-firmware-extract process and instead downloading the Windows drivers from the vendor website automatically and then extracting them from there.</description>
+<pubDate>Sat, 26 Dec 2026 09:39:09 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Crypto Improvements For Modern Intel &amp; AMD CPUs</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Crypto</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Crypto</guid>
+<description>The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...</description>
+<pubDate>Sat, 26 Dec 2026 08:16:51 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>8 Open Source Projects That Were Discontinued in 2026</title>
+<link>https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26</link>
+<guid isPermaLink="false">6b2cac20f97c85000198b578</guid>
+<description>From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.</description>
+<pubDate>Sat, 26 Dec 2026 18:30:44 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Mesa&apos;s ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement</title>
+<link>https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</guid>
+<description>ACO, the shader compiler originally started by Valve&apos;s developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors...</description>
+<pubDate>Sat, 26 Dec 2026 06:28:09 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Introduces New Drivers For Logitech &amp; HP HyperX Headsets</title>
+<link>https://www.phoronix.com/news/Linux-7.5-HID</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-HID</guid>
+<description>The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux...</description>
+<pubDate>Sat, 26 Dec 2026 06:15:55 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Merges Driver Override Restrictions, Torvalds: &quot;I&apos;m Just A Monkey On Crack&quot;</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Driver-Core</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Driver-Core</guid>
+<description>Merged this week for Linux 7.5 were new restrictions on using the &quot;driver_override&quot; functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug reports and other noise leading to these new restrictions...</description>
+<pubDate>Sat, 26 Dec 2026 06:00:51 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back</title>
+<link>https://feed.itsfoss.com/link/24361/17577091/slax-comeback</link>
+<guid isPermaLink="false">6b2f4f4af97c8500019975a5</guid>
+<description>Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro&apos;s fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.</description>
+<pubDate>Sat, 26 Dec 2026 12:28:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Sound</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Sound</guid>
+<description>The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026&apos;s AI/LLM activity...</description>
+<pubDate>Fri, 25 Dec 2026 20:38:36 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Google&apos;s GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus</title>
+<link>https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM</guid>
+<description>A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it&apos;s been removed for the next major Mesa release...</description>
+<pubDate>Fri, 25 Dec 2026 15:45:15 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5</title>
+<link>https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5</guid>
+<description>The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection &quot;ESMTP&quot; for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place...</description>
+<pubDate>Fri, 25 Dec 2026 13:35:51 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4&apos;s EXT4 / F2FS / Btrfs / XFS Benchmarks</title>
+<link>https://www.phoronix.com/review/bcachefs-openzfs-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/bcachefs-openzfs-2026</guid>
+<description>Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4&apos;s in-tree EXT4, F2FS, Btrfs, and XFS file-systems.</description>
+<pubDate>Fri, 25 Dec 2026 10:28:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Ruby 4.1 Released With Faster ZJIT, Lower RAM Use &amp; PQC</title>
+<link>https://www.phoronix.com/news/Ruby-4.1-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Ruby-4.1-Released</guid>
+<description>The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year&apos;s Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support...</description>
+<pubDate>Fri, 25 Dec 2026 09:00:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Happy Holidays 2026</title>
+<link>https://www.phoronix.com/news/Happy-Holidays-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Happy-Holidays-2026</guid>
+<description>Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It&apos;s been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...</description>
+<pubDate>Fri, 25 Dec 2026 08:45:01 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Adapts To Intel TDX Modules Growing Too Large</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Intel-TDX</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Intel-TDX</guid>
+<description>The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules...</description>
+<pubDate>Fri, 25 Dec 2026 08:29:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support</title>
+<link>https://www.phoronix.com/news/Linux-7.5-RISC-V</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-RISC-V</guid>
+<description>The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...</description>
+<pubDate>Fri, 25 Dec 2026 08:08:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</title>
+<link>https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026</link>
+<guid isPermaLink="false">6b2ba1aff97c85000198a951</guid>
+<description>What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.</description>
+<pubDate>Fri, 25 Dec 2026 14:42:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>SVT-AV2 v0.1 Tagged As First Official Release</title>
+<link>https://www.phoronix.com/news/SVT-AV2-0.1</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/SVT-AV2-0.1</guid>
+<description>Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...</description>
+<pubDate>Fri, 25 Dec 2026 02:00:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Distrobox 2.0 Released Following Rewrite In Go</title>
+<link>https://www.phoronix.com/news/Distrobox-2.0-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Distrobox-2.0-Released</guid>
+<description>It&apos;s been a while since having any news to report on Distrobox for this software that makes it easy to &quot;use any Linux distribution inside your terminal&quot; but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns</title>
+<link>https://www.phoronix.com/news/LZ4-1.12-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/LZ4-1.12-Released</guid>
+<description>Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...</description>
+<pubDate>Thu, 24 Dec 2026 19:27:39 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 &amp; Older</title>
+<link>https://www.phoronix.com/news/Linux-7.5-x86-mm</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-x86-mm</guid>
+<description>There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...</description>
+<pubDate>Thu, 24 Dec 2026 17:36:25 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>New &quot;Tokamak&quot; Visual Style Shown For KDE Plasma</title>
+<link>https://www.phoronix.com/news/KDE-Tokamak-Design-Style</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/KDE-Tokamak-Design-Style</guid>
+<description>KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community...</description>
+<pubDate>Thu, 24 Dec 2026 15:50:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards</title>
+<link>https://www.phoronix.com/news/Coreboot-26.12-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Coreboot-26.12-Released</guid>
+<description>As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...</description>
+<pubDate>Thu, 24 Dec 2026 15:35:27 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>New ARM/ARM64 CRC Optimizations Merged For Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-CRC</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-CRC</guid>
+<description>The CRC updates merged for Linux 7.5 bring some new ARM and ARM64 performance optimizations...</description>
+<pubDate>Thu, 24 Dec 2026 13:41:19 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>CachyOS Ending 2026 With Some Performance Improvements, Some Regressions</title>
+<link>https://www.phoronix.com/review/cachyos-december-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/cachyos-december-2026</guid>
+<description>Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF optimizations, and other improvements to their distribution&apos;s kernel build. Curious about the performance impact, here is a look at how the CachyOS performance has evolved over the past month.</description>
+<pubDate>Thu, 24 Dec 2026 10:18:15 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Rust 1.101 Released With Per-Function Configurable Optimizations</title>
+<link>https://www.phoronix.com/news/Rust-1.101</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Rust-1.101</guid>
+<description>Rust 1.01 arrived this Christmas Eve as the new stable release for this popular system programming language. Exciting with Rust 1.101 is introducing per-function configurable optimizations...</description>
+<pubDate>Thu, 24 Dec 2026 09:25:48 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>AMD Explores Upstreaming HIPIFY Into LLVM</title>
+<link>https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC</guid>
+<description>HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...</description>
+<pubDate>Thu, 24 Dec 2026 09:11:22 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Lands Improvement For File Deduplication Tools</title>
+<link>https://www.phoronix.com/news/Linux-7.5-File-Dedupe</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-File-Dedupe</guid>
+<description>Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...</description>
+<pubDate>Thu, 24 Dec 2026 08:50:36 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel</title>
+<link>https://www.phoronix.com/news/Mediated-vGPU-Driver-No</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Mediated-vGPU-Driver-No</guid>
+<description>Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This &quot;VGSP&quot; driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single NVIDIA Turing and later GPU with unmodified guest drivers. Hopes for this kernel driver going upstream were quickly shot down...</description>
+<pubDate>Thu, 24 Dec 2026 08:03:59 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff</title>
+<link>https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52</link>
+<guid isPermaLink="false">6b2b7a26f97c85000198a80c</guid>
+<description>Merry Christmas. We have a little gift for you to celebrate the holiday season.</description>
+<pubDate>Thu, 24 Dec 2026 17:38:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic</title>
+<link>https://www.phoronix.com/news/Linux-7.5-SPI</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-SPI</guid>
+<description>In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...</description>
+<pubDate>Thu, 24 Dec 2026 06:12:57 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Mold 3.1 High Speed Linker Now Supports macOS &amp; Windows With Very Fast Results</title>
+<link>https://www.phoronix.com/news/Mold-3.1-Linker</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Mold-3.1-Linker</guid>
+<description>The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...</description>
+<pubDate>Thu, 24 Dec 2026 05:59:11 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Power Supply Code Introduces Liquid Detection</title>
+<link>https://www.phoronix.com/news/Linux-Power-Liquid-Detection</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-Power-Liquid-Detection</guid>
+<description>It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn&apos;t had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...</description>
+<pubDate>Thu, 24 Dec 2026 05:51:01 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>This Open Source Android Auto Alternative Ditches Google, Except for One Certificate</title>
+<link>https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative</link>
+<guid isPermaLink="false">6b2b4eb8f97c85000198a6d3</guid>
+<description>AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google&apos;s own app.</description>
+<pubDate>Thu, 24 Dec 2026 14:22:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win</title>
+<link>https://feed.itsfoss.com/link/24361/17576347/holiday-hackathons-2026</link>
+<guid isPermaLink="false">6b2b7fe0f97c85000198a82b</guid>
+<description>Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here&apos;s what you can win by building something over the holidays.</description>
+<pubDate>Thu, 24 Dec 2026 10:59:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 &amp; Qualcomm Maili</title>
+<link>https://www.phoronix.com/news/Linux-7.5-SoC</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-SoC</guid>
+<description>Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...</description>
+<pubDate>Wed, 23 Dec 2026 20:43:22 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Firefox crashes on launch in Ubuntu 26.10 after kernel update</title>
+<link>https://www.omgubuntu.co.uk/2026/12/firefox-crash-on-launch-ubuntu</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=348048</guid>
+<description>Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel update. All three are said to work fine if booting into an earlier kernel update, e.g., 7.3.0-15-generic. The crashes appear to be caused the kernel update, with a fatal error in glibc’s address-resolution code mentioned in code output when trying to run Firefox from the terminal. It’s not clear how many people are impacted, or whether […] You&apos;re reading Firefox crashes on launch in Ubuntu 26.10 after kernel update , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Thu, 24 Dec 2026 01:09:11 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>GNU Coreutils 9.13 Released With Some Nice Performance Improvements</title>
+<link>https://www.phoronix.com/news/GNU-Coreutils-9.13</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/GNU-Coreutils-9.13</guid>
+<description>GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...</description>
+<pubDate>Wed, 23 Dec 2026 18:40:08 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Non-MM</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Non-MM</guid>
+<description>The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...</description>
+<pubDate>Wed, 23 Dec 2026 17:02:48 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful</title>
+<link>https://www.phoronix.com/review/apple-m6-mac-mini-linux</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/apple-m6-mac-mini-linux</guid>
+<description>Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remains their latest generation currently supported by that prominent Apple Silicon Linux distribution) and just days ago covering Apple M4 support being brought up on Gravity Linux, I was not at all expecting to see Linux running rather fluidly on the Apple M6 class hardware in 2026.</description>
+<pubDate>Wed, 23 Dec 2026 14:12:07 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Local AI Weekly #15: Frontier AI Gets a Guest List</title>
+<link>https://feed.itsfoss.com/link/24361/17575607/local-ai-weekly-15</link>
+<guid isPermaLink="false">6b2bea04f97c85000198aa7c</guid>
+<description>Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.</description>
+<pubDate>Wed, 23 Dec 2026 21:37:32 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027</title>
+<link>https://feed.itsfoss.com/link/24361/17575557/best-foss-android-apps-2026-27</link>
+<guid isPermaLink="false">6b2901e2ded51a00019a7ff3</guid>
+<description>Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.</description>
+<pubDate>Wed, 23 Dec 2026 19:18:36 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux Foundation&apos;s Year-End Sale Gives You Up to 75% Off Certification Bundles</title>
+<link>https://feed.itsfoss.com/link/24361/17575444/lf-holiday-deals-26</link>
+<guid isPermaLink="false">6b2b6181f97c85000198a6f8</guid>
+<description>Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS. Offer ends December 31. So hurry up.</description>
+<pubDate>Wed, 23 Dec 2026 14:16:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Eolie web browser is back from the dead – thanks to AI</title>
+<link>https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347984</guid>
+<description>Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync, but it wasn’t packaged in Ubuntu (though it had a PPA). Plus, its last official update was in 2021. Fast forward 5 years and Eolie is back, albeit unofficially, thanks to the magic of (cue ominous sparkle sound effect) AI/LLMs. Eolie Revival Though Eolie Revival is based on the browser’s original codebase, the original creator is not involved. […] You&apos;re reading Eolie web browser is back from the dead – thanks to AI , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 23 Dec 2026 03:29:14 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Geary mail client is back from the dead – no AI involved</title>
+<link>https://www.omgubuntu.co.uk/2026/12/geary-51-update-back-from-the-dead</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347956</guid>
+<description>Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing cryptographic keys and certificates. Email recipients are now shown in the Sent folder’s conversation list, checks a mail server’s reply to see which email encoding methods it supports and fixes various bugs, including height calculations when font scaling is set. Geary 51.0 still uses GTK3 and still has its fixed-width sidebar. Still, the update […] You&apos;re reading Geary mail client is back from the dead – no AI involved , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Tue, 22 Dec 2026 21:32:14 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>What if your data analytics agent can learn in between requests?</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+<guid isPermaLink="false">https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
+<description>This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .</description>
+<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>KDE Joins the &quot;Own Your Phone&quot; Movement in the EU</title>
+<link>https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative</link>
+<guid isPermaLink="false">6b2a16faded51a00019a82bc</guid>
+<description>Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.</description>
+<pubDate>Tue, 22 Dec 2026 18:01:43 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>LibreOffice Says It&apos;s Still Open Source After &quot;Free of Charge&quot; Wording Sparks Freeware Fears</title>
+<link>https://feed.itsfoss.com/link/24361/17574827/document-foundation-statutes-update</link>
+<guid isPermaLink="false">6b28b62a24dde30001c72d47</guid>
+<description>LibreOffice is staying open source, The Document Foundation says, after new &quot;free of charge&quot; wording raised freeware fears. Two of its own board members voted against the change.</description>
+<pubDate>Tue, 22 Dec 2026 11:40:30 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more</title>
+<link>https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347806</guid>
+<description>The Linux 7.4 kernel has been released following a record-breaking development cycle, including in the number of first-time contributors (many likely buddied up with an AI tool). Linux 7.4 is a sizeable update. It expands the capabilities of alternative CPU schedulers, improves VM performance through host CPU management and makes verification of complex BPF programs more efficient. Plus, a lot more that’s tangible to users. Normally, I do a deep-dive on what’s new in each kernel, pulling out what will be of most interest to desktop users. As it’s Christmas week, and I’ve been ill for much of December – […] You&apos;re reading Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Mon, 21 Dec 2026 23:29:28 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Highlights from Git 2.98</title>
+<link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+<guid isPermaLink="false">https://github.blog/highlights-from-git-2-98</guid>
+<description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .</description>
+<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>These are the Copilot skills GitHub employees use every day</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
+<guid isPermaLink="false">https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day</guid>
+<description>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .</description>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Could This be the Future of KDE Plasma Desktop?</title>
+<link>https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments</link>
+<guid isPermaLink="false">6b28d529ded51a00019a7ef2</guid>
+<description>There is this new project that is reimagning KDE Plasma and giving it a glassy look.</description>
+<pubDate>Mon, 21 Dec 2026 18:27:57 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default</title>
+<link>https://feed.itsfoss.com/link/24361/17573866/linux-kernel-7-4-release</link>
+<guid isPermaLink="false">6b0d436f82845000011d75fa</guid>
+<description>Valve&apos;s Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT.</description>
+<pubDate>Mon, 21 Dec 2026 09:21:24 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>HandBrake update adds 11 new audio filters, Intel VP9 encoder</title>
+<link>https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347801</guid>
+<description>HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser. It also ships a pair of new video filters: a BM3D denoiser and a deband filter. GPU encoders for NVIDIA Blackwell GPUs (10-bit h.264 NVENC) and Intel (QSV VP9) are provided in HandBrake 1.12.0, which also introduces experimental AMD VCN hardware decoding. Beyond that, v1.12 ships a lot of bug fixes and quality-of-life tweaks, including a few for Linux. A bug […] You&apos;re reading HandBrake update adds 11 new audio filters, Intel VP9 encoder , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Sun, 20 Dec 2026 22:38:21 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Radxa X5 – new version of a cheap Intel-based Raspberry Pi rival</title>
+<link>https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347777</guid>
+<description>The $60 price tag was one of the more tempting things about the Radxa X4, an Intel-powered analog to the Raspberry Pi – but will the new Radxa X5 upgrade match it? In this economy, that’s unlikely – pricing is yet to be announced. But the purpose of single-board computers is multifaceted. They’re designed to be used in places and to power things regular computers can’t – here, having an Intel chip in a Pi-like form factor is the core USP. And on paper at least, the X5 features a number of upgrades that make it a refined successor for […] You&apos;re reading Radxa X5 – new version of a cheap Intel-based Raspberry Pi rival , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Sun, 20 Dec 2026 20:38:45 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way</title>
+<link>https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub</link>
+<guid isPermaLink="false">6b196096aa07ef00014bb717</guid>
+<description>Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.</description>
+<pubDate>Sun, 20 Dec 2026 11:39:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced</title>
+<link>https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap</link>
+<guid isPermaLink="false">6b24d1ce94def10001a0e7b8</guid>
+<description>Session&apos;s core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger&apos;s funding ran short. The app stays free, but its SESH token is set to become FOLD.</description>
+<pubDate>Sat, 19 Dec 2026 18:42:26 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Ubuntu 27.04 Snapshot 2 released for testing</title>
+<link>https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347751</guid>
+<description>Development of Ubuntu 27.04 continues as a second monthly snapshot is made available for download. Canonical’s Utkarsh Gupta cautions (as always) that monthly snapshot images are not production ready nor should they be considered anything more than ‘throwaway artefacts’. The point of them is the same when they were introduced in 2025: to help Canonical test and iterate on a new build system that involves more automation and less human involvement. In almost all cases, anyone who is looking to test the upcoming release should instead download the most recent daily build image as it’ll be newer than a snapshot […] You&apos;re reading Ubuntu 27.04 Snapshot 2 released for testing , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Fri, 18 Dec 2026 22:21:00 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Adding custom CodeQL queries to Code Scanning</title>
+<link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+<guid isPermaLink="false">https://github.blog/adding-custom-codeql-queries-to-code-scanning</guid>
+<description>Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .</description>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Linux Mint 27 released, this is what’s new</title>
+<link>https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347674</guid>
+<description>Linux Mint 27 &apos;Adrien&apos; is out, based on Ubuntu 26.04 LTS. It brings new desktop apps, Wayland support on the Cinnamon desktop session and more. You&apos;re reading Linux Mint 27 released, this is what’s new , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Fri, 18 Dec 2026 15:33:27 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+<guid isPermaLink="false">https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
+<description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .</description>
+<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Zorin OS donates over $10k to GNOME and 14 other projects</title>
+<link>https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347655</guid>
+<description>&apos;Tis the season for giving, and Zorin OS has announced it&apos;s giving over $10,000 to 15 FOSS projects, most of which make software the distro uses or ships. You&apos;re reading Zorin OS donates over $10k to GNOME and 14 other projects , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>How to use evals to make GitHub Copilot more effective</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
+<guid isPermaLink="false">https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective</guid>
+<description>This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .</description>
+<pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Polo, a Wayland compositor for MATE, moves to the official GitHub</title>
+<link>https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347623</guid>
+<description>Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella. Created by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises to force things to semi-work through compositors like Wayfire et al. This week, the Polo source code moved from the developer’s personal GitHub to the official MATE GitHub. It now sits alongside the GPL 2.0 licensed repos of other core MATE desktop component. Since I first covered it, Polo has gained more features as it […] You&apos;re reading Polo, a Wayland compositor for MATE, moves to the official GitHub , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 16 Dec 2026 17:16:41 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>VirtualBox has a new release, but does it have a future?</title>
+<link>https://www.omgubuntu.co.uk/2026/12/virtualbox-7-2-24-future-in-doubt</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347544</guid>
+<description>Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 is billed only as a ‘maintenance release with security-related fixes’. No specifics are linked to or listed in the official changelog. A welcome sign of life? The arrival arrived the same time as reports that Oracle has laid off key members of the VirtualBox development team and has seen a dramatic slowdown in code commits on the project’s GitHub repository. As Phoronix reported this week, citing an insider tip: “[A] number VirtualBox developers are no longer employed by Oracle, ending […] You&apos;re reading VirtualBox has a new release, but does it have a future? , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 16 Dec 2026 00:01:56 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Firefox makes it easier to switch to DEB from Snap on Ubuntu</title>
+<link>https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347509</guid>
+<description>Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap. The script is fetched via the command line using curl and runs on all major Linux distributions. It detects which package is the most suitable – APT or RPM repository, Flatpak, Snap or binary build – and can set up and install it in a few key presses. It also lets users install different versions, i.e., beta, nightly or developer builds (the latter not available on the Snap Store) if they want it. To […] You&apos;re reading Firefox makes it easier to switch to DEB from Snap on Ubuntu , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Tue, 15 Dec 2026 16:32:45 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+<guid isPermaLink="false">https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</guid>
+<description>In a new analysis with Microsoft&apos;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .</description>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Ubuntu Studio’s lead quit – and took the website offline</title>
+<link>https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347450</guid>
+<description>The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out. Erich Eickmeyer left because of a ‘disagreement about code of conduct enforcement’, per Merlijn Sebrecht of the Ubuntu Community Council. While flavour leads do move on, sudden departures are rare. There’s usually forewarning and an orderly handover to a new team, including access to development accounts, domain names and social media profiles. Alas, that hasn’t happen here. Ubuntu Studio’s out-going lead instead took the website offline, a move Sebrechts branded as ‘irresponsible to the […] You&apos;re reading Ubuntu Studio’s lead quit – and took the website offline , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Sun, 13 Dec 2026 17:30:56 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>A Linux to-do app that syncs with Google Tasks (if you want to)</title>
+<link>https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347347</guid>
+<description>GTasks is a GNOME app that puts your Google Tasks in a native desktop window, and it can keep local lists too if there are things you&apos;d rather not sync. You&apos;re reading A Linux to-do app that syncs with Google Tasks (if you want to) , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Sun, 13 Dec 2026 02:08:06 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>LibreOffice keeps breaking download and donation records</title>
+<link>https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347370</guid>
+<description>Downloads and donations have seen record growth for LibreOffice, despite an increase in rival office suites. LibreOffice was downloaded close to 6 million times in November 2026, and the project received more than 22,000 donations – record numbers according to The Document Foundation (TDF), the non-profit that steers the suite’s development. ONLYOFFICE and Nextcloud’s Euro-Office (ONLYOFFICE with a false moustache and an EU lanyard) continue to make waves. And there’s a writhing clump of vibe-coded Microsoft Office clones, each splitting open to birth another before anyone’s had chance to use it. And late November saw Amazon launch an AI-infused online […] You&apos;re reading LibreOffice keeps breaking download and donation records , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Fri, 11 Dec 2026 17:27:48 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Ubuntu may swap GNOME Initial Setup for its own tool</title>
+<link>https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347285</guid>
+<description>Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an existing system). Presently, this screen does little more than offer Ubuntu Pro, surface a few optional toggles and link to the release notes. But could it do more? Canonical developers are working on an improved Flutter-based replacement for GNOME Initial Setup. It’s early days, not finished and not […] You&apos;re reading Ubuntu may swap GNOME Initial Setup for its own tool , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Thu, 10 Dec 2026 23:13:49 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Update on the May 2026 GitHub security incident</title>
+<link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+<guid isPermaLink="false">https://github.blog/update-on-the-may-2026-github-security-incident</guid>
+<description>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .</description>
+<pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>GitHub availability report: November 2026</title>
+<link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+<guid isPermaLink="false">https://github.blog/github-availability-report-november-2026</guid>
+<description>In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .</description>
+<pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Creative coding from algoraves to quantum computing</title>
+<link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</link>
+<guid isPermaLink="false">https://github.blog/podcast-from-algoraves-to-quantum-computing</guid>
+<description>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .</description>
+<pubDate>Wed, 09 Dec 2026 18:29:37 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Zorin OS 18.2 released with new default browser</title>
+<link>https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347035</guid>
+<description>A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install. Zorin OS 18.2 is based on Ubuntu 24.04 LTS, which is supported until 2029 with critical and high-impact security and software updates from Canonical. Zorin OS is popular with users who switch to Linux from Windows. This update expands the accommodations the distro makes. The distro’s Windows App database has expanded, now equipped to recognise more than 430 Windows apps – up from 230 in Zorin OS 18.1 – that users may try to […] You&apos;re reading Zorin OS 18.2 released with new default browser , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>How to upgrade to Ubuntu 26.10 from 26.04</title>
+<link>https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=342284</guid>
+<description>Upgrades from Ubuntu 26.04 LTS to Ubuntu 26.10 are now live, but don’t wait for your system to tell you about it because it won’t. By default, Ubuntu’s long-term support (LTS) releases only check for and notify you about new LTS releases. The next one of those isn’t out until April 2018, so that’ll be quite the wait. Instead, you’ll need to manually opt in. This command does that: sudo sed -i &apos;s/^Prompt=lts$/Prompt=normal/&apos; /etc/update-manager/release-upgrades Why is this needed? Ubuntu 26.10 is an interim release and receives just 9 months of support (with a direct upgrade to 27.04 after 6 months). […] You&apos;re reading How to upgrade to Ubuntu 26.10 from 26.04 , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 09 Dec 2026 16:00:49 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+</channel>
+</rss>

@@ -1,2 +1,810 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>BH Media Feeds - Initialising</title><link>https://github.com/</link><description>Run the GitHub Actions workflow to populate this feed.</description></channel></rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>BH Media Feeds - Cybersecurity</title>
+<link>https://github.com/</link>
+<description>Notifications curated by BH Media Feeds: Cybersecurity</description>
+<lastBuildDate>Sat, 26 Dec 2026 16:41:39 +0000</lastBuildDate>
+<atom:link href="feeds/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
+<link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</guid>
+<description>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]</description>
+<pubDate>Sat, 26 Dec 2026 10:32:34 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
+<link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</guid>
+<description>Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]</description>
+<pubDate>Sat, 26 Dec 2026 09:31:40 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+<link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</guid>
+<description>Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a &quot;limited number&quot; of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led</description>
+<pubDate>Sat, 26 Dec 2026 14:17:44 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+<link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</guid>
+<description>Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer&apos;s checkout page from November 10 until December 24, 2026. In a statement shared with Australia&apos;s public broadcaster, a</description>
+<pubDate>Sat, 26 Dec 2026 12:16:11 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
+<link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</guid>
+<description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance</description>
+<pubDate>Sat, 26 Dec 2026 03:40:54 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+<link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
+<description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&apos;s network as attack infrastructure to target WordPress websites. &quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,&quot; Censys researchers Andrew Northern and</description>
+<pubDate>Fri, 25 Dec 2026 23:58:52 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
+<description>Attackers exploited a bug in Coinbase&apos;s deposit processing today to steal the cryptocurrency exchange&apos;s own money, the company said. It called the loss &quot;a small amount&quot; of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. &quot;Earlier this morning we detected a deposit processing bug that was exploited</description>
+<pubDate>Fri, 25 Dec 2026 22:49:21 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+<link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
+<description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool&apos;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual</description>
+<pubDate>Fri, 25 Dec 2026 21:23:47 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
+<link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</guid>
+<description>Google security researchers discovered a backdoor planted a year ago in Debian&apos;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]</description>
+<pubDate>Fri, 25 Dec 2026 10:21:32 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
+<link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</guid>
+<description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. &quot;It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA</description>
+<pubDate>Fri, 25 Dec 2026 15:31:01 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+<link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
+<description>An nginx server that rejected a client&apos;s certificate accepted the same client&apos;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</description>
+<pubDate>Fri, 25 Dec 2026 14:45:38 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+<link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
+<description>A certificate flaw in iOS let a nearby attacker pose as an iPhone&apos;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the</description>
+<pubDate>Fri, 25 Dec 2026 12:23:34 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
+<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
+<description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&apos;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&apos;s marketplace signing key, researchers found, hours after that key and other CI</description>
+<pubDate>Fri, 25 Dec 2026 11:39:38 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
+<description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&apos;s anacron that&apos;s capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job</description>
+<pubDate>Fri, 25 Dec 2026 11:16:28 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Singapore healthcare data breach impacts 1.1 million people</title>
+<link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</guid>
+<description>Singapore&apos;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&apos;s health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
+<pubDate>Thu, 24 Dec 2026 15:35:45 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
+<link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</guid>
+<description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic&apos;s security research lab about</description>
+<pubDate>Thu, 24 Dec 2026 21:32:30 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
+<link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</guid>
+<description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&apos;s part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility</description>
+<pubDate>Thu, 24 Dec 2026 19:39:37 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+<link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</guid>
+<description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom&apos;s confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the</description>
+<pubDate>Thu, 24 Dec 2026 19:36:20 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+<link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</guid>
+<description>KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</description>
+<pubDate>Thu, 24 Dec 2026 09:00:43 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
+<description>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
+<pubDate>Thu, 24 Dec 2026 08:02:50 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</guid>
+<description>Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]</description>
+<pubDate>Thu, 24 Dec 2026 05:50:25 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>MongoDB warns of critical flaw enabling admin password resets</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</guid>
+<description>MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]</description>
+<pubDate>Thu, 24 Dec 2026 04:49:51 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+<link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</guid>
+<description>Cybersecurity researchers have disclosed details of a coordinated campaign that&apos;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for</description>
+<pubDate>Thu, 24 Dec 2026 14:54:19 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
+<link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</guid>
+<description>Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.</description>
+<pubDate>Thu, 24 Dec 2026 14:54:16 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+<link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</guid>
+<description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</description>
+<pubDate>Thu, 24 Dec 2026 12:02:03 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
+<pubDate>Thu, 24 Dec 2026 11:18:28 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Casio says Yotpo breach exposed 1.35 million customer records</title>
+<link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
+<description>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
+<pubDate>Wed, 23 Dec 2026 15:56:29 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Australian agencies pause online services over holidays to thwart hackers</title>
+<link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
+<description>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
+<pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+<link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
+<description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
+<pubDate>Thu, 24 Dec 2026 01:06:16 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>W3C resets all account passwords after hackers breach its systems</title>
+<link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
+<description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
+<pubDate>Wed, 23 Dec 2026 13:33:14 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
+<link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</guid>
+<description>Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert&apos;s checkout page. [...]</description>
+<pubDate>Wed, 23 Dec 2026 12:40:49 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
+<link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
+<description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. &quot;Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account</description>
+<pubDate>Wed, 23 Dec 2026 22:20:51 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
+<link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</guid>
+<description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console&apos;s most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is</description>
+<pubDate>Wed, 23 Dec 2026 21:39:00 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</title>
+<link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</guid>
+<description>Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and &quot;could be used to execute arbitrary code as the Grafana process,&quot; the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on</description>
+<pubDate>Wed, 23 Dec 2026 21:13:25 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
+<link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</guid>
+<description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm&apos;s Lair, MyRealGames, Ziperto,</description>
+<pubDate>Wed, 23 Dec 2026 20:59:06 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
+<description>Eclypsium&apos;s December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]</description>
+<pubDate>Wed, 23 Dec 2026 10:00:10 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Game marketplace itch.io discloses data breach affecting early users</title>
+<link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</guid>
+<description>Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]</description>
+<pubDate>Wed, 23 Dec 2026 08:54:39 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</title>
+<link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</guid>
+<description>A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or</description>
+<pubDate>Wed, 23 Dec 2026 18:26:04 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
+<link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</guid>
+<description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released</description>
+<pubDate>Wed, 23 Dec 2026 17:46:48 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</title>
+<link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</guid>
+<description>Credentials exposed in last week&apos;s breach of Redis&apos;s development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
+<pubDate>Wed, 23 Dec 2026 17:39:21 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/26007</guid>
+<description>CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability manage</description>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Why Helpdesk Verification Has to Work Both Ways</title>
+<link>https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</guid>
+<description>A Teams message arrives from &quot;IT Service Desk.&quot; Teams marks the sender as external, but the request sounds routine. There&apos;s a problem with the employee&apos;s mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it&apos;s the kind of request that can catch even a careful</description>
+<pubDate>Wed, 23 Dec 2026 17:13:04 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</title>
+<link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
+<description>A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (&quot;khaleejtimes[.]com&quot;), one of the Gulf&apos;s largest English-language newspapers and digital news outlets. &quot;Add the ten media brands reached by November&apos;s Optimizely supply-chain attack,</description>
+<pubDate>Wed, 23 Dec 2026 17:11:17 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Financial services giant Voya discloses data breach affecting advisors</title>
+<link>https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</guid>
+<description>American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]</description>
+<pubDate>Wed, 23 Dec 2026 05:40:05 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</title>
+<link>https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</guid>
+<description>The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a</description>
+<pubDate>Wed, 23 Dec 2026 15:30:46 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
+<link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</guid>
+<description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted</description>
+<pubDate>Wed, 23 Dec 2026 13:51:46 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+<link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
+<description>Attackers who gained access to customers&apos; Microsoft environments using credentials stolen from Ivanti&apos;s cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
+<pubDate>Wed, 23 Dec 2026 13:36:55 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
+<link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</guid>
+<description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or</description>
+<pubDate>Tue, 22 Dec 2026 23:12:41 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
+<link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</guid>
+<description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that&apos;s used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure</description>
+<pubDate>Tue, 22 Dec 2026 23:01:20 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+<link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
+<description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&apos;s open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&apos;s own release</description>
+<pubDate>Tue, 22 Dec 2026 20:23:38 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>XSS golfing with AI</title>
+<link>https://portswigger.net/research/xss-golfing-with-ai</link>
+<guid isPermaLink="false">xss-golfing-with-ai</guid>
+<description>In this post, I&apos;ll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We&apos;ll start with a 127 character vector</description>
+<pubDate>Tue, 22 Dec 2026 13:55:03 +0000</pubDate>
+<source>PortSwigger Research</source>
+</item>
+<item>
+<title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
+<link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</guid>
+<description>Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. &quot;Like previous models, Opus 5.6 and Sonnet 5.6</description>
+<pubDate>Tue, 22 Dec 2026 17:31:04 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Tophant&apos;s MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
+<link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</guid>
+<description>Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.</description>
+<pubDate>Tue, 22 Dec 2026 17:30:00 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/26002</guid>
+<description>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Cata</description>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access</title>
+<link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</guid>
+<description>OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router&apos;s web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard</description>
+<pubDate>Tue, 22 Dec 2026 14:21:20 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
+<link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</guid>
+<description>The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two</description>
+<pubDate>Tue, 22 Dec 2026 13:03:08 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
+<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
+<description>Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting</description>
+<pubDate>Tue, 22 Dec 2026 08:09:40 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
+<link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
+<description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&apos;s service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. &quot;The activity involved unauthorized access and use of application credentials used to access</description>
+<pubDate>Tue, 22 Dec 2026 07:58:11 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
+<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
+<description>Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of &quot;unauthorized abuse&quot; of customer application secrets. &quot;As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,&quot; Click said in an alert. &quot;We are treating this matter as a high priority and are working</description>
+<pubDate>Tue, 22 Dec 2026 07:56:28 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+<link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+<guid isPermaLink="false">https://krebsonsecurity.com/?p=74848</guid>
+<description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.</description>
+<pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
+<source>Krebs on Security</source>
+</item>
+<item>
+<title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
+<link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</guid>
+<description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in</description>
+<pubDate>Tue, 22 Dec 2026 00:23:31 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
+<link>https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</guid>
+<description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group&apos;s own former members. They named the targets for the first time at the suspect&apos;s first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at</description>
+<pubDate>Tue, 22 Dec 2026 00:03:29 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
+<link>https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</guid>
+<description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone&apos;s owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break</description>
+<pubDate>Mon, 21 Dec 2026 23:39:44 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
+<link>https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</guid>
+<description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group&apos;s victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The</description>
+<pubDate>Mon, 21 Dec 2026 23:26:57 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
+<link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
+<description>Somewhere in an old database, a security bug survived for 24 years. That&apos;s a long time for something nobody wants to find. And now that it&apos;s public, people are already poking at it. The newer stuff isn&apos;t much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner</description>
+<pubDate>Mon, 21 Dec 2026 20:40:41 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
+<link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
+<description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site&apos;s rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is</description>
+<pubDate>Mon, 21 Dec 2026 17:59:54 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
+<link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</guid>
+<description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI&apos;s test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
+<pubDate>Mon, 21 Dec 2026 17:51:36 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps</title>
+<link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</guid>
+<description>Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating</description>
+<pubDate>Mon, 21 Dec 2026 17:00:25 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Your Post-Quantum Migration Needs Five Deadlines</title>
+<link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</guid>
+<description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and</description>
+<pubDate>Mon, 21 Dec 2026 17:00:00 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/25999</guid>
+<description>CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total contro</description>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>What damage can you do with response header injection?</title>
+<link>https://portswigger.net/research/response-header-injection</link>
+<guid isPermaLink="false">response-header-injection</guid>
+<description>A response header injection is often written off as a low-impact bug. In this post I&apos;ll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant</description>
+<pubDate>Thu, 17 Dec 2026 13:56:31 +0000</pubDate>
+<source>PortSwigger Research</source>
+</item>
+<item>
+<title>Inductive Automation Ignition</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
+<guid isPermaLink="false">/node/25976</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account&apos;s permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway &gt;=8.3.0|&lt;=8.3.10 Product Status: known_affected, known_not_affected Remediations Vendor fix Inductive Automation has fixed this vulnerability in Ignition 8.3.11 and recommends that users upgrade to 8.3.11 or later. For more information, see the Inductive Automation Trust Center. https://security.inductiveautomation.com/ Additional Metrics Relevant CWE: CWE-863 Incorrect Authorization CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Lantronix Inc. EDS5000</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</link>
+<guid isPermaLink="false">/node/25978</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access (&apos;Link Following&apos;) Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-147700 The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from network requests and uses them to create files under /var/run/. The service runs with root privileges and does not validate existing symbolic links before writing to files. Consequently, a remote unauthenticated attacker could exploit a pre-existing symbolic link to create or overwrite files with attacker-controlled content, potentially affecting files targeted through symbolic links. This results in an unauthenticated root-privileged file write vulnerability in the Lantronix EDS5000. Read More 1 Affected Product Lantronix Inc. EDS5000 Device Server Firmware &lt;2.3.0.1R1 Product Status: known_affected Remediations Vendor fix Lantronix has provided a fix and recommends use</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>DPS Telecom NetGuardian832-G5</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link>
+<guid isPermaLink="false">/node/25975</guid>
+<description>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Write, Missing Authentication for Critical Function, Integer Overflow or Wraparound, Cleartext Transmission of Sensitive Information, Out-of-bounds Read, Use of a Broken or Risky Cryptographic Algorithm, Use of Hard-coded Cryptographic Key, Allocation of Resources Without Limits or Throttling, Improper Verification of Cryptographic Signature Background Critical Infrastructure Sectors: Communications, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing. An unauthenticated remote attacker could send crafted SSH traffic to corrupt stack memory, potentially causing a denial of service or altering pr</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Crebri Technologies ERP</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link>
+<guid isPermaLink="false">/node/25972</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts. Read More 1 Affected Product Crebri Technologies ERP vers:all/* Product Status: known_affected Remediations No fix planned Crebri Technologies has not responded to requests to work with CISA to mitigate this vulnerability. Users of affected versions of ERP are invited to contact Crebri Technologies customer support for additional information. Additional Metrics Relevant CWE: CWE-640 Weak Password Recovery Mechanism for Forgotten Password CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Abdullah Alannaz reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Tenda Technology Co. HG15</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link>
+<guid isPermaLink="false">/node/25980</guid>
+<description>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device. Read More 1 Affected Product Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 Product Status: known_affected Remediations None available Tenda did not respond to CISA&apos;s request for coordination. Users are encouraged to reach out to Tenda for support. Support contact information can be found at https://www.tendacn.com/support/office. Additional Metrics Releva</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/25986</guid>
+<description>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that </description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Tozed Kangwei ZLT X300 5G CPE Router</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link>
+<guid isPermaLink="false">/node/25981</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command (&apos;OS Command Injection&apos;) Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-147761 The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability in the TR-069/CWMP client daemon. A specified parameter is passed unsanitized, which constructs a shell command. An attacker operating a rogue LTE base station using SDR hardware can impersonate the carrier&apos;s Auto Configuration Server (ACS) and inject arbitrary shell commands. Read More 1 Affected Product Tozed Kangwei ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 Product Status: known_affected Remediations None available Tozed has not responded to CISA&apos;s request for coordination. Affected users are encouraged to reach out to Tozed Kangwei directly for support. Additional Metrics Relevant CWE: CWE-78 Improper Neutralization of Special Elements used in an OS Command (&apos;OS Command Injection&apos;) CVSS Version Base Score Base Severity Vector String 3.1 8.8 HIG</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Tycon Systems TPDIN-SC48-20</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
+<guid isPermaLink="false">/node/25982</guid>
+<description>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk. Read More 1 Affected Product Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 Pr</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>OFFIS DCMTK</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</link>
+<guid isPermaLink="false">/node/25973</guid>
+<description>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memory consumption over time. Read More 2 Affected Products OFFIS DCMTK Toolkit &lt;3.6.9 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. OFFIS DCMTK Toolkit &lt;3.7.1 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-125 Out-of</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>LPD-MAX LPD-503</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</link>
+<guid isPermaLink="false">/node/25977</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device&apos;s network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify the device&apos;s network and Modbus configuration through unprotected web-based interfaces. Read More 1 Affected Product LPD-MAX LPD-503 vers:all/* Product Status: known_affected Remediations None available LPD-MAX has not responded to requests to work with CISA to mitigate this vulnerability. Users of affected versions of LPD-503 are invited to contact LPD-MAX customer support for additional information. Additional Metrics Relevant CWE: CWE-749 Exposed Dangerous Method or Function CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Souvik Kandar reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimi</description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Netis Systems MW5360</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</link>
+<guid isPermaLink="false">/node/25979</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity. Read More 1 Affected Product Netis Systems MW5360 Router &lt;=V1.0.1.7563 Product Status: known_affected Remediations None available Netis Systems did not respond to CISA&apos;s request for coordination. Users are encouraged to reach out to Netis Systems for support. Additional Metrics Relevant CWE: CWE-912 Hidden Functionality CVSS Version Base Score Base Severity Vector String 3.1 10 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:L View CVE Details Acknowledgments Leandro Kogan reported this vulnerability to CISA Recommended Practices CISA recommends </description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Oxford Instruments Imaris Viewer</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link>
+<guid isPermaLink="false">/node/25974</guid>
+<description>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer &lt;=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security </description>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/25971</guid>
+<description>CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD Improper Authentication Vulnerability CVE-2024-38474 Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability CVE-2025-4123 Grafana Cross-Site Scripting and Open Redirect Vulnerability CVE-2025-4388 Liferay Portal and DXP Cross-Site Scripting Vulnerability CVE-2025-4576 Liferay Portal and DXP Cross-Site Scripting Vulnerability CVE-2025-29927 Vercel Next.js Improper Authorization Vulnerability CVE-2025-46337 ADOdb SQL Injection Vulnerability CVE-2025-54249 Adobe Experience Manager Server-Side Request Forgery Vulnerability CVE-2026-58072 Veeam Service Provider Console Path Traversal Vulnerability CVE-2026-58073 Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-41225 F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability CVE-2026-86934 Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerabilit</description>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
+<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+<guid isPermaLink="false">https://krebsonsecurity.com/?p=74668</guid>
+<description>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel &quot;zero-day&quot; vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.</description>
+<pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
+<source>Krebs on Security</source>
+</item>
+<item>
+<title>Schneider Electric PowerLogic Engineering Suite</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
+<guid isPermaLink="false">/node/25930</guid>
+<description>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3 Schneider Electric PowerLogic Engineering Suite (PLES) 1 Vulnerability Insufficiently Protected Credentials Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-132613 A CWE-522: Insufficiently Protected Credentials vulnerability exists that could allow a local low-privileged user to recover sensitive database credentials due to insufficient protection of stored credential material. Read More 1 Affected Product PowerLogic Engineering Suite (PLES) Versions prior to 2.36.3 Product Status: fixed, known_affected Remediations Vendor fix Version 2.36.3 of PowerLogic Engineering Suite (PLES) includes a fix for this vulnerability and is available for download here: https://www.</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens SICAM FCM Configurator</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12</link>
+<guid isPermaLink="false">/node/25937</guid>
+<description>View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-121879 Directory Path Traversal that allows an attacker to overwrite local files, which subsequently can lead to arbitrary code execution. Read More 1 Affected Product SICAM FCM Configurator Product Status: known_affected Remediations None available Currently no fix is available Additional Metrics Relevant CWE: CWE-23 Relative Path Traversal CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations Operators of critical power systems (e.g. TSOs or DSOs) worldwide are usually required by regulations to build resilience into the power grids by applying multi-level redundant secondary protection schemes. It is therefore recommended t</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens SIMATIC S7-1500</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</link>
+<guid isPermaLink="false">/node/25940</guid>
+<description>View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/&lt;4.2.0 (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DK03-0AB0) vers:intdot/&lt;4.2.0 (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK00-0AB0) v</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/25946</guid>
+<description>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vul</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens SIMATIC S7 PLCs Web Server</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</link>
+<guid isPermaLink="false">/node/25939</guid>
+<description>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/&lt;4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Advance Care IP Nurse Call System</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</link>
+<guid isPermaLink="false">/node/25926</guid>
+<description>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time. Read More 1 Affected Product Advance Care IP Nurse Call System (web management interface) vers:all/* Product Status: known_affected Remediations None available Advance Care has not responded to requests to work with CISA to mitigate this vulnerability. User are encouraged to contact Advance Care customer support for additional information. https://www.advancecare.com.au/contact Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens Building X Access for Android/iOS</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</link>
+<guid isPermaLink="false">/node/25931</guid>
+<description>View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) CVSS Vendor Equipment v3 6.5 Siemens Building X Access for Android 2 Vulnerabilities Reusing a Nonce, Key Pair in Encryption, Insertion of Sensitive Information into Log File Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-101194 The affected application contains insufficiently unpredictable OAuth request state due to use of a fixed state value. An unauthenticated remote attacker who can cause a user to participate in a crafted authorization flow could bypass the intended request-to-callback binding and manipulate the OAuth flow. Read More 2 Affected Products Building X Access for Android &lt; V2.3.2 Product Status: known_affected Remediations Vendor fix Update to V2.3.2 or later version Building X Access for iOS &lt; V2.3.2 Product S</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens WIBU CodeMeter Runtime</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
+<guid isPermaLink="false">/node/25942</guid>
+<description>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/&lt;3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/&lt;3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.21 vers:intdot/&lt;3.21.7 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT OTS V2510 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT V11 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) CVSS Vendor Equipment v3 8.6 Siemens SIMATIC PCS neo V5.0 5 Vulnerabilities Improper Link Resolution Before File Access (&apos;Link Following&apos;), Improper Access Con</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens Polarion</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
+<guid isPermaLink="false">/node/25933</guid>
+<description>View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-33859 Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it&apos;s maximum buffer limit, and consequently fail the application. Read More 1 Affected Product Polarion V2506 &lt; V2506.2512 Product Status: known_affected Remediations Vendor fix Update to V2506.2512 or later version Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens Tecnomatix Plant Simulation</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</link>
+<guid isPermaLink="false">/node/25941</guid>
+<description>View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/&lt;2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant Simulation V2606 vers:intdot/&lt;2606.0008 (CVE-2026-121004, CVE-2026-121005) CVSS Vendor Equipment v3 7.8 Siemens Tecnomatix Plant Simulation V2504 2 Vulnerabilities Integer Overflow or Wraparound, Signed to Unsigned Conversion Error Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-121004 The affected application is vulnerable to an integer overflow while parsing bitmap data in specially crafted SPP model files, which can result in a heap-based buffer overflow. This could allow an attacker to execute arbitrary code in the context of the current process if a user is tricked into opening a malicious SPP file Read More 2 Affected Products Tecnomatix Plant Simulation V2504 &lt; V2504.0021 Product Status: known_affected Remediations Vendor fix Update to V2504.0021</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens SIMATIC S7 PLCs Web Server</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</link>
+<guid isPermaLink="false">/node/25938</guid>
+<description>View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/&lt;4.2 (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-133110</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
+<guid isPermaLink="false">/node/25929</guid>
+<description>View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System are affected: Modicon M241 vers:all/* (CVE-2026-127148) Modicon M251 vers:all/* (CVE-2026-127148) Modicon M262 vers:all/* (CVE-2026-127148) Modicon M660 vers:all/* (CVE-2026-127148) PacDrive 3 LMC Eco/Pro/Pro2 vers:all/* (CVE-2026-127148) EcoStruxure Microgrid Operations - Medium (EMO-M) System vers:all/* (CVE-2026-127148) Battery Energy Storage System (BESS) vers:all/* (CVE-2026-127148) Modicon M258/LMC058 vers:all/* (CVE-2026-127148) Modicon LMC078 vers:all/* (CVE-2026-127148) Easy Modicon M310 vers:all/* (CVE-2026-127148) CVSS Vendor Equipment v3 9.8 Schneider Electric Modicon M241 1 Vulnerability Out-of-bounds Write Background Critical Infrastructure Sectors: Energy, Critical Manufacturing, Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilit</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Schneider Electric Google Brotli Decoder</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
+<guid isPermaLink="false">/node/25928</guid>
+<description>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Google Brotli Decoder are affected: CIPOptimize vers:intdot/25.1|26.1 (CVE-2026-111497) Easy Modicon M310 vers:all/* (CVE-2026-111497) Modicon Device Manager vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert Platform vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert vers:all/* (CVE-2026-111497) EcoStruxure™ Machine Expert vers:all/* (CVE-2026-111497) EcoSUI WebHMI vers:intdot/&lt;5.1.0.0, 5.1.0.0 (CVE-2026-111497) Cybersecurity Application Platform vers:all/* (CVE-2026-111497) Plant iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant Integrate iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant iT LMS vers:intdot/&gt;=4.0 (C</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Siemens debsbom</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
+<guid isPermaLink="false">/node/25943</guid>
+<description>View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-137897 Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified. Read More 1 Affected Product debsbom &lt; V0.11.0 Product Status: known_affected Remediations Vendor fix Update to V0.11.0 or later version Additional Metrics Relevant CWE: CWE-354 Improper Validation of Integrity Check Value CVSS Version Base Score Base Severity Vector String 3.1 3.1 LOW CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measu</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>Pwned as intended: weaponizing documentation at scale</title>
+<link>https://portswigger.net/research/pwned-as-intended</link>
+<guid isPermaLink="false">pwned-as-intended</guid>
+<description>TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-</description>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<source>PortSwigger Research</source>
+</item>
+</channel>
+</rss>

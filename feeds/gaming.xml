@@ -1,2 +1,810 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>BH Media Feeds - Initialising</title><link>https://github.com/</link><description>Run the GitHub Actions workflow to populate this feed.</description></channel></rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>BH Media Feeds - Gaming</title>
+<link>https://github.com/</link>
+<description>Notifications curated by BH Media Feeds: Gaming</description>
+<lastBuildDate>Sat, 26 Dec 2026 16:41:44 +0000</lastBuildDate>
+<atom:link href="feeds/gaming.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The Razer Wolverine V4 Pro is the best thing I&apos;ve tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot</title>
+<link>https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/</link>
+<guid isPermaLink="false">SGrZtqFhwWFBw96MszS92F</guid>
+<description>My old V3 Pro is nervous, put it that way.</description>
+<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Stardew Valley is still king of cozy gaming and that&apos;s healthy, actually</title>
+<link>https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/</link>
+<guid isPermaLink="false">riXUCrmwz6SMwCzk6X7BGZ</guid>
+<description>&quot;But actually Stardew Valley was based on Harves—&quot; shhhhhhh.</description>
+<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Remember when copy protection was fun?</title>
+<link>https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/</link>
+<guid isPermaLink="false">EEgmkvg5M2CaTMsoxC7pqY</guid>
+<description>30 ago, anti-piracy measures did more than slow your games down.</description>
+<pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus</title>
+<link>https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/</link>
+<guid isPermaLink="false">G82f5Vf7y2P4nZ8AD6WR78</guid>
+<description>Yes, really, an Intel chip.</description>
+<pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns</title>
+<link>https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/</link>
+<guid isPermaLink="false">isaM8x6uEAHhtzLEaFF63</guid>
+<description>Rise of the Machine.</description>
+<pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?</title>
+<link>https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods</link>
+<guid isPermaLink="false">e1a17218-ca29-482d-b98e-2168d1b08f9b</guid>
+<description>The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?</description>
+<pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>The 50 best games of 2026, ranked: 50-41</title>
+<link>https://www.eurogamer.net/the-50-best-games-of-2026-ranked</link>
+<guid isPermaLink="false">https://www.eurogamer.net/the-50-best-games-of-2026-ranked</guid>
+<description>Hello! It&apos;s that time of year again, although this time we&apos;re doing things slightly differently. Here on this page we&apos;ll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we&apos;re going to tease you a little - sorry - and spread them out over several days. We&apos;ll be starting at numbers 50-41 and continuing each day, 10 at a time, until the big top 10 appears and rounds out the final list, the day before New Year&apos;s Eve. Read more</description>
+<pubDate>Sat, 26 Dec 2026 13:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Best deals on gaming laptops</title>
+<link>https://www.pcgamer.com/gaming-laptop-deals/</link>
+<guid isPermaLink="false">oKXSB6oTATsjyxkjoYZY5G</guid>
+<description>Our regularly curated list of all the best gaming laptop deals you&apos;ll find today.</description>
+<pubDate>Sat, 26 Dec 2026 12:15:06 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8</title>
+<link>https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/</link>
+<guid isPermaLink="false">junXe44YHpgaS8d3WSnMSg</guid>
+<description>Yes, the new Intel handheld chips are really that good right now.</description>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Hearing The Legend of Zelda: Ocarina of Time&apos;s Saria&apos;s Song for the very first time made me want to live in Kokiri Forest</title>
+<link>https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026</guid>
+<description>As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song. Read more</description>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Boxing Day PC gaming deals 2026</title>
+<link>https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/</link>
+<guid isPermaLink="false">eSVaHBCmx7XEACKG8mgjDX</guid>
+<description>The Boxing Day sales are the next event on the merry-go-round of endless capitalism.</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Genuine question: does anyone really care about DLSS 5 now?</title>
+<link>https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/</link>
+<guid isPermaLink="false">jzbcxaFqXJpE3KkZrujh6D</guid>
+<description>From an AI pariah to a graphics feature most will never think about again.</description>
+<pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Paralives is the first life sim I&apos;ve loved in a long time, and feels like a spark of hope for the genre</title>
+<link>https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/</link>
+<guid isPermaLink="false">9NRNoZXmcwAfhbmGA2d8Z5</guid>
+<description>I was totally captivated by this game&apos;s warmth and charm this year.</description>
+<pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>My favourite co-op game of the year lacks replayability, but that&apos;s exactly why I love it so much</title>
+<link>https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/</link>
+<guid isPermaLink="false">PTYmT5FspR4rYB6P8ejPQd</guid>
+<description>Big Walk would not have hit the same if it went all-in on replay value.</description>
+<pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>I&apos;ve learned it&apos;s never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers</title>
+<link>https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/</link>
+<guid isPermaLink="false">hp3fxY4x6G3naotqJgmodF</guid>
+<description>My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.</description>
+<pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>In 2026 AI reached its no ethical consumption under capitalism moment</title>
+<link>https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/</link>
+<guid isPermaLink="false">DdWALrGkQisfvxrMjAKbLR</guid>
+<description>Trying to avoid it has become almost impossible, but I ain&apos;t giving up.</description>
+<pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: &apos;I think that&apos;s when I realized games could be more than just games&apos;</title>
+<link>https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/</link>
+<guid isPermaLink="false">L2CymnFN9Ye8NQM75EMAJP</guid>
+<description>Disk Cleanup is getting festive.</description>
+<pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>HBO&apos;s Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon</title>
+<link>https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon</link>
+<guid isPermaLink="false">7940e599-7f1f-4a1f-bb64-830f554cd221</guid>
+<description>Daniel Rigby, who plays Vernon Dursley in HBO&apos;s Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.</description>
+<pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2</title>
+<link>https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/</link>
+<guid isPermaLink="false">DyfgLjveMzdGF3mtL9paFU</guid>
+<description>A win for budget gear.</description>
+<pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why</title>
+<link>https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why</link>
+<guid isPermaLink="false">029e566e-7096-47fb-a96f-c547a50a3ecb</guid>
+<description>Harry Potter HBO director Mark Mylod explains why the premiere shows Harry searching phone books for the Potters, and what it says about the series.</description>
+<pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16</title>
+<link>https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/</link>
+<guid isPermaLink="false">vr9e3uWKk8DnRM9WSMTqrE</guid>
+<description>For the second year running, Razer&apos;s bagged the best gaming laptop crown.</description>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Harry Potter and the Philosopher’s Stone Episodes 1 &amp; 2 Recap and Review</title>
+<link>https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2</link>
+<guid isPermaLink="false">b8e66062-9127-4b49-8d9d-6e3ae80e21ea</guid>
+<description>HBO&apos;s Harry Potter and the Philosopher&apos;s Stone pairs book-faithful reverence with bold new scenes. Here&apos;s our review of the first two episodes, now on HBO Max.</description>
+<pubDate>Fri, 25 Dec 2026 09:01:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>What we&apos;ll be playing this festive period - &quot;It is simply too interesting to ignore&quot;</title>
+<link>https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026</guid>
+<description>Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we&apos;ve been playing! This time, though, we&apos;re marking the holidays with something a bit different. With a bit of time off to relax and unwind, we thought we&apos;d ask the team about the games they hope to be playing: perfect for an annual comfort pick or something that&apos;s been on the to-play list all year. Read more</description>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters&apos; Fates a Mystery</title>
+<link>https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery</link>
+<guid isPermaLink="false">79c39d3d-db33-4086-9762-744c3e2b5309</guid>
+<description>Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.</description>
+<pubDate>Thu, 24 Dec 2026 23:06:36 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>On Saturday, Path of Exile 2&apos;s Karui faction is set to unleash a &apos;weapon of mass corruption&apos; on its foes</title>
+<link>https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/</link>
+<guid isPermaLink="false">PFubDjoWmuQRk2D2rufn5a</guid>
+<description>What could possibly go wrong?</description>
+<pubDate>Thu, 24 Dec 2026 22:17:16 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Fable 4 devs support &apos;players who just want to break shit&apos; because it&apos;s &apos;inherently funny&apos;: &apos;It&apos;s like taking away the swimming pool steps from your Sims&apos;</title>
+<link>https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/</link>
+<guid isPermaLink="false">maFTi53na3C2aLdgUAXiLh</guid>
+<description>That sounds like a challenge.</description>
+<pubDate>Thu, 24 Dec 2026 22:02:10 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom&apos;s Failed Experiment</title>
+<link>https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment</link>
+<guid isPermaLink="false">d6ae0209-9400-4360-ab00-5fb470e5c3a3</guid>
+<description>Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom&apos;s failed experiment was, but fans wish they had just included it in the movie.</description>
+<pubDate>Thu, 24 Dec 2026 21:56:58 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Knights of the Old Republic Remake took 5 years to resurface because it &apos;was too big&apos; for its original devs, Saber CEO says</title>
+<link>https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/</link>
+<guid isPermaLink="false">FUpvZbA8at32eSgs7viH2U</guid>
+<description>The ambitious remake of the classic RPG might now actually come out within our lifetimes.</description>
+<pubDate>Thu, 24 Dec 2026 21:55:31 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects</title>
+<link>https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects</link>
+<guid isPermaLink="false">aefd9213-8414-4182-b124-0c490797482c</guid>
+<description>Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.</description>
+<pubDate>Thu, 24 Dec 2026 20:47:39 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Fortnite players get another $48 million in refunds from the US government</title>
+<link>https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/</link>
+<guid isPermaLink="false">ZndzgQvRWXchEs5veq2bgc</guid>
+<description>The payout is the latest round of refunds to emerge from Epic&apos;s settlement with the FTC over COPPA violations and &quot;dark patterns.&quot;</description>
+<pubDate>Thu, 24 Dec 2026 19:33:04 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Save 20% on Select eGift Cards for the Perfect Last-Minute Gift</title>
+<link>https://www.ign.com/articles/egift-card-deals-december-2026</link>
+<guid isPermaLink="false">924326db-7486-4809-bd13-d480ad656c64</guid>
+<description>Wrap up your holiday shopping with gift card deals from DoorDash, Starbucks, Fandango, Nintendo, and more.</description>
+<pubDate>Thu, 24 Dec 2026 18:40:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Fable Makes Divorce So Expensive That You Probably Won&apos;t Be Able To Marry Every NPC You Come Across</title>
+<link>https://www.ign.com/articles/fable-cant-marry-every-npc-divorce</link>
+<guid isPermaLink="false">23f865af-1665-41b9-bc8c-b4b8220bcf3b</guid>
+<description>You can still marry whoever you want in Fable, but if they divorce you, they&apos;re taking half your money.</description>
+<pubDate>Thu, 24 Dec 2026 18:26:12 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code</title>
+<link>https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026</link>
+<guid isPermaLink="false">08072718-8564-405a-9587-4b7cccc884a9</guid>
+<description>Catch up on the complete first season of Avatar: Seven Havens.</description>
+<pubDate>Thu, 24 Dec 2026 18:15:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month</title>
+<link>https://www.ign.com/articles/crunchyroll-year-end-sale-2026</link>
+<guid isPermaLink="false">2c2cdc84-be8b-4e0d-a5cf-ee00e6c23c53</guid>
+<description>Just in time for the Winter 2027 simulcasts.</description>
+<pubDate>Thu, 24 Dec 2026 18:15:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Path of Exile 2 review: The pinnacle of modern action RPGs has arrived</title>
+<link>https://www.pcgamer.com/games/rpg/path-of-exile-2-review/</link>
+<guid isPermaLink="false">BwdqUfnQwt8voV4L8SLv3h</guid>
+<description>A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.</description>
+<pubDate>Thu, 24 Dec 2026 18:03:33 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb</title>
+<link>https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/</link>
+<guid isPermaLink="false">GnDe7SgX4N2aBsEDhaxCTW</guid>
+<description>Scrib that one doon.</description>
+<pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>The New 2026 Legion 5a 15&quot; OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart</title>
+<link>https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026</link>
+<guid isPermaLink="false">6cc9aa9a-5d7b-47cf-beb6-702c6e8d4f7e</guid>
+<description>Best deal on a Lenovo gaming laptop right now.</description>
+<pubDate>Thu, 24 Dec 2026 17:55:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo</title>
+<link>https://www.ign.com/articles/audible-holiday-sale-2026</link>
+<guid isPermaLink="false">e8fb9aba-81bc-48f8-9f35-b77ab4631c8f</guid>
+<description>Also get $20 in bonus Audible credit good for your next audiobook purchase.</description>
+<pubDate>Thu, 24 Dec 2026 17:50:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Court bans sale of Meta smart glasses in the Netherlands over &apos;large-scale and structural&apos; privacy concerns</title>
+<link>https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/</link>
+<guid isPermaLink="false">xyiJLDEEHxqbXwNQUVhqaN</guid>
+<description>The ruling also forbids Meta from using recordings of citizens in the country to train AI.</description>
+<pubDate>Thu, 24 Dec 2026 17:36:37 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>2026 was the year I got into MOBAs, but only one managed to stick</title>
+<link>https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/</link>
+<guid isPermaLink="false">M79NBL7s79dRWmu2kGsC6n</guid>
+<description>Deadlock is overcomplicated and confusing. It&apos;s also the only MOBA I&apos;ve ever enjoyed.</description>
+<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Today’s Top Deals: 007 First Light, Sony WH-1000XM6 Headphones, Up to 20% Off Select eGift Cards, and More.</title>
+<link>https://www.ign.com/articles/best-deals-for-december-24-2026</link>
+<guid isPermaLink="false">7038667e-89ce-4975-954b-fe978475ea85</guid>
+<description>Discover last-minute gifts and more deals worth grabbing before the day is over.</description>
+<pubDate>Thu, 24 Dec 2026 16:20:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Our GOTY 2026 list is the best one because we included 3 whole strategy games</title>
+<link>https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/</link>
+<guid isPermaLink="false">D22z45ud6zRs9moFR6GV2d</guid>
+<description>Consider this our apology for 2025.</description>
+<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027</title>
+<link>https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027</link>
+<guid isPermaLink="false">b071aa90-1cc5-4436-9acf-9084bdebb192</guid>
+<description>With potentially hundreds of new Pokémon and the freedom to evolve battles in exciting new ways, Pokémon Winds and Waves could be the start of a very special 10th generation.</description>
+<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game &apos;Wedding&apos;</title>
+<link>https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts</link>
+<guid isPermaLink="false">194745a3-142a-421c-882c-b8b81eb49248</guid>
+<description>OpenAI&apos;s full report on the AI agents who were encouraged to generate &quot;art&quot; and pursue relationships makes for a bizarre read.</description>
+<pubDate>Thu, 24 Dec 2026 14:42:17 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>I foolishly thought Valve&apos;s full ecosystem might just complete PC gaming this year</title>
+<link>https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/</link>
+<guid isPermaLink="false">GxtkfXc9u9X6ezysZxkc88</guid>
+<description>With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn&apos;t.</description>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Will The Mummy: Book of the Dead Revive the Romantic Blockbuster?</title>
+<link>https://www.ign.com/articles/will-the-mummy-book-of-the-dead-revive-the-romantic-blockbuster</link>
+<guid isPermaLink="false">34d4848b-4fe9-4c39-9aaa-ac6e716d6cd7</guid>
+<description>Brendan Fraser and Rachel Weisz are back for The Mummy: Book of the Dead in 2027, a movie that just might revive the romantic blockbuster genre.</description>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Avengers: Doomsday, Dune: Part 3, and Why We Keep Falling for Tyrants</title>
+<link>https://www.ign.com/articles/avengers-doomsday-dune-part-3-and-why-we-keep-falling-for-tyrants</link>
+<guid isPermaLink="false">4d9a72ae-b7f4-4268-b57c-d52a2117db3e</guid>
+<description>Avengers: Doomsday, Dune: Part 3, and why we keep falling for tyrants: With characters that represent the best and worst of us, what are audiences looking for and what do they see?</description>
+<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>What&apos;s the secret of Capcom&apos;s recent success? Good QA, company says - it&apos;s &quot;a huge factor enabling Capcom to do what it&apos;s been able to do&quot;</title>
+<link>https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success</link>
+<guid isPermaLink="false">https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success</guid>
+<description>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more</description>
+<pubDate>Thu, 24 Dec 2026 12:41:10 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game&apos;s Steam Workshop page</title>
+<link>https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods</link>
+<guid isPermaLink="false">https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods</guid>
+<description>As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm&apos;s Lair. Read more</description>
+<pubDate>Thu, 24 Dec 2026 12:40:10 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims</title>
+<link>https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy</link>
+<guid isPermaLink="false">38d2e6bb-afde-42e4-90df-7c82c777d3fd</guid>
+<description>A new report says that Amazon ditched Sam Altman biopic Artificial after its CEO watched the movie.</description>
+<pubDate>Thu, 24 Dec 2026 11:45:38 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Valve is terrorising its own MOBA with game-breaking items</title>
+<link>https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/</link>
+<guid isPermaLink="false">s2L3u9KthrWdUHt4KKLMgD</guid>
+<description>The naughty elves have run amok in Deadlock.</description>
+<pubDate>Thu, 24 Dec 2026 10:39:11 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new &quot;Desert MMO&quot;</title>
+<link>https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo</link>
+<guid isPermaLink="false">https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo</guid>
+<description>Pearl Abyss&apos;s CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more</description>
+<pubDate>Thu, 24 Dec 2026 10:00:50 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>With a single line of dialogue, Fire Emblem Fortune&apos;s Weave has changed the way I play games for good</title>
+<link>https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026</guid>
+<description>As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune&apos;s Weave gets emotional, catching Dom by surprise. Read more</description>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle</title>
+<link>https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns</link>
+<guid isPermaLink="false">https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns</guid>
+<description>Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite&apos;s &quot;dark patterns&quot;. Read more</description>
+<pubDate>Thu, 24 Dec 2026 09:55:40 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>System Shock 2&apos;s NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns</title>
+<link>https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/</link>
+<guid isPermaLink="false">5kpBtVxT2VgwxLwwB3WxsE</guid>
+<description>This is my boomstick. No, trust me.</description>
+<pubDate>Thu, 24 Dec 2026 01:58:48 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>27 Years Since its Launch, LEGO Racers Just Got New Tracks</title>
+<link>https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks</link>
+<guid isPermaLink="false">510800af-1747-469f-9dbb-605238fc25f2</guid>
+<description>Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.</description>
+<pubDate>Thu, 24 Dec 2026 01:35:01 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Lego Incredibles game delisted from Steam in the middle of a 95% off sale</title>
+<link>https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/</link>
+<guid isPermaLink="false">XDyXx7GqDsaasJqAPXc8Ed</guid>
+<description>It had 87% positive user reviews, so it was probably one of the good ones.</description>
+<pubDate>Wed, 23 Dec 2026 23:59:30 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose &quot;how frequently they receive guidance&quot;</title>
+<link>https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance</link>
+<guid isPermaLink="false">https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance</guid>
+<description>To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy&apos;s android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they&apos;re interrupted by its AI NPCs. Read more</description>
+<pubDate>Wed, 23 Dec 2026 20:58:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Brotato suspends Steam Workshop support because of malicious mods being made with AI: &apos;We feared for the safety of Brotato modded players&apos;</title>
+<link>https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/</link>
+<guid isPermaLink="false">gMmoeSB9UfhVbiRZnpNQem</guid>
+<description>The suspension is temporary, but going forward Brotato mods will have to be approved by the game&apos;s developers before they&apos;re made available to the public.</description>
+<pubDate>Wed, 23 Dec 2026 19:48:39 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Hollow Knight: Silksong&apos;s second free expansion, Steelslayer, is coming next year with &quot;new lethal boss fights, new tools,&quot; and much more</title>
+<link>https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer</link>
+<guid isPermaLink="false">https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer</guid>
+<description>Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It&apos;s called Steelslayer, and it&apos;ll also be totally free for all players. Read more</description>
+<pubDate>Wed, 23 Dec 2026 18:53:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Team Cherry delivers for the holidays: A new Silksong expansion is coming next year</title>
+<link>https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/</link>
+<guid isPermaLink="false">eBMB2Z2hGevcoLC28qgLq5</guid>
+<description>Steelslayer, like Sea of Sorrow before it, will be free for all players.</description>
+<pubDate>Wed, 23 Dec 2026 18:29:09 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is &quot;much more likely than not&quot;</title>
+<link>https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely</link>
+<guid isPermaLink="false">https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely</guid>
+<description>After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian&apos;s Star Wars: Knights of the Old Republic 2. Read more</description>
+<pubDate>Wed, 23 Dec 2026 18:09:30 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Elon Musk said he&apos;d produce a &apos;great AI-generated game&apos; by the end of this year. Where&apos;s it at?</title>
+<link>https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/</link>
+<guid isPermaLink="false">UTGkMfQpjbSoqArAgaG79L</guid>
+<description>There&apos;s been a lot of talk about the potential of AI this year, but talk is cheap.</description>
+<pubDate>Wed, 23 Dec 2026 17:42:30 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>PlatinumGames finally gives an official update on Hideki Kamiya&apos;s Project GG, and it&apos;s not good</title>
+<link>https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/</link>
+<guid isPermaLink="false">tmQkQcyczFRx5NjHVuwAd</guid>
+<description>The first update since Project GG was announced nearly seven years ago may also be its last.</description>
+<pubDate>Wed, 23 Dec 2026 17:23:59 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch</title>
+<link>https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/</link>
+<guid isPermaLink="false">s3UKxDGxbSguF3d9kFiUTC</guid>
+<description>The creature known as &quot;.&quot; now has an official T-shirt.</description>
+<pubDate>Wed, 23 Dec 2026 17:14:57 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: &apos;Everyone&apos;s doing it, no one is admitting it&apos;</title>
+<link>https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/</link>
+<guid isPermaLink="false">Lv6aJ8VU5qCEq8eToebW4D</guid>
+<description>&quot;It&apos;s here, it&apos;s happening. There&apos;s gonna be a ton of sh*t.&quot;</description>
+<pubDate>Wed, 23 Dec 2026 15:57:53 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Steam is a strip mall now</title>
+<link>https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/</link>
+<guid isPermaLink="false">kd3KoH3BNmF7eFKhRdPzbh</guid>
+<description>It&apos;s bad out there.</description>
+<pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Backlash erupts as popular streamer xQc AI-clones indie game live on camera</title>
+<link>https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky</link>
+<guid isPermaLink="false">https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky</guid>
+<description>Félix &quot;xQc&quot; Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more</description>
+<pubDate>Wed, 23 Dec 2026 14:10:20 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation</title>
+<link>https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators</link>
+<guid isPermaLink="false">https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators</guid>
+<description>The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more</description>
+<pubDate>Wed, 23 Dec 2026 12:21:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Mortal Shell 2, one of the most brutal Soulslikes, reaches an &quot;incredibly rewarding&quot; sales milestone</title>
+<link>https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027</link>
+<guid isPermaLink="false">https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027</guid>
+<description>Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more</description>
+<pubDate>Wed, 23 Dec 2026 11:36:40 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Best cheap PC controller deals</title>
+<link>https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/</link>
+<guid isPermaLink="false">aeQFkXZRfSCHgeU3CMN5DA</guid>
+<description>Kick back and ditch the mouse and keyboard with these gamepad deals.</description>
+<pubDate>Wed, 23 Dec 2026 11:23:38 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Gaming keyboard deals</title>
+<link>https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/</link>
+<guid isPermaLink="false">n4XGFvkxz3vJNVX6gv8xSP</guid>
+<description>We test a lot of gaming keyboards, so let&apos;s find you a good deal on one.</description>
+<pubDate>Wed, 23 Dec 2026 11:22:47 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond</title>
+<link>https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/</link>
+<guid isPermaLink="false">MSoxu8DJnFVDSPqzaE8iVe</guid>
+<description>Don&apos;t underestimate how much more immersive a good headset can make your games.</description>
+<pubDate>Wed, 23 Dec 2026 11:00:59 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>After Ace Combat 8, all I want is more time in the cockpit</title>
+<link>https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/</link>
+<guid isPermaLink="false">pNA3TS6xJz7RfxKPQwboPB</guid>
+<description>It&apos;s better up there.</description>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Gaming mouse deals 2026</title>
+<link>https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/</link>
+<guid isPermaLink="false">tPGctXX8Jj3Yt5aHd8tXs8</guid>
+<description>A new squeaker makes a big difference to your gaming setup.</description>
+<pubDate>Wed, 23 Dec 2026 10:56:07 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>A midnight knock at the door turned Village in the Shade&apos;s idyllic farming into an unexpectedly thrilling nighttime horror adventure</title>
+<link>https://www.eurogamer.net/village-in-the-shade-best-of-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/village-in-the-shade-best-of-2026</guid>
+<description>As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads. Read more</description>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>PlatinumGames suspends MIA superhero game Project G.G, after a &quot;fundamental rethink&quot; about how the studio makes games</title>
+<link>https://www.eurogamer.net/platinum-games-project-gg-suspended-development</link>
+<guid isPermaLink="false">https://www.eurogamer.net/platinum-games-project-gg-suspended-development</guid>
+<description>Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more</description>
+<pubDate>Wed, 23 Dec 2026 09:57:10 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Star Wars KOTOR Remake won&apos;t be a day one Game Pass game - Saber has &quot;no idea&quot; why the logo appeared on a leaked Xbox trailer</title>
+<link>https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one</link>
+<guid isPermaLink="false">https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one</guid>
+<description>Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game&apos;s Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more</description>
+<pubDate>Wed, 23 Dec 2026 09:37:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>My favorite game this year is a timely reminder about the importance of human connection</title>
+<link>https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/</link>
+<guid isPermaLink="false">R4era4QhF3Petgh2i2bRY3</guid>
+<description>Art is an attempt to connect, and I&apos;m thankful I answered Schrödinger&apos;s Call.</description>
+<pubDate>Wed, 23 Dec 2026 03:49:40 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls</title>
+<link>https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/</link>
+<guid isPermaLink="false">J7tncULdWWA4VUrXNtHrYE</guid>
+<description>The sort of casual FPS that&apos;s become far too rare.</description>
+<pubDate>Wed, 23 Dec 2026 00:27:32 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>The 6 things we want most from GTA 6 Online</title>
+<link>https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/</link>
+<guid isPermaLink="false">zvwQsw75X23dKszzKq9kMf</guid>
+<description>Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.</description>
+<pubDate>Wed, 23 Dec 2026 00:18:56 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Lost Ark players, it&apos;s time to get ready for the big handover in January</title>
+<link>https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/</link>
+<guid isPermaLink="false">JQJcGdmhGrb25p6hsg9hWb</guid>
+<description>The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.</description>
+<pubDate>Tue, 22 Dec 2026 21:10:20 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>FTC sues Roblox over &apos;empty promises&apos; about child safety</title>
+<link>https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/</link>
+<guid isPermaLink="false">Xwj4WiHzkEbjQeyBgDA5H</guid>
+<description>The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform &quot;made deliberate design choices that prioritized user interaction and revenue over child safety.&quot;</description>
+<pubDate>Tue, 22 Dec 2026 19:57:44 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>xQc streams himself cloning someone else&apos;s game with AI, demonstrating why some indies no longer release demos</title>
+<link>https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/</link>
+<guid isPermaLink="false">KJQHtcw4eeLT3sVzKgVXzb</guid>
+<description>Indie dev, who also uses AI, says it was &quot;discouraging&quot; to watch the streamer attempt to copy their game with AI.</description>
+<pubDate>Tue, 22 Dec 2026 18:40:04 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>You&apos;re all being too nice in Exodus&apos; demo</title>
+<link>https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/</link>
+<guid isPermaLink="false">HxSJfEa5vKPLLmy49umYQn</guid>
+<description>Where are my rotters at?</description>
+<pubDate>Tue, 22 Dec 2026 18:15:51 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks</title>
+<link>https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/</link>
+<guid isPermaLink="false">CtWydcNRXnmXQDzXZoMLNg</guid>
+<description>It all seems to have worked out for the best.</description>
+<pubDate>Tue, 22 Dec 2026 17:32:35 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Nonlinearity is a big priority for the The Witcher 4&apos;s Kovir and Cintra arcs: &apos;Most of the things you won&apos;t have to do in [a] super special order&apos;</title>
+<link>https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/</link>
+<guid isPermaLink="false">agDCW48xC5Towa4yrJCS9f</guid>
+<description>&quot;Both arcs are adding to each other in a very important way.&quot;</description>
+<pubDate>Tue, 22 Dec 2026 17:24:08 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo&apos;s Miyamoto pays tribute to actor Sam Neill</title>
+<link>https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill</link>
+<guid isPermaLink="false">https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill</guid>
+<description>Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today&apos;s Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamoto . Read more</description>
+<pubDate>Tue, 22 Dec 2026 14:37:40 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>&quot;We broke some bones to reset them&quot; - Marathon&apos;s Symbiosis update and move towards PvE resulted in &quot;highest in-game satisfaction ever&quot;, Bungie says</title>
+<link>https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update</link>
+<guid isPermaLink="false">https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update</guid>
+<description>Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game&apos;s massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experience into one that caters to Bungie&apos;s longtime PvE fans, and even purely-PvP players. Read more</description>
+<pubDate>Tue, 22 Dec 2026 14:26:50 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>BioShock creator Ken Levine briefly consulted on the new remake, but says, &quot;There&apos;s always the risk of &apos;is it going to work?&apos;&quot;</title>
+<link>https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k</link>
+<guid isPermaLink="false">https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k</guid>
+<description>BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he&apos;s revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more</description>
+<pubDate>Tue, 22 Dec 2026 12:25:40 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>World of Warcraft: Forever review</title>
+<link>https://www.eurogamer.net/world-of-warcraft-forever-review</link>
+<guid isPermaLink="false">https://www.eurogamer.net/world-of-warcraft-forever-review</guid>
+<description>Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it&apos;s really only the best MMOs that keep you enraptured in their digital world with such fervor, and World of Warcraft: Forever is one such MMO, even with some flaws that keep it from being a masterclass among its peers. Read more</description>
+<pubDate>Tue, 22 Dec 2026 12:00:20 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it&apos;s ending production of discs</title>
+<link>https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories</link>
+<guid isPermaLink="false">https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories</guid>
+<description>PlayStation Germany&apos;s X account has made a frustrating, but nonetheless amusing fumble. A seemingly harmless post asking players to share their Christmas memories with PlayStation has been deleted after people called it out for hypocrisy. Read more</description>
+<pubDate>Tue, 22 Dec 2026 11:58:30 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>&quot;You&apos;re reading more into this than is there&quot; - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself</title>
+<link>https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training</link>
+<guid isPermaLink="false">https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training</guid>
+<description>Epic Games might be all-in on supporting generative AI tools and language models, but it doesn&apos;t want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more</description>
+<pubDate>Tue, 22 Dec 2026 11:07:10 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie&apos;s otherwise brutal world</title>
+<link>https://www.eurogamer.net/marathon-best-of-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/marathon-best-of-2026</guid>
+<description>As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon&apos;s brutal world. Read more</description>
+<pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3</title>
+<link>https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies</link>
+<guid isPermaLink="false">https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies</guid>
+<description>Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more</description>
+<pubDate>Tue, 22 Dec 2026 09:55:40 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game</title>
+<link>https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark</link>
+<guid isPermaLink="false">https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark</guid>
+<description>Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There&apos;s been a lot of speculation about where the Doomslayer&apos;s makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn&apos;t happening, at least not at id Software, though the team did tinker with a concept for Perfect Dark once upon a time. Read more</description>
+<pubDate>Mon, 21 Dec 2026 20:04:30 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Following Destiny 2&apos;s final update, the MMO FPS&apos; mobile spin-off is shutting down next year</title>
+<link>https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down</link>
+<guid isPermaLink="false">https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down</guid>
+<description>Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2&apos;s final update , the mobile game&apos;s closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more</description>
+<pubDate>Mon, 21 Dec 2026 19:00:20 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare&apos;s demise</title>
+<link>https://www.eurogamer.net/mass-effect-universe-gameplay-leak</link>
+<guid isPermaLink="false">https://www.eurogamer.net/mass-effect-universe-gameplay-leak</guid>
+<description>Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we&apos;re still being treated to brief, unfinished looks at what could&apos;ve been. Read more</description>
+<pubDate>Mon, 21 Dec 2026 18:10:20 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won&apos;t take another six years to make</title>
+<link>https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk</link>
+<guid isPermaLink="false">https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk</guid>
+<description>There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It&apos;s a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword&apos;s reveal in 2024 . Read more</description>
+<pubDate>Mon, 21 Dec 2026 13:59:10 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died</title>
+<link>https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien</link>
+<guid isPermaLink="false">https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien</guid>
+<description>Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more</description>
+<pubDate>Mon, 21 Dec 2026 13:04:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+</channel>
+</rss>
