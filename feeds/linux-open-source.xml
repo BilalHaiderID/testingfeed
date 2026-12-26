@@ -4,8 +4,16 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Sat, 26 Dec 2026 16:41:43 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:49:10 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NTFS Driver Lands O_TMPFILE Support &amp; Many Fixes For Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-NTFS</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-NTFS</guid>
+<description>The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...</description>
+<pubDate>Sat, 26 Dec 2026 14:55:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
 <item>
 <title>Omarchy&apos;s Easy Install Process On Qualcomm Snapdragon X2 Hardware</title>
 <link>https://www.phoronix.com/review/omarchy-snapdragon-x2</link>
@@ -308,14 +316,6 @@
 <guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Non-MM</guid>
 <description>The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...</description>
 <pubDate>Wed, 23 Dec 2026 17:02:48 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful</title>
-<link>https://www.phoronix.com/review/apple-m6-mac-mini-linux</link>
-<guid isPermaLink="false">https://www.phoronix.com/review/apple-m6-mac-mini-linux</guid>
-<description>Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remains their latest generation currently supported by that prominent Apple Silicon Linux distribution) and just days ago covering Apple M4 support being brought up on Gravity Linux, I was not at all expecting to see Linux running rather fluidly on the Apple M6 class hardware in 2026.</description>
-<pubDate>Wed, 23 Dec 2026 14:12:07 -0500</pubDate>
 <source>Phoronix</source>
 </item>
 <item>
