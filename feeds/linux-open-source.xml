@@ -4,8 +4,48 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Sun, 27 Dec 2026 05:43:02 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 13:14:37 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</guid>
+<description>While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...</description>
+<pubDate>Sun, 27 Dec 2026 06:37:41 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Dav1d 1.6 Released With Much Greater Scalability For Today&apos;s High Core Count CPUs</title>
+<link>https://www.phoronix.com/news/dav1d-1.6-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/dav1d-1.6-Released</guid>
+<description>As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today&apos;s high core count processors...</description>
+<pubDate>Sun, 27 Dec 2026 06:18:30 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids &amp; Nova Lake</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Perf-Tools</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Perf-Tools</guid>
+<description>All of the tooling updates for Linux&apos;s perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...</description>
+<pubDate>Sun, 27 Dec 2026 06:11:27 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3</title>
+<link>https://www.phoronix.com/news/Asahi-Linux-EOY2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Asahi-Linux-EOY2026</guid>
+<description>Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...</description>
+<pubDate>Sun, 27 Dec 2026 06:00:46 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</title>
+<link>https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon</link>
+<guid isPermaLink="false">6b2ce65af97c85000198b783</guid>
+<description>In Train Station Tycoon, you don&apos;t just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.</description>
+<pubDate>Sun, 27 Dec 2026 13:16:19 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
 <item>
 <title>Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</title>
 <link>https://www.phoronix.com/news/Shotcut-27.1-Alpha</link>
@@ -263,30 +303,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic</title>
-<link>https://www.phoronix.com/news/Linux-7.5-SPI</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-SPI</guid>
-<description>In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...</description>
-<pubDate>Thu, 24 Dec 2026 06:12:57 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Mold 3.1 High Speed Linker Now Supports macOS &amp; Windows With Very Fast Results</title>
-<link>https://www.phoronix.com/news/Mold-3.1-Linker</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Mold-3.1-Linker</guid>
-<description>The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...</description>
-<pubDate>Thu, 24 Dec 2026 05:59:11 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Power Supply Code Introduces Liquid Detection</title>
-<link>https://www.phoronix.com/news/Linux-Power-Liquid-Detection</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-Power-Liquid-Detection</guid>
-<description>It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn&apos;t had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...</description>
-<pubDate>Thu, 24 Dec 2026 05:51:01 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>This Open Source Android Auto Alternative Ditches Google, Except for One Certificate</title>
 <link>https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative</link>
 <guid isPermaLink="false">6b2b4eb8f97c85000198a6d3</guid>
@@ -301,14 +317,6 @@
 <description>Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here&apos;s what you can win by building something over the holidays.</description>
 <pubDate>Thu, 24 Dec 2026 10:59:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 &amp; Qualcomm Maili</title>
-<link>https://www.phoronix.com/news/Linux-7.5-SoC</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-SoC</guid>
-<description>Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...</description>
-<pubDate>Wed, 23 Dec 2026 20:43:22 -0500</pubDate>
-<source>Phoronix</source>
 </item>
 <item>
 <title>Firefox crashes on launch in Ubuntu 26.10 after kernel update</title>
@@ -444,14 +452,6 @@
 <guid isPermaLink="false">6b196096aa07ef00014bb717</guid>
 <description>Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.</description>
 <pubDate>Sun, 20 Dec 2026 11:39:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced</title>
-<link>https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap</link>
-<guid isPermaLink="false">6b24d1ce94def10001a0e7b8</guid>
-<description>Session&apos;s core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger&apos;s funding ran short. The app stays free, but its SESH token is set to become FOLD.</description>
-<pubDate>Sat, 19 Dec 2026 18:42:26 +0530</pubDate>
 <source>It&apos;s FOSS</source>
 </item>
 <item>
