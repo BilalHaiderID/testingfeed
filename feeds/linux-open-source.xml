@@ -4,8 +4,40 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Sun, 27 Dec 2026 13:14:37 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:15:45 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intel&apos;s Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux</title>
+<link>https://www.phoronix.com/review/intel-jay-linux</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/intel-jay-linux</guid>
+<description>Intel&apos;s Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older &quot;BRW&quot; shader compiler code. With this quarter&apos;s Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.</description>
+<pubDate>Sun, 27 Dec 2026 15:09:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</title>
+<link>https://feed.itsfoss.com/link/24361/17577468/yourflix</link>
+<guid isPermaLink="false">6b312530f97c850001997dce</guid>
+<description>An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.</description>
+<pubDate>Sun, 27 Dec 2026 22:31:12 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</title>
+<link>https://www.phoronix.com/news/APITrace-15.0-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/APITrace-15.0-Released</guid>
+<description>One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...</description>
+<pubDate>Sun, 27 Dec 2026 08:27:10 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>GCC LLM Skills To Help Open-Source Compiler Developers</title>
+<link>https://www.phoronix.com/news/GCC-LLM-Skills</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/GCC-LLM-Skills</guid>
+<description>While the current GCC AI policy blocks any &quot;legally significant&quot; code contributions having LLM-generated content to the GNU Compiler Collection, it doesn&apos;t stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...</description>
+<pubDate>Sun, 27 Dec 2026 08:17:55 -0500</pubDate>
+<source>Phoronix</source>
+</item>
 <item>
 <title>Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo</title>
 <link>https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</link>
@@ -271,30 +303,6 @@
 <source>Phoronix</source>
 </item>
 <item>
-<title>AMD Explores Upstreaming HIPIFY Into LLVM</title>
-<link>https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC</guid>
-<description>HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...</description>
-<pubDate>Thu, 24 Dec 2026 09:11:22 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Lands Improvement For File Deduplication Tools</title>
-<link>https://www.phoronix.com/news/Linux-7.5-File-Dedupe</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-File-Dedupe</guid>
-<description>Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...</description>
-<pubDate>Thu, 24 Dec 2026 08:50:36 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel</title>
-<link>https://www.phoronix.com/news/Mediated-vGPU-Driver-No</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Mediated-vGPU-Driver-No</guid>
-<description>Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This &quot;VGSP&quot; driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single NVIDIA Turing and later GPU with unmodified guest drivers. Hopes for this kernel driver going upstream were quickly shot down...</description>
-<pubDate>Thu, 24 Dec 2026 08:03:59 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff</title>
 <link>https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52</link>
 <guid isPermaLink="false">6b2b7a26f97c85000198a80c</guid>
@@ -445,14 +453,6 @@
 <description>The $60 price tag was one of the more tempting things about the Radxa X4, an Intel-powered analog to the Raspberry Pi – but will the new Radxa X5 upgrade match it? In this economy, that’s unlikely – pricing is yet to be announced. But the purpose of single-board computers is multifaceted. They’re designed to be used in places and to power things regular computers can’t – here, having an Intel chip in a Pi-like form factor is the core USP. And on paper at least, the X5 features a number of upgrades that make it a refined successor for […] You&apos;re reading Radxa X5 – new version of a cheap Intel-based Raspberry Pi rival , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Sun, 20 Dec 2026 20:38:45 +0000</pubDate>
 <source>OMG Ubuntu</source>
-</item>
-<item>
-<title>I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way</title>
-<link>https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub</link>
-<guid isPermaLink="false">6b196096aa07ef00014bb717</guid>
-<description>Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.</description>
-<pubDate>Sun, 20 Dec 2026 11:39:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
 </item>
 <item>
 <title>Ubuntu 27.04 Snapshot 2 released for testing</title>
