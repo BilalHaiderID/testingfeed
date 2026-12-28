@@ -4,8 +4,112 @@
 <title>BH Media Feeds - Cybersecurity</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Cybersecurity</description>
-<lastBuildDate>Mon, 28 Dec 2026 06:28:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:27:17 +0000</lastBuildDate>
 <atom:link href="feeds/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Blackboard confirms security breach behind global LMS outage</title>
+<link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</guid>
+<description>Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]</description>
+<pubDate>Mon, 28 Dec 2026 16:37:41 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</guid>
+<description>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]</description>
+<pubDate>Mon, 28 Dec 2026 14:59:35 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+<link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</guid>
+<description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&apos;s been digging through the board&apos;s emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers&apos; databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.</description>
+<pubDate>Mon, 28 Dec 2026 22:30:39 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+<link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
+<description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom&apos;s cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (&quot;</description>
+<pubDate>Mon, 28 Dec 2026 21:57:40 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+<link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
+<description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH</description>
+<pubDate>Mon, 28 Dec 2026 21:39:24 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&apos;s SVG Logo</title>
+<link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</guid>
+<description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are</description>
+<pubDate>Mon, 28 Dec 2026 21:34:50 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
+<link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
+<description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security</description>
+<pubDate>Mon, 28 Dec 2026 21:17:05 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Mistral AI discloses breach, asks users to rotate credentials</title>
+<link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</guid>
+<description>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]</description>
+<pubDate>Mon, 28 Dec 2026 10:45:22 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Anthropic removes Claude app system scanner after privacy backlash</title>
+<link>https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</guid>
+<description>Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]</description>
+<pubDate>Mon, 28 Dec 2026 10:23:54 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Microsoft to disable Exchange Online basic auth by default in January</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/</guid>
+<description>Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]</description>
+<pubDate>Mon, 28 Dec 2026 09:39:18 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Microsoft Teams now lets admins block custom file extensions</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</guid>
+<description>Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company&apos;s security requirements. [...]</description>
+<pubDate>Mon, 28 Dec 2026 08:28:56 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>Academic publishing giant Springer Nature hit by cyberattack</title>
+<link>https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/</guid>
+<description>Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]</description>
+<pubDate>Mon, 28 Dec 2026 07:23:41 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
+<item>
+<title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/26017</guid>
+<description>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities </description>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
 <item>
 <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
 <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
@@ -223,30 +327,6 @@
 <source>BleepingComputer</source>
 </item>
 <item>
-<title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
-<description>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
-<pubDate>Thu, 24 Dec 2026 08:02:50 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
-<title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
-<link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</guid>
-<description>Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]</description>
-<pubDate>Thu, 24 Dec 2026 05:50:25 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
-<title>MongoDB warns of critical flaw enabling admin password resets</title>
-<link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</guid>
-<description>MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]</description>
-<pubDate>Thu, 24 Dec 2026 04:49:51 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
 <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
 <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
 <guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</guid>
@@ -279,44 +359,12 @@
 <source>The Hacker News</source>
 </item>
 <item>
-<title>Casio says Yotpo breach exposed 1.35 million customer records</title>
-<link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
-<description>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
-<pubDate>Wed, 23 Dec 2026 15:56:29 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
-<title>Australian agencies pause online services over holidays to thwart hackers</title>
-<link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
-<description>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
-<pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
 <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
 <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
 <guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
 <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
 <pubDate>Thu, 24 Dec 2026 01:06:16 +0530</pubDate>
 <source>The Hacker News</source>
-</item>
-<item>
-<title>W3C resets all account passwords after hackers breach its systems</title>
-<link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
-<description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
-<pubDate>Wed, 23 Dec 2026 13:33:14 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
-<title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
-<link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</guid>
-<description>Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert&apos;s checkout page. [...]</description>
-<pubDate>Wed, 23 Dec 2026 12:40:49 -0500</pubDate>
-<source>BleepingComputer</source>
 </item>
 <item>
 <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
@@ -511,52 +559,12 @@
 <source>The Hacker News</source>
 </item>
 <item>
-<title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
-<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
-<description>Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of &quot;unauthorized abuse&quot; of customer application secrets. &quot;As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,&quot; Click said in an alert. &quot;We are treating this matter as a high priority and are working</description>
-<pubDate>Tue, 22 Dec 2026 07:56:28 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
 <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
 <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
 <guid isPermaLink="false">https://krebsonsecurity.com/?p=74848</guid>
 <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.</description>
 <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
 <source>Krebs on Security</source>
-</item>
-<item>
-<title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
-<link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</guid>
-<description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in</description>
-<pubDate>Tue, 22 Dec 2026 00:23:31 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
-<link>https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</guid>
-<description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group&apos;s own former members. They named the targets for the first time at the suspect&apos;s first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at</description>
-<pubDate>Tue, 22 Dec 2026 00:03:29 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
-<link>https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</guid>
-<description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone&apos;s owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break</description>
-<pubDate>Mon, 21 Dec 2026 23:39:44 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
-<link>https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</guid>
-<description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group&apos;s victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The</description>
-<pubDate>Mon, 21 Dec 2026 23:26:57 +0530</pubDate>
-<source>The Hacker News</source>
 </item>
 <item>
 <title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
@@ -687,10 +695,10 @@
 <source>Krebs on Security</source>
 </item>
 <item>
-<title>Schneider Electric PowerLogic Engineering Suite</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
-<guid isPermaLink="false">/node/25930</guid>
-<description>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3 Schneider Electric PowerLogic Engineering Suite (PLES) 1 Vulnerability Insufficiently Protected Credentials Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-132613 A CWE-522: Insufficiently Protected Credentials vulnerability exists that could allow a local low-privileged user to recover sensitive database credentials due to insufficient protection of stored credential material. Read More 1 Affected Product PowerLogic Engineering Suite (PLES) Versions prior to 2.36.3 Product Status: fixed, known_affected Remediations Vendor fix Version 2.36.3 of PowerLogic Engineering Suite (PLES) includes a fix for this vulnerability and is available for download here: https://www.</description>
+<title>Siemens WIBU CodeMeter Runtime</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
+<guid isPermaLink="false">/node/25942</guid>
+<description>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/&lt;3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/&lt;3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.21 vers:intdot/&lt;3.21.7 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT OTS V2510 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT V11 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) CVSS Vendor Equipment v3 8.6 Siemens SIMATIC PCS neo V5.0 5 Vulnerabilities Improper Link Resolution Before File Access (&apos;Link Following&apos;), Improper Access Con</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
 </item>
@@ -711,18 +719,18 @@
 <source>CISA Advisories</source>
 </item>
 <item>
-<title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">/node/25946</guid>
-<description>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vul</description>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<source>CISA Advisories</source>
-</item>
-<item>
 <title>Siemens SIMATIC S7 PLCs Web Server</title>
 <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</link>
 <guid isPermaLink="false">/node/25939</guid>
 <description>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/&lt;4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<source>CISA Advisories</source>
+</item>
+<item>
+<title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">/node/25946</guid>
+<description>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vul</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
 </item>
@@ -743,18 +751,18 @@
 <source>CISA Advisories</source>
 </item>
 <item>
-<title>Siemens WIBU CodeMeter Runtime</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
-<guid isPermaLink="false">/node/25942</guid>
-<description>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/&lt;3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/&lt;3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.21 vers:intdot/&lt;3.21.7 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT OTS V2510 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT V11 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) CVSS Vendor Equipment v3 8.6 Siemens SIMATIC PCS neo V5.0 5 Vulnerabilities Improper Link Resolution Before File Access (&apos;Link Following&apos;), Improper Access Con</description>
+<title>Siemens debsbom</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
+<guid isPermaLink="false">/node/25943</guid>
+<description>View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-137897 Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified. Read More 1 Affected Product debsbom &lt; V0.11.0 Product Status: known_affected Remediations Vendor fix Update to V0.11.0 or later version Additional Metrics Relevant CWE: CWE-354 Improper Validation of Integrity Check Value CVSS Version Base Score Base Severity Vector String 3.1 3.1 LOW CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measu</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
 </item>
 <item>
-<title>Siemens Polarion</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
-<guid isPermaLink="false">/node/25933</guid>
-<description>View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-33859 Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it&apos;s maximum buffer limit, and consequently fail the application. Read More 1 Affected Product Polarion V2506 &lt; V2506.2512 Product Status: known_affected Remediations Vendor fix Update to V2506.2512 or later version Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1</description>
+<title>Schneider Electric PowerLogic Engineering Suite</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
+<guid isPermaLink="false">/node/25930</guid>
+<description>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3 Schneider Electric PowerLogic Engineering Suite (PLES) 1 Vulnerability Insufficiently Protected Credentials Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-132613 A CWE-522: Insufficiently Protected Credentials vulnerability exists that could allow a local low-privileged user to recover sensitive database credentials due to insufficient protection of stored credential material. Read More 1 Affected Product PowerLogic Engineering Suite (PLES) Versions prior to 2.36.3 Product Status: fixed, known_affected Remediations Vendor fix Version 2.36.3 of PowerLogic Engineering Suite (PLES) includes a fix for this vulnerability and is available for download here: https://www.</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
 </item>
@@ -787,14 +795,6 @@
 <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
 <guid isPermaLink="false">/node/25928</guid>
 <description>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Google Brotli Decoder are affected: CIPOptimize vers:intdot/25.1|26.1 (CVE-2026-111497) Easy Modicon M310 vers:all/* (CVE-2026-111497) Modicon Device Manager vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert Platform vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert vers:all/* (CVE-2026-111497) EcoStruxure™ Machine Expert vers:all/* (CVE-2026-111497) EcoSUI WebHMI vers:intdot/&lt;5.1.0.0, 5.1.0.0 (CVE-2026-111497) Cybersecurity Application Platform vers:all/* (CVE-2026-111497) Plant iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant Integrate iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant iT LMS vers:intdot/&gt;=4.0 (C</description>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<source>CISA Advisories</source>
-</item>
-<item>
-<title>Siemens debsbom</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
-<guid isPermaLink="false">/node/25943</guid>
-<description>View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-137897 Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified. Read More 1 Affected Product debsbom &lt; V0.11.0 Product Status: known_affected Remediations Vendor fix Update to V0.11.0 or later version Additional Metrics Relevant CWE: CWE-354 Improper Validation of Integrity Check Value CVSS Version Base Score Base Severity Vector String 3.1 3.1 LOW CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measu</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
 </item>
