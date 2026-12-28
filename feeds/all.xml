@@ -4,8 +4,232 @@
 <title>BH Media Feeds - All topics</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: All topics</description>
-<lastBuildDate>Sun, 27 Dec 2026 22:15:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 06:28:26 +0000</lastBuildDate>
 <atom:link href="feeds/all.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
+<link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</guid>
+<description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project&apos;s GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw</description>
+<pubDate>Mon, 28 Dec 2026 11:16:55 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>‘Bridgerton’ Season 5 Unveils First Look as Netflix Confirms Major Release Change</title>
+<link>https://movieweb.com/bridgerton-season-5-first-look/</link>
+<guid isPermaLink="false">https://movieweb.com/bridgerton-season-5-first-look/</guid>
+<description>The Shondaland series is returning to a format many fans will appreciate.</description>
+<pubDate>Mon, 28 Dec 2026 05:39:03 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>‘Obsession’ Meets ‘Nightmare on Elm Street’ in Forgotten Gothic Thriller &apos; I, Madman&apos;</title>
+<link>https://collider.com/i-madman-obsession-streaming-free-tubi-december-2026/</link>
+<guid isPermaLink="false">https://collider.com/i-madman-obsession-streaming-free-tubi-december-2026/</guid>
+<description>The forgotten 1986 gothic thriller I, Madman, now streaming on Tubi, evokes A Nightmare on Elm Street and Obsession, and deserves to be revisited.</description>
+<pubDate>Mon, 28 Dec 2026 05:14:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>This Often-Ignored Scene in &apos;Alice in Wonderland&apos; Is the Perfect Mix of Mundane and Strange</title>
+<link>https://collider.com/alice-in-wonderland-book-puppy-scene/</link>
+<guid isPermaLink="false">https://collider.com/alice-in-wonderland-book-puppy-scene/</guid>
+<description>The most out-of-place scene in Alice in Wonderland concerns not talking animals or other nonsense, but a perfectly normal game of chase with a puppy.</description>
+<pubDate>Mon, 28 Dec 2026 05:05:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>7 Years Later, Pierce Brosnan&apos;s Gritty Western Series Is &apos;Yellowstone&apos;s Best Replacement</title>
+<link>https://collider.com/the-son-western-amc-pierce-brosnan-yellowstone-replacement/</link>
+<guid isPermaLink="false">https://collider.com/the-son-western-amc-pierce-brosnan-yellowstone-replacement/</guid>
+<description>Pierce Brosnan&apos;s gritty Western series The Son is a must-watch for fans of Taylor Sheridan&apos;s Yellowstone.</description>
+<pubDate>Mon, 28 Dec 2026 05:00:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Before ‘Deadwood,’ This Epic Western Was the Greatest and Now It’s Streaming for Free</title>
+<link>https://collider.com/greatest-western-before-deadwood-lonesome-dove-streaming-free/</link>
+<guid isPermaLink="false">https://collider.com/greatest-western-before-deadwood-lonesome-dove-streaming-free/</guid>
+<description>Stream all four parts of Lonesome Dove, the classic Western starring Robert Duvall and Tommy Lee Jones, free in the U.S. on Pluto TV, Plex, and Tubi.</description>
+<pubDate>Mon, 28 Dec 2026 04:49:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>The 7 Most Important Movies in Thriller History</title>
+<link>https://collider.com/most-important-movies-thriller-history/</link>
+<guid isPermaLink="false">https://collider.com/most-important-movies-thriller-history/</guid>
+<description>From legendary classics like Psycho to modern masterpieces like Parasite, these thriller movies are the most important in the genre&apos;s long history.</description>
+<pubDate>Mon, 28 Dec 2026 04:48:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Intruder Breached Mistral AI&apos;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+<link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
+<description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer&apos;s source code from GitHub repositories, files uploaded to Vibe,</description>
+<pubDate>Mon, 28 Dec 2026 10:04:56 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>6 Books To Read if You Love &apos;The Gilded Age&apos;</title>
+<link>https://collider.com/books-like-the-gilded-age-hbo/</link>
+<guid isPermaLink="false">https://collider.com/books-like-the-gilded-age-hbo/</guid>
+<description>While you wait for The Gilded Age Season 5, be sure to check out books like Julian Fellowes’ Belgravia and Edith Wharton’s The Age of Innocence.</description>
+<pubDate>Mon, 28 Dec 2026 04:22:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>21 Years Ago, Anne Hathaway’s Very R-Rated Thriller Officially Transformed Her Career</title>
+<link>https://collider.com/anne-hathaway-crime-thriller-havoc-streaming-december-2026/</link>
+<guid isPermaLink="false">https://collider.com/anne-hathaway-crime-thriller-havoc-streaming-december-2026/</guid>
+<description>Anne Hathaway followed the second Princess Diaries with the controversial crime drama Havoc, which showed her in a very different light.</description>
+<pubDate>Mon, 28 Dec 2026 04:19:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
+<link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</guid>
+<description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as</description>
+<pubDate>Mon, 28 Dec 2026 09:46:20 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>23 Years Later, &apos;Finding Nemo&apos;s Best Quote Remains the Greatest in Disney History</title>
+<link>https://collider.com/best-disney-quote-all-time-finding-nemo/</link>
+<guid isPermaLink="false">https://collider.com/best-disney-quote-all-time-finding-nemo/</guid>
+<description>A single character in the Pixar classic Finding Nemo defined the Disney legacy with a great quote.</description>
+<pubDate>Mon, 28 Dec 2026 03:59:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Prime Video’s 8-Part WWII Miniseries Has No Bad Episodes</title>
+<link>https://collider.com/prime-video-best-ww2-miniseries-a-small-light/</link>
+<guid isPermaLink="false">https://collider.com/prime-video-best-ww2-miniseries-a-small-light/</guid>
+<description>In 2023, National Geographic released one of its best series to date in the WWII miniseries A Small Light, now on Prime Video.</description>
+<pubDate>Mon, 28 Dec 2026 03:55:12 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
+<link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
+<description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can</description>
+<pubDate>Mon, 28 Dec 2026 09:19:24 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”</title>
+<link>https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/</link>
+<guid isPermaLink="false">https://deadline.com/?p=1237259109</guid>
+<description>Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.” Following the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red figure […]</description>
+<pubDate>Mon, 28 Dec 2026 03:30:42 +0000</pubDate>
+<source>Deadline Film</source>
+</item>
+<item>
+<title>The 12 Best MCU Movie Villains, Ranked</title>
+<link>https://movieweb.com/mcu-best-villains/</link>
+<guid isPermaLink="false">https://movieweb.com/mcu-best-villains/</guid>
+<description>The MCU has some of the best antagonists to grace the big screen.</description>
+<pubDate>Mon, 28 Dec 2026 03:30:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+<link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</guid>
+<description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor&apos;s strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the</description>
+<pubDate>Mon, 28 Dec 2026 08:34:29 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Guy Ritchie’s (Very) R-Rated Crime Thriller Officially Surges on Netflix</title>
+<link>https://collider.com/guy-ritchie-the-gentlemen-tv-show-100-million-views-netflix/</link>
+<guid isPermaLink="false">https://collider.com/guy-ritchie-the-gentlemen-tv-show-100-million-views-netflix/</guid>
+<description>Guy Ritchie&apos;s Netflix crime show officially hits 100 million views before it returns for Season 3. Find out more details here.</description>
+<pubDate>Mon, 28 Dec 2026 03:00:22 +0000</pubDate>
+<source>Collider</source>
+</item>
+<item>
+<title>Brad Pitt&apos;s New 101-Minute Action Thriller Hit Officially Becomes the No. 1 Movie After Streaming Debut</title>
+<link>https://movieweb.com/heart-of-the-beast-paramount-december-2026/</link>
+<guid isPermaLink="false">https://movieweb.com/heart-of-the-beast-paramount-december-2026/</guid>
+<description>Brad Pitt&apos;s latest action thriller has wasted no time climbing the streaming charts.</description>
+<pubDate>Mon, 28 Dec 2026 02:30:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Sam Worthington &amp; Jim Caviezel&apos;s New Historical Epic Faces Box Office Setback as It Exits 1,500+ Theaters</title>
+<link>https://movieweb.com/zero-ad-box-office-update-december-2026/</link>
+<guid isPermaLink="false">https://movieweb.com/zero-ad-box-office-update-december-2026/</guid>
+<description>Its Christmas box office run has taken a sharp turn.</description>
+<pubDate>Mon, 28 Dec 2026 01:30:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her</title>
+<link>https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/</link>
+<guid isPermaLink="false">https://deadline.com/?p=1237259098</guid>
+<description>Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the Telegraph in 2008, “My daughter takes precedence over everything. I go to all the […]</description>
+<pubDate>Mon, 28 Dec 2026 01:25:49 +0000</pubDate>
+<source>Deadline Film</source>
+</item>
+<item>
+<title>The 10 Most Influential Martial Arts Stars of the 21st Century</title>
+<link>https://movieweb.com/influential-martial-arts-stars-21st-century/</link>
+<guid isPermaLink="false">https://movieweb.com/influential-martial-arts-stars-21st-century/</guid>
+<description>From icons that shaped the genre to new faces that redefined action, these influential martial arts stars pushed the envelope.</description>
+<pubDate>Mon, 28 Dec 2026 01:01:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Jason Statham&apos;s 95-Minute &quot;John Wick Meets Die Hard&quot; Action Thriller Flop Is Officially a Streaming Hit</title>
+<link>https://movieweb.com/mutiny-jason-statham-action-thriller-streaming-hit-2026/</link>
+<guid isPermaLink="false">https://movieweb.com/mutiny-jason-statham-action-thriller-streaming-hit-2026/</guid>
+<description>After leaking and bombing, The Stath&apos;s latest action movie finds streaming redemption.</description>
+<pubDate>Mon, 28 Dec 2026 00:30:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Yellowstone: 10 John Dutton Quotes That Live Rent-Free In Our Heads</title>
+<link>https://movieweb.com/yellowstone-john-dutton-best-quotes/</link>
+<guid isPermaLink="false">https://movieweb.com/yellowstone-john-dutton-best-quotes/</guid>
+<description>From bits of advice to philosophical musings, Kevin Costner&apos;s John Dutton dished out several iconic lines across the five seasons of Yellowstone.</description>
+<pubDate>Mon, 28 Dec 2026 00:01:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar</title>
+<link>https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar</link>
+<guid isPermaLink="false">69b2afd8-9b06-4fb6-8431-6cc2f49f4772</guid>
+<description>The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as &quot;protected environments.&quot;</description>
+<pubDate>Sun, 27 Dec 2026 23:28:33 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Apple TV’s Historical Drama With 83% on Rotten Tomatoes Is Perfect from Start to Finish</title>
+<link>https://movieweb.com/lessons-in-chemistry-streaming-recommendation/</link>
+<guid isPermaLink="false">https://movieweb.com/lessons-in-chemistry-streaming-recommendation/</guid>
+<description>Among Apple TV&apos;s notable historical drama shows is one that celebrates women&apos;s empowerment, condemns racism, and encourages entrepreneurship.</description>
+<pubDate>Sun, 27 Dec 2026 23:00:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
+<item>
+<title>David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’</title>
+<link>https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/</link>
+<guid isPermaLink="false">https://variety.com/?p=1236984831</guid>
+<description>Months after “Supergirl” and “10 Things I Hate About You” star David Krumholtz announced he was putting his acting career on pause, he is now clarifying that he didn’t mean he would “stop acting” and “just run away,” but rather wanted to take some time to be “in service” to others. Krumholtz made the admission […]</description>
+<pubDate>Sun, 27 Dec 2026 22:46:42 +0000</pubDate>
+<source>Variety Film</source>
+</item>
+<item>
+<title>&apos;Lioness&apos; &amp; &apos;Landman&apos; Are Good, But Paramount&apos;s 515-Episode Crime Series Is a 1000-Day Streaming Hit</title>
+<link>https://movieweb.com/ncis-stream-paramount-december-2026/</link>
+<guid isPermaLink="false">https://movieweb.com/ncis-stream-paramount-december-2026/</guid>
+<description>The hit series returns with new episodes in January 2027.</description>
+<pubDate>Sun, 27 Dec 2026 22:30:16 +0000</pubDate>
+<source>MovieWeb</source>
+</item>
 <item>
 <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
 <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
@@ -13,14 +237,6 @@
 <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;</description>
 <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
 <source>TechCrunch</source>
-</item>
-<item>
-<title>&apos;Modern Family&apos; Meets &apos;That &apos;70s Show&apos; in Fox’s Forgotten 5-Part Sitcom</title>
-<link>https://collider.com/modern-family-meets-that-70s-show-in-foxs-forgotten-5-part-sitcom/</link>
-<guid isPermaLink="false">https://collider.com/modern-family-meets-that-70s-show-in-foxs-forgotten-5-part-sitcom/</guid>
-<description>The forgotten sitcom Grounded for Life, starring Megyn Price and Donal Logue, follows two young parents learning to grow up alongside their kids.</description>
-<pubDate>Sun, 27 Dec 2026 22:14:12 +0000</pubDate>
-<source>Collider</source>
 </item>
 <item>
 <title>Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack</title>
@@ -39,14 +255,6 @@
 <source>MovieWeb</source>
 </item>
 <item>
-<title>Hulu’s Hit Sci-Fi Series With Over 13 Billion Minutes Watched Officially Ends in 2027</title>
-<link>https://collider.com/hulu-paradise-season-3-release-date-2027/</link>
-<guid isPermaLink="false">https://collider.com/hulu-paradise-season-3-release-date-2027/</guid>
-<description>Hulu&apos;s beloved sci-fi series with over 13 billion minutes watched across its first two seasons returns with its final outing in 2027.</description>
-<pubDate>Sun, 27 Dec 2026 22:00:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
 <title>Tired of doomscrolling? Try these apps instead</title>
 <link>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3102406</guid>
@@ -55,36 +263,12 @@
 <source>TechCrunch</source>
 </item>
 <item>
-<title>The Greatest Sci-Fi Miniseries Will Rip Your Heart Out 5 Years Later</title>
-<link>https://collider.com/greatest-sci-fi-miniseries-station-eleven-hbo-max/</link>
-<guid isPermaLink="false">https://collider.com/greatest-sci-fi-miniseries-station-eleven-hbo-max/</guid>
-<description>HBO Max’s Station Eleven is a 10-episode sci-fi miniseries starring Mackenzie Davis and Himesh Patel as survivors of a devastating pandemic.</description>
-<pubDate>Sun, 27 Dec 2026 21:48:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>9 Years Later, CBS&apos; Canceled 138-Episode Series Hits Half a Billion Minutes Viewed</title>
-<link>https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/</link>
-<guid isPermaLink="false">https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/</guid>
-<description>It pays for a show to produce over 100 episodes, and it pays even better if those episodes are on Netflix.</description>
-<pubDate>Sun, 27 Dec 2026 21:45:57 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the New Movie</title>
-<link>https://collider.com/taylor-sheridan-sicario-streaming-success-apple-tv-december-2026/</link>
-<guid isPermaLink="false">https://collider.com/taylor-sheridan-sicario-streaming-success-apple-tv-december-2026/</guid>
-<description>Taylor Sheridan&apos;s two-hour neo-Western has officially become one of Apple TV&apos;s most-watched movies of 2026.</description>
-<pubDate>Sun, 27 Dec 2026 21:31:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>30 Years Later, George R.R. Martin’s Best Line Is Still the Most Powerful Quote in Modern Fantasy</title>
-<link>https://movieweb.com/asoiaf-george-martin-war-quote/</link>
-<guid isPermaLink="false">https://movieweb.com/asoiaf-george-martin-war-quote/</guid>
-<description>&apos;A Song of Ice and Fire&apos; understands how unfair power dynamics affect the innocent, and George R.R. Martin&apos;s best quote proves it.</description>
-<pubDate>Sun, 27 Dec 2026 21:30:16 +0000</pubDate>
-<source>MovieWeb</source>
+<title>Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio &apos;Pathetic&apos;</title>
+<link>https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic</link>
+<guid isPermaLink="false">398c9723-1eb7-4b03-9eea-54ecc0ce64c6</guid>
+<description>Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company &quot;pathetic&quot; and &quot;embarrassing,&quot; only to realize she &quot;got phished by a phony&quot; link.</description>
+<pubDate>Sun, 27 Dec 2026 21:42:41 +0000</pubDate>
+<source>IGN</source>
 </item>
 <item>
 <title>Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts</title>
@@ -103,46 +287,6 @@
 <source>Deadline Film</source>
 </item>
 <item>
-<title>6 Elite Children’s Books That Defined the 1990s</title>
-<link>https://collider.com/childrens-books-defined-the-1990s/</link>
-<guid isPermaLink="false">https://collider.com/childrens-books-defined-the-1990s/</guid>
-<description>From Harry Potter to Holes and The Giver, these six children’s books shaped what kids read in the 1990s and beyond, ranked.</description>
-<pubDate>Sun, 27 Dec 2026 21:27:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>Valime Se Pehle Abu Bakar Se Baat Karna Band!😵 | Dar e Nijaat</title>
-<link>https://www.youtube.com/watch?v=Z2FiNjI1lY4</link>
-<guid isPermaLink="false">yt:video:Z2FiNjI1lY4</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 21:00:34 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Prime Video&apos;s Detective Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes</title>
-<link>https://movieweb.com/deadloch-streaming-recommendation/</link>
-<guid isPermaLink="false">https://movieweb.com/deadloch-streaming-recommendation/</guid>
-<description>Murder, mayhem, and morbid humor combine in this wildly irreverent crime thriller.</description>
-<pubDate>Sun, 27 Dec 2026 21:00:17 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>Alan Ritchson&apos;s Near-Perfect 4-Part Action Thriller Is Officially One of the Biggest Shows of 2026</title>
-<link>https://movieweb.com/reacher-alan-ritchson-prime-video-stream-hit-2026/</link>
-<guid isPermaLink="false">https://movieweb.com/reacher-alan-ritchson-prime-video-stream-hit-2026/</guid>
-<description>2026 has been huge for Ritchson, and this milestone might just be the most important yet.</description>
-<pubDate>Sun, 27 Dec 2026 21:00:17 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release</title>
-<link>https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/</link>
-<guid isPermaLink="false">https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/</guid>
-<description>Netflix is officially bringing back Stranger Things in 2028 with the first live-action spin-off series. Find out more about Other Worlds here.</description>
-<pubDate>Sun, 27 Dec 2026 21:00:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
 <title>Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’</title>
 <link>https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/</link>
 <guid isPermaLink="false">https://variety.com/?p=1236984803</guid>
@@ -159,76 +303,12 @@
 <source>TechCrunch</source>
 </item>
 <item>
-<title>Tum Mere Ghar Mein Kya Kar Rahi Ho?😡 | Rutba</title>
-<link>https://www.youtube.com/watch?v=pPZuM4s4Pmw</link>
-<guid isPermaLink="false">yt:video:pPZuM4s4Pmw</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 20:45:34 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Apple TV’s 2-Part Mystery Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes</title>
-<link>https://collider.com/bad-sisters-apple-tv-mystery-thriller-perfect-rotten-tomatoes-score/</link>
-<guid isPermaLink="false">https://collider.com/bad-sisters-apple-tv-mystery-thriller-perfect-rotten-tomatoes-score/</guid>
-<description>Apple TV&apos;s Bad Sisters perfectly blends dark comedy, family drama, and murder mystery, so it&apos;s no surprise it&apos;s earned 100% on Rotten Tomatoes.</description>
-<pubDate>Sun, 27 Dec 2026 20:42:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>‘The Rookie’ Spinoff Gets Major Crossover Update as Showrunner Confirms OG Icons’ Return</title>
-<link>https://movieweb.com/abc-the-rookie-north-crossover-update/</link>
-<guid isPermaLink="false">https://movieweb.com/abc-the-rookie-north-crossover-update/</guid>
-<description>Showrunner Alexi Hawley hints at a playful clash between Alex Holland and Tim, while keeping one visit under wraps.</description>
-<pubDate>Sun, 27 Dec 2026 20:30:39 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>Forget ‘Tulsa King,’ Jason Bateman’s 8-Episode Netflix Series Is a Crime Thriller You Can Binge in a Day</title>
-<link>https://movieweb.com/black-rabbit-netflix-recommendation/</link>
-<guid isPermaLink="false">https://movieweb.com/black-rabbit-netflix-recommendation/</guid>
-<description>Netflix&apos;s story of two brothers knows precisely how to escalate tension and dread, and its setting is where &apos;Tulsa King&apos; is heading next.</description>
-<pubDate>Sun, 27 Dec 2026 20:30:16 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>Taylor Sheridan Officially Brings Back 2 ‘Yellowstone’ Spin-Offs in 2027</title>
-<link>https://collider.com/taylor-sheridan-marshals-dutton-ranch-2027-return/</link>
-<guid isPermaLink="false">https://collider.com/taylor-sheridan-marshals-dutton-ranch-2027-return/</guid>
-<description>Taylor Sheridan officially brings back a pair of Yellowstone spin-offs for new seasons in 2027. Find out more details here.</description>
-<pubDate>Sun, 27 Dec 2026 20:30:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>Mein Sirf Aap Ko Sochti Hun!❤️💯 | Lagan Lagi</title>
-<link>https://www.youtube.com/watch?v=eCxMhPg6DVY</link>
-<guid isPermaLink="false">yt:video:eCxMhPg6DVY</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 20:30:05 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Sarah Jessica Parker and Rachel McAdams&apos; Long-Awaited Movie Sequel Hits Major Production Milestone After 21 Years</title>
-<link>https://movieweb.com/the-families-stone-sarah-jessica-parker-rachel-mcadams/</link>
-<guid isPermaLink="false">https://movieweb.com/the-families-stone-sarah-jessica-parker-rachel-mcadams/</guid>
-<description>The entire cast is getting back together, save one member.</description>
-<pubDate>Sun, 27 Dec 2026 20:28:40 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
 <title>Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office</title>
 <link>https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office</link>
 <guid isPermaLink="false">3de06392-e6d2-45fa-b912-781b65e2892b</guid>
 <description>Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.</description>
 <pubDate>Sun, 27 Dec 2026 20:27:11 +0000</pubDate>
 <source>IGN</source>
-</item>
-<item>
-<title>Khushbakht Zinda Hai..!!😵 | Dar e Nijaat</title>
-<link>https://www.youtube.com/watch?v=hZ60LyBCO0Y</link>
-<guid isPermaLink="false">yt:video:hZ60LyBCO0Y</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 20:10:27 +0000</pubDate>
-<source>ARY Digital</source>
 </item>
 <item>
 <title>Intel&apos;s Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux</title>
@@ -239,60 +319,12 @@
 <source>Phoronix</source>
 </item>
 <item>
-<title>‘The Pitt’ Is Great, but This 427-Episode Series Scored 144 Million Views on Netflix in 1 Month</title>
-<link>https://movieweb.com/greys-anatomy-views-netflix/</link>
-<guid isPermaLink="false">https://movieweb.com/greys-anatomy-views-netflix/</guid>
-<description>Even after two decades on the air, it still has viewers hooked.</description>
-<pubDate>Sun, 27 Dec 2026 20:00:17 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>The 10 Best Action Movies of 2026, Ranked</title>
-<link>https://movieweb.com/best-action-movies-2026/</link>
-<guid isPermaLink="false">https://movieweb.com/best-action-movies-2026/</guid>
-<description>2026 wound up with an entertaining portfolio of action movies, and with a new crop of action stars on the rise the genre&apos;s future remains bright.</description>
-<pubDate>Sun, 27 Dec 2026 20:00:17 +0000</pubDate>
-<source>MovieWeb</source>
-</item>
-<item>
-<title>Fox’s Hit 3-Part Crime Thriller Officially Returns in 2027</title>
-<link>https://collider.com/murder-in-a-small-town-season-3-premiere-date-fox-2027/</link>
-<guid isPermaLink="false">https://collider.com/murder-in-a-small-town-season-3-premiere-date-fox-2027/</guid>
-<description>Fox&apos;s overlooked sleeper hit crime drama returns for its third season next year, over a year after the Season 2 finale ended on a cliffhanger.</description>
-<pubDate>Sun, 27 Dec 2026 20:00:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
-<title>Mujhse Mera Ghar Cheen Liya!😢💔 | Lagan Lagi</title>
-<link>https://www.youtube.com/watch?v=ao94PvsH-vg</link>
-<guid isPermaLink="false">yt:video:ao94PvsH-vg</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 19:50:37 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>10 Greatest Mystery Movies of All Time, Ranked</title>
-<link>https://collider.com/greatest-mystery-movies-of-all-time-ranked/</link>
-<guid isPermaLink="false">https://collider.com/greatest-mystery-movies-of-all-time-ranked/</guid>
-<description>The Prestige, Clue, Chinatown, North by Northwest, Citizen Kane, and more make up our list of the best mystery movies of all time.</description>
-<pubDate>Sun, 27 Dec 2026 19:50:12 +0000</pubDate>
-<source>Collider</source>
-</item>
-<item>
 <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
 <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3203724</guid>
 <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
 <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
 <source>TechCrunch</source>
-</item>
-<item>
-<title>Hadi Aysa Nahi Kar Sakta!😰 | Rutba</title>
-<link>https://www.youtube.com/watch?v=ZUrXepgcj3E</link>
-<guid isPermaLink="false">yt:video:ZUrXepgcj3E</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 19:30:07 +0000</pubDate>
-<source>ARY Digital</source>
 </item>
 <item>
 <title>Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines</title>
@@ -303,92 +335,12 @@
 <source>Deadline Film</source>
 </item>
 <item>
-<title>Aap Khud Ko Qasoor War Mat Samjhein!🙄 | Mera Ghar</title>
-<link>https://www.youtube.com/watch?v=hlXuB11A7CU</link>
-<guid isPermaLink="false">yt:video:hlXuB11A7CU</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 19:10:23 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Sadia mein aagya ki zindagi tumhare sath guzaarna chahta hoo...!! #humbhijilain #expresstv</title>
-<link>https://www.youtube.com/shorts/ExhRJ0kVHQI</link>
-<guid isPermaLink="false">yt:video:ExhRJ0kVHQI</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:55:31 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Adhi Raat Ghar Se Kue Nikal Diya! #MohabbatMukhtasir #UsamaKhan #MadihaImam</title>
-<link>https://www.youtube.com/watch?v=DiXi3pgT8jo</link>
-<guid isPermaLink="false">yt:video:DiXi3pgT8jo</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:55:17 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>2.5 Crore for 15 Percent Equity! 💴 | #entrepreneurship #bazaar #shorts</title>
-<link>https://www.youtube.com/shorts/LPm_s-uNh5Y</link>
-<guid isPermaLink="false">yt:video:LPm_s-uNh5Y</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:55:11 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>An Amazing Walking Device Designed with Creativity and Innovation! #bazaar #shorts</title>
-<link>https://www.youtube.com/shorts/mswvzgVU6vg</link>
-<guid isPermaLink="false">yt:video:mswvzgVU6vg</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:55:08 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Impressed by an innovative startup idea and its incredible potential! | #bazaar #shorts</title>
-<link>https://www.youtube.com/shorts/L1A3LGr9-xA</link>
-<guid isPermaLink="false">yt:video:L1A3LGr9-xA</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:55:06 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Maaz Ko To Mein Choru Gi Nahi! #MohabbatMukhtasir #UsamaKhan #MadihaImam</title>
-<link>https://www.youtube.com/watch?v=yeZIf9qMnpc</link>
-<guid isPermaLink="false">yt:video:yeZIf9qMnpc</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:50:29 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Kya Khel Khelna Chahti Ho Tum?😡 | Lagan Lagi</title>
-<link>https://www.youtube.com/watch?v=nOqiIl_USUw</link>
-<guid isPermaLink="false">yt:video:nOqiIl_USUw</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:50:18 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Teray Khilaf Pakka Suboot Mila Hai..! #ZehareMohabbat #ZohaTauqeer #OmerShahzad - HUM TV</title>
-<link>https://www.youtube.com/watch?v=nXUee113LKk</link>
-<guid isPermaLink="false">yt:video:nXUee113LKk</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:47:38 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Mujhe Order Dena Nahi Aata Ahmer..! #nazeehazainab #zarasimohabbat - HUM TV</title>
-<link>https://www.youtube.com/watch?v=Zoh2F56ms04</link>
-<guid isPermaLink="false">yt:video:Zoh2F56ms04</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:45:31 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Tumne Mujhse Wada Kiya Tha!! #Ranjish #ExpressTV</title>
-<link>https://www.youtube.com/shorts/WnRAjhEXFIQ</link>
-<guid isPermaLink="false">yt:video:WnRAjhEXFIQ</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:45:01 +0000</pubDate>
-<source>Express Entertainment</source>
+<title>Is Binge Is Back at Netflix? Bridgerton and Wednesday Follow Retreat From Split Seasons</title>
+<link>https://www.whats-on-netflix.com/news/is-binge-is-back-at-netflix-bridgerton-and-wednesday-follow-retreat-from-split-seasons/</link>
+<guid isPermaLink="false">https://www.whats-on-netflix.com/?p=710183</guid>
+<description>If you’ve spent the last few years grumbling about Netflix chopping your favorite shows in half, Christmas came early. Well, on time. Bridgerton is going back to a full-season drop in 2027, Wednesday is reportedly...</description>
+<pubDate>Sun, 27 Dec 2026 18:57:46 +0000</pubDate>
+<source>What&apos;s on Netflix</source>
 </item>
 <item>
 <title>Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’</title>
@@ -397,134 +349,6 @@
 <description>Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered. Watson made the announcement on Instagram, sharing a photo from a shoot for The Shift with […]</description>
 <pubDate>Sun, 27 Dec 2026 18:40:07 +0000</pubDate>
 <source>Variety Film</source>
-</item>
-<item>
-<title>THE ART OF A POWERFUL PITCH!💡- The Gurus of #bazaar | #shorts</title>
-<link>https://www.youtube.com/shorts/zTzr1NIlPfU</link>
-<guid isPermaLink="false">yt:video:zTzr1NIlPfU</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:40:01 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Arham To Beqasoor Nikla! #ZehareMohabbat #ZohaTauqeer #OmerShahzad - HUM TV</title>
-<link>https://www.youtube.com/watch?v=FTAuKzL5AJ0</link>
-<guid isPermaLink="false">yt:video:FTAuKzL5AJ0</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:37:00 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Aakhri Saans Tak Tum Se Mohabbat Karo Ga..! #ZehareMohabbat #ZohaTauqeer #OmerShahzad - HUM TV</title>
-<link>https://www.youtube.com/watch?v=AAH_bpPWTTU</link>
-<guid isPermaLink="false">yt:video:AAH_bpPWTTU</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:35:37 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Arham Aur Ummama Ek Ho Gaye! #ZohaTauqeer #OmerShahzad</title>
-<link>https://www.youtube.com/shorts/rfS7nbdHV9Y</link>
-<guid isPermaLink="false">yt:video:rfS7nbdHV9Y</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:35:31 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Divorce Papers!😰 | Lagan Lagi | ARY Digital</title>
-<link>https://www.youtube.com/watch?v=Xq4JWzmRtGA</link>
-<guid isPermaLink="false">yt:video:Xq4JWzmRtGA</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:30:37 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Sahdi Karlu To Tumhara Kaya Ho Ga! #aangan#sajalaly #ahadrazamir #ahsankhan</title>
-<link>https://www.youtube.com/shorts/B3VrMZzXedM</link>
-<guid isPermaLink="false">yt:video:B3VrMZzXedM</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:30:34 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Maham Nay Danish Say Sadia Say Kiye Gaye Waday Ka Puch Liya 😥😮| Hum Bhi Ji Lain | Express TV</title>
-<link>https://www.youtube.com/watch?v=p16IzjoPm70</link>
-<guid isPermaLink="false">yt:video:p16IzjoPm70</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:30:25 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Menay Ahmer Ke Liye Khana Banaya Tha Ammi..! #nazeehazainab #zarasimohabbat - HUM TV</title>
-<link>https://www.youtube.com/watch?v=rHUqSAFAN2I</link>
-<guid isPermaLink="false">yt:video:rHUqSAFAN2I</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:30:20 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Main nahi chahti ke hamara walima ho..!! #humbhijilain #expresstv</title>
-<link>https://www.youtube.com/shorts/nwmT7ij-Lw4</link>
-<guid isPermaLink="false">yt:video:nwmT7ij-Lw4</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:30:00 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Kiya Qatal Tum Ne Kiya Tha Arham?? #ZehareMohabbat #ZohaTauqeer #OmerShahzad - HUM TV</title>
-<link>https://www.youtube.com/watch?v=kTdFq_BSXjE</link>
-<guid isPermaLink="false">yt:video:kTdFq_BSXjE</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:25:36 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Arham Mia Bore To Nahi Ho Gaye! #ZohaTauqeer #OmerShahzad</title>
-<link>https://www.youtube.com/shorts/F3j69Ox_8bg</link>
-<guid isPermaLink="false">yt:video:F3j69Ox_8bg</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:25:21 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Please Mujhe Maaf Kar Do Anzala..! #ZehareMohabbat #ZohaTauqeer #OmerShahzad - HUM TV</title>
-<link>https://www.youtube.com/watch?v=P01JgK7Vcu0</link>
-<guid isPermaLink="false">yt:video:P01JgK7Vcu0</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:20:35 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Bahi Qatil Hai Tumhara! #ZohaTauqeer #OmerShahzad</title>
-<link>https://www.youtube.com/shorts/-QnLvkhs-fc</link>
-<guid isPermaLink="false">yt:video:-QnLvkhs-fc</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:20:24 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Meethai Khao Hamza Ki Nokri Lagi Hai..! #nazeehazainab #zarasimohabbat - HUM TV</title>
-<link>https://www.youtube.com/watch?v=vFtArtRJZGE</link>
-<guid isPermaLink="false">yt:video:vFtArtRJZGE</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:18:26 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Aftab Ne Sach Bta Diya! #ZohaTauqeer #OmerShahzad</title>
-<link>https://www.youtube.com/shorts/KuWgjEu5vww</link>
-<guid isPermaLink="false">yt:video:KuWgjEu5vww</guid>
-<description>Published by HUM TV</description>
-<pubDate>Sun, 27 Dec 2026 18:15:25 +0000</pubDate>
-<source>HUM TV</source>
-</item>
-<item>
-<title>Ye Dukh Mujhse Dekha Nahi Jaraha!😢 | Mera Ghar</title>
-<link>https://www.youtube.com/watch?v=9EsJlWg6El8</link>
-<guid isPermaLink="false">yt:video:9EsJlWg6El8</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:10:08 +0000</pubDate>
-<source>ARY Digital</source>
 </item>
 <item>
 <title>The Best Deals Today: Metroid Ravenous, Konosuba Season 3 Blu-ray, Control Resonant, and More</title>
@@ -567,38 +391,6 @@
 <source>PC Gamer</source>
 </item>
 <item>
-<title>Neha, Aap Ro Kyun Rahi Hain #Ranjish #ExpressTV</title>
-<link>https://www.youtube.com/shorts/gFxWl5as2Ls</link>
-<guid isPermaLink="false">yt:video:gFxWl5as2Ls</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:00:33 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Basim abhi bhi chup chup kar sharmeen se batein karta hai | Qaul Qarar | Express TV</title>
-<link>https://www.youtube.com/watch?v=mcATXTcri5I</link>
-<guid isPermaLink="false">yt:video:mcATXTcri5I</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:00:32 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>❤️‍🩹 #sheheryarmunawar #durefishan #darenijaat #shorts</title>
-<link>https://www.youtube.com/shorts/CPCw16k_GU8</link>
-<guid isPermaLink="false">yt:video:CPCw16k_GU8</guid>
-<description>Published by ARY Digital</description>
-<pubDate>Sun, 27 Dec 2026 18:00:31 +0000</pubDate>
-<source>ARY Digital</source>
-</item>
-<item>
-<title>Tum dono hosh ke nakhun lo..!! #QaulQarar #expresstv</title>
-<link>https://www.youtube.com/shorts/y4rVsjNS7EM</link>
-<guid isPermaLink="false">yt:video:y4rVsjNS7EM</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 18:00:05 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
 <title>I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there</title>
 <link>https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/</link>
 <guid isPermaLink="false">fWHMjfbzYrDJ7H9iSxzBKi</guid>
@@ -613,22 +405,6 @@
 <description>A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “forever changing,” as she posted a Christmas tree ornament featuring a childhood photo of her and her mom. “It’s been 10 years […]</description>
 <pubDate>Sun, 27 Dec 2026 17:40:27 +0000</pubDate>
 <source>Deadline Film</source>
-</item>
-<item>
-<title>Sadia Baji Ko Naraz Karne Wala Koi Kaam Mat Karna..!! | Hum Bhi Ji Lain | Express TV</title>
-<link>https://www.youtube.com/watch?v=d_U46SanhC8</link>
-<guid isPermaLink="false">yt:video:d_U46SanhC8</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 17:30:38 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Khoon ke rishte bare khooni hote hain..!! #humbhijilain #expresstv</title>
-<link>https://www.youtube.com/shorts/JaV_Q3F8kL8</link>
-<guid isPermaLink="false">yt:video:JaV_Q3F8kL8</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 17:30:13 +0000</pubDate>
-<source>Express Entertainment</source>
 </item>
 <item>
 <title>Vodafone says cyberattack affected ‘limited information about some customers’</title>
@@ -663,22 +439,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Mein Aiza ki itni khidmaton ka kya sila de raha hoon..!! #QaulQarar #expresstv</title>
-<link>https://www.youtube.com/shorts/_Jkf3Aa55fM</link>
-<guid isPermaLink="false">yt:video:_Jkf3Aa55fM</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 17:00:24 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Aiza meri kitni care kar rahi hai or mein is khidmat ka kia sila deraha hon | Qaul Qarar |Express TV</title>
-<link>https://www.youtube.com/watch?v=K7LhpHfl8Uk</link>
-<guid isPermaLink="false">yt:video:K7LhpHfl8Uk</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 17:00:21 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
 <title>Asia-Pacific ends 2026 on high cyber alert</title>
 <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3203711</guid>
@@ -703,44 +463,12 @@
 <source>IGN</source>
 </item>
 <item>
-<title>Qaul Qarar | Episode 17 | Promo | Sat - Sun 8:00 PM | Only on Express TV</title>
-<link>https://www.youtube.com/watch?v=_JHQx5ryLSs</link>
-<guid isPermaLink="false">yt:video:_JHQx5ryLSs</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 16:45:29 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Qaul Qarar | Next Episode 17 | Promo | 📺 Only on Express Entertainment</title>
-<link>https://www.youtube.com/shorts/iwUA-Pbl98c</link>
-<guid isPermaLink="false">yt:video:iwUA-Pbl98c</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 16:45:15 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
 <title>Vodafone data breach exposes banking details of some UK customers</title>
 <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
 <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</guid>
 <description>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</description>
 <pubDate>Sun, 27 Dec 2026 11:40:59 -0500</pubDate>
 <source>BleepingComputer</source>
-</item>
-<item>
-<title>Qaul Qarar Episode 17 | Teaser | Mahnoor Sheikh | Arslan Naseer | Aamna Malick | Express Ent</title>
-<link>https://www.youtube.com/shorts/nPM9y3H2faA</link>
-<guid isPermaLink="false">yt:video:nPM9y3H2faA</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 16:30:27 +0000</pubDate>
-<source>Express Entertainment</source>
-</item>
-<item>
-<title>Qaul Qarar Episode 17 | Teaser | Mahnoor Sheikh | Arslan Naseer | Aamna Malick | Express Ent</title>
-<link>https://www.youtube.com/watch?v=BA9iqBj0e6c</link>
-<guid isPermaLink="false">yt:video:BA9iqBj0e6c</guid>
-<description>Published by Express Entertainment</description>
-<pubDate>Sun, 27 Dec 2026 16:30:23 +0000</pubDate>
-<source>Express Entertainment</source>
 </item>
 <item>
 <title>Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million</title>
@@ -805,6 +533,278 @@
 <description>The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto&apos;s music player since it […]</description>
 <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
 <source>The Verge</source>
+</item>
+<item>
+<title>There were some positives about PC hardware in 2026</title>
+<link>https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/</link>
+<guid isPermaLink="false">JENGwJ4azp7ZpYgCU8hZoK</guid>
+<description>It&apos;s not all doom and gloom.</description>
+<pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500</title>
+<link>https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/</link>
+<guid isPermaLink="false">HrvXouR5RJseEfgYSgTuFi</guid>
+<description>Affordable gear with the right idea.</description>
+<pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>How the Heck Did Bad Lieutenant Become a 34-Year-Old Franchise and Why Am I So Excited for the New One?</title>
+<link>https://www.ign.com/articles/how-did-bad-lieutenant-tokyo-become-a-34-year-old-franchise-and-why-am-i-so-excited</link>
+<guid isPermaLink="false">22273b0b-34ae-4e9a-bcd8-d4c45942f116</guid>
+<description>Bad Lieutenant: Tokyo is coming in 2027 from legendary director Takashi Miike (Ichi the Killer, Audition). Of course it is.</description>
+<pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</title>
+<link>https://www.phoronix.com/news/APITrace-15.0-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/APITrace-15.0-Released</guid>
+<description>One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...</description>
+<pubDate>Sun, 27 Dec 2026 08:27:10 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>GCC LLM Skills To Help Open-Source Compiler Developers</title>
+<link>https://www.phoronix.com/news/GCC-LLM-Skills</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/GCC-LLM-Skills</guid>
+<description>While the current GCC AI policy blocks any &quot;legally significant&quot; code contributions having LLM-generated content to the GNU Compiler Collection, it doesn&apos;t stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...</description>
+<pubDate>Sun, 27 Dec 2026 08:17:55 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue</title>
+<link>https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/</link>
+<guid isPermaLink="false">https://variety.com/?p=1236984527</guid>
+<description>Bollywood superstar Shah Rukh Khan has addressed the religious backlash to his action thriller “King” after a fight sequence set during the Hindu festival of Durga Puja was cut from the film, but protests have continued in parts of India. In a post on X on Saturday, two days after the film opened, Khan said […]</description>
+<pubDate>Sun, 27 Dec 2026 12:27:10 +0000</pubDate>
+<source>Variety Film</source>
+</item>
+<item>
+<title>How China’s EVs became an existential threat to the US</title>
+<link>https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit</link>
+<guid isPermaLink="false">https://www.theverge.com/?p=1060125</guid>
+<description>Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father&apos;s getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]</description>
+<pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+<source>The Verge</source>
+</item>
+<item>
+<title>XGody Gimbal N8 Projector Review: Outclassed by the Competition</title>
+<link>https://www.wired.com/review/xgody-gimbal-n8-projector/</link>
+<guid isPermaLink="false">6b22f043f30d6eb58d2befb1</guid>
+<description>This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.</description>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2</title>
+<link>https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/</link>
+<guid isPermaLink="false">Mx9MYgXzbJBFaxjiLDkwvB</guid>
+<description>Wooting pushed its gaming keyboard dominance to the next level this year.</description>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</guid>
+<description>While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...</description>
+<pubDate>Sun, 27 Dec 2026 06:37:41 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>The Dream of Cold Fusion Is Trying to Rise From the Dead</title>
+<link>https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/</link>
+<guid isPermaLink="false">6b1b11a71eefe0241eda7d89</guid>
+<description>Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.</description>
+<pubDate>Sun, 27 Dec 2026 11:30:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>Dav1d 1.6 Released With Much Greater Scalability For Today&apos;s High Core Count CPUs</title>
+<link>https://www.phoronix.com/news/dav1d-1.6-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/dav1d-1.6-Released</guid>
+<description>As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today&apos;s high core count processors...</description>
+<pubDate>Sun, 27 Dec 2026 06:18:30 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids &amp; Nova Lake</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Perf-Tools</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Perf-Tools</guid>
+<description>All of the tooling updates for Linux&apos;s perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...</description>
+<pubDate>Sun, 27 Dec 2026 06:11:27 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>The Best Air Quality Monitor for Outdoors and Indoors in 2026</title>
+<link>https://www.wired.com/story/best-air-quality-monitors/</link>
+<guid isPermaLink="false">6a8f2d0ad3e1aef7edef665b</guid>
+<description>These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.</description>
+<pubDate>Sun, 27 Dec 2026 11:05:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3</title>
+<link>https://www.phoronix.com/news/Asahi-Linux-EOY2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Asahi-Linux-EOY2026</guid>
+<description>Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...</description>
+<pubDate>Sun, 27 Dec 2026 06:00:46 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn</title>
+<link>https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/</link>
+<guid isPermaLink="false">6b1b1918ecd0320f632d06a0</guid>
+<description>After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.</description>
+<pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>Vibe Printing Is the Future of Manufacturing</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</link>
+<guid isPermaLink="false">6b1b175a8bedcbea2e92cce5</guid>
+<description>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.</description>
+<pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>Climate Change Is Coming for Your Cup of Coffee</title>
+<link>https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/</link>
+<guid isPermaLink="false">6b11edb5dc208911efd0f2ec</guid>
+<description>With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.</description>
+<pubDate>Sun, 27 Dec 2026 10:30:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>It’s Official. I’m a Widget Guy Now</title>
+<link>https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/</link>
+<guid isPermaLink="false">6b217797bfb402530cb905f5</guid>
+<description>After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.</description>
+<pubDate>Sun, 27 Dec 2026 10:30:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>AT&amp;T vs. Verizon: Strengths and Weaknesses of the Best Plans</title>
+<link>https://www.wired.com/story/att-vs-verizon/</link>
+<guid isPermaLink="false">6b2925e37236c73bae2114e1</guid>
+<description>AT&amp;T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.</description>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword&apos;s perfect final boss fight will stay with me forever</title>
+<link>https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026</link>
+<guid isPermaLink="false">https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026</guid>
+<description>As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read more</description>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
+<source>Eurogamer</source>
+</item>
+<item>
+<title>I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</title>
+<link>https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon</link>
+<guid isPermaLink="false">6b2ce65af97c85000198b783</guid>
+<description>In Train Station Tycoon, you don&apos;t just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.</description>
+<pubDate>Sun, 27 Dec 2026 13:16:19 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Robert Eggers Says His &amp; Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West &amp; Johnny Depp “Beat Us To It”</title>
+<link>https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/</link>
+<guid isPermaLink="false">https://deadline.com/?p=1237258945</guid>
+<description>Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, which was set to star his longtime collaborator Dafoe as Ebenezer Scrooge. “I mean, Willam […]</description>
+<pubDate>Sun, 27 Dec 2026 04:30:52 +0000</pubDate>
+<source>Deadline Film</source>
+</item>
+<item>
+<title>Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</title>
+<link>https://www.phoronix.com/news/Shotcut-27.1-Alpha</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Shotcut-27.1-Alpha</guid>
+<description>Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...</description>
+<pubDate>Sat, 26 Dec 2026 20:28:20 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Microsoft Helps Optimize Linux Boot Process For Many-Core Systems</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Workqueue</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Workqueue</guid>
+<description>Thank Microsoft for the latest micro-optimization to the Linux kernel&apos;s boot process when booting many-core servers or VMs...</description>
+<pubDate>Sat, 26 Dec 2026 18:11:06 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’</title>
+<link>https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/</link>
+<guid isPermaLink="false">https://variety.com/?p=1236984634</guid>
+<description>A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson he should’ve played the fictional billionaire in the films. While appearing on a recent episode […]</description>
+<pubDate>Sat, 26 Dec 2026 22:28:28 +0000</pubDate>
+<source>Variety Film</source>
+</item>
+<item>
+<title>The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More</title>
+<link>https://www.ign.com/articles/best-deals-for-december-26-2026</link>
+<guid isPermaLink="false">19414293-8554-4439-98ce-683898114b62</guid>
+<description>Published by IGN</description>
+<pubDate>Sat, 26 Dec 2026 22:16:49 +0000</pubDate>
+<source>IGN</source>
+</item>
+<item>
+<title>Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines</title>
+<link>https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/</link>
+<guid isPermaLink="false">https://variety.com/?p=1236984605</guid>
+<description>Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages. Shutter flash: there’s […]</description>
+<pubDate>Sat, 26 Dec 2026 21:47:25 +0000</pubDate>
+<source>Variety Film</source>
+</item>
+<item>
+<title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+<link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203707</guid>
+<description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
+<pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
+<item>
+<title>It’s a tough time for influencers</title>
+<link>https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203705</guid>
+<description>There’s been a sharp downturn in the financial prospects for most influencers.</description>
+<pubDate>Sat, 26 Dec 2026 20:56:38 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
+<item>
+<title>NTFS Driver Lands O_TMPFILE Support &amp; Many Fixes For Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-NTFS</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-NTFS</guid>
+<description>The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...</description>
+<pubDate>Sat, 26 Dec 2026 14:55:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>The criminally overlooked Jak &amp; Daxter racing game has joined the original trio on PC with an unofficial port</title>
+<link>https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/</link>
+<guid isPermaLink="false">dzxUbcNQXvETYS9An2D6nc</guid>
+<description>Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.</description>
+<pubDate>Sat, 26 Dec 2026 19:44:26 +0000</pubDate>
+<source>PC Gamer</source>
+</item>
+<item>
+<title>‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo &amp; Juliet’: ‘It’s Night and Day’</title>
+<link>https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/</link>
+<guid isPermaLink="false">https://variety.com/?p=1236982752</guid>
+<description>“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We were both happy that we found each other and we could geek out over that stuff,” Carolan says. “We became good mates quickly, and we’d talk about doing […]</description>
+<pubDate>Sat, 26 Dec 2026 19:15:00 +0000</pubDate>
+<source>Variety Film</source>
+</item>
+<item>
+<title>10 Of The Biggest Breakout Stars Of 2026</title>
+<link>https://deadline.com/lists/10-breakout-stars-2026-inde-navarrette-jafaar-jackson/</link>
+<guid isPermaLink="false">https://deadline.com/?post_type=pmc_list&amp;p=1237255837</guid>
+<description>From Inde Navarrette’s undeniable star power in Obsession to Anthony Ippolito as a pitch-perfect Sylvester Stallone in I Play Rocky, the spot-on Jafaar Jackson in Michael or musician-turned-first-time-actor Guitarricadelafuente in La Bola Negra, we’re witnessing a new generation of emerging stars. And from the stage to the screen, we have well-known theater actors breaking out […]</description>
+<pubDate>Sat, 26 Dec 2026 18:30:00 +0000</pubDate>
+<source>Deadline Film</source>
 </item>
 </channel>
 </rss>
