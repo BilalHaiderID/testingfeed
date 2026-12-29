@@ -4,8 +4,16 @@
 <title>BH Media Feeds - Technology &amp; AI</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Technology &amp; AI</description>
-<lastBuildDate>Mon, 28 Dec 2026 22:27:18 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:04:51 +0000</lastBuildDate>
 <atom:link href="feeds/technology-ai.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+<link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203814</guid>
+<description>AI hasn&apos;t brought a job apocalypse yet, but it&apos;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
+<pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
 <item>
 <title>Can a word-guessing game keep AI under control?</title>
 <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
@@ -439,14 +447,6 @@
 <source>TechCrunch</source>
 </item>
 <item>
-<title>The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</title>
-<link>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3202409</guid>
-<description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
-<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
-<source>TechCrunch</source>
-</item>
-<item>
 <title>Do You Need the Apple Pencil for Your iPhone Duo?</title>
 <link>https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/</link>
 <guid isPermaLink="false">6b2183d0e5084cb65f05347f</guid>
@@ -487,18 +487,18 @@
 <source>WIRED</source>
 </item>
 <item>
-<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
-<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/</link>
-<guid isPermaLink="false">6b04ac51c433b8421f8e9d83</guid>
-<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<source>WIRED</source>
-</item>
-<item>
 <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
 <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
 <guid isPermaLink="false">6b2079662b4f72f4b90bcb23</guid>
 <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
+<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/</link>
+<guid isPermaLink="false">6b04ac51c433b8421f8e9d83</guid>
+<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
 <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
 <source>WIRED</source>
 </item>
@@ -751,18 +751,18 @@
 <source>WIRED</source>
 </item>
 <item>
-<title>The Waymo Wars Are Just Beginning</title>
-<link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi/</link>
-<guid isPermaLink="false">6b1afc5bbaa49540caa111f1</guid>
-<description>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</description>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<source>WIRED</source>
-</item>
-<item>
 <title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
 <link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/</link>
 <guid isPermaLink="false">6b1afa2afce813970d6c840a</guid>
 <description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>The Waymo Wars Are Just Beginning</title>
+<link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi/</link>
+<guid isPermaLink="false">6b1afc5bbaa49540caa111f1</guid>
+<description>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</description>
 <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
 <source>WIRED</source>
 </item>

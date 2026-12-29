@@ -4,8 +4,24 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Mon, 28 Dec 2026 22:27:21 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:04:54 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The &quot;Gadget Driver Mess&quot;</title>
+<link>https://www.phoronix.com/news/Linux-7.5-USB</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-USB</guid>
+<description>Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...</description>
+<pubDate>Mon, 28 Dec 2026 20:47:58 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux music widget CoverGloobus recreated as a GNOME extension</title>
+<link>https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347762</guid>
+<description>If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a GNOME Shell extension with 82 classic themes bundled inside (some made by me in 2009, not that I was asked if it was okay to redistribute them now – tsk). Apps like this (macOS had CoverSutra, Windows users went wild for Rainmeter) weren’t just for eye candy (though looking blingy in screenshot was a big part of the appeal). Back in […] You&apos;re reading Linux music widget CoverGloobus recreated as a GNOME extension , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Tue, 29 Dec 2026 01:14:12 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
 <item>
 <title>Linux Staging Area&apos;s Future Unknown With Running Out Of Low-Hanging Fruit</title>
 <link>https://www.phoronix.com/news/Linux-7.5-Staging</link>
@@ -327,14 +343,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>SVT-AV2 v0.1 Tagged As First Official Release</title>
-<link>https://www.phoronix.com/news/SVT-AV2-0.1</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/SVT-AV2-0.1</guid>
-<description>Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...</description>
-<pubDate>Fri, 25 Dec 2026 02:00:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff</title>
 <link>https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52</link>
 <guid isPermaLink="false">6b2b7a26f97c85000198a80c</guid>
@@ -596,14 +604,6 @@
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347035</guid>
 <description>A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install. Zorin OS 18.2 is based on Ubuntu 24.04 LTS, which is supported until 2029 with critical and high-impact security and software updates from Canonical. Zorin OS is popular with users who switch to Linux from Windows. This update expands the accommodations the distro makes. The distro’s Windows App database has expanded, now equipped to recognise more than 430 Windows apps – up from 230 in Zorin OS 18.1 – that users may try to […] You&apos;re reading Zorin OS 18.2 released with new default browser , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
-<source>OMG Ubuntu</source>
-</item>
-<item>
-<title>How to upgrade to Ubuntu 26.10 from 26.04</title>
-<link>https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610</link>
-<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=342284</guid>
-<description>Upgrades from Ubuntu 26.04 LTS to Ubuntu 26.10 are now live, but don’t wait for your system to tell you about it because it won’t. By default, Ubuntu’s long-term support (LTS) releases only check for and notify you about new LTS releases. The next one of those isn’t out until April 2018, so that’ll be quite the wait. Instead, you’ll need to manually opt in. This command does that: sudo sed -i &apos;s/^Prompt=lts$/Prompt=normal/&apos; /etc/update-manager/release-upgrades Why is this needed? Ubuntu 26.10 is an interim release and receives just 9 months of support (with a direct upgrade to 27.04 after 6 months). […] You&apos;re reading How to upgrade to Ubuntu 26.10 from 26.04 , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
-<pubDate>Wed, 09 Dec 2026 16:00:49 +0000</pubDate>
 <source>OMG Ubuntu</source>
 </item>
 </channel>
