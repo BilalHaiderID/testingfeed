@@ -4,8 +4,80 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Tue, 29 Dec 2026 07:04:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 19:56:59 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+<link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+<guid isPermaLink="false">https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong</guid>
+<description>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .</description>
+<pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026</title>
+<link>https://www.phoronix.com/review/linux-graphics-eoy2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/linux-graphics-eoy2026</guid>
+<description>For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end look with the newest driver options with all testing atop CachyOS Linux.</description>
+<pubDate>Tue, 29 Dec 2026 10:00:49 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>13 Best FOSS Linux Apps I Came Across in 2026</title>
+<link>https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026</link>
+<guid isPermaLink="false">6b32033988e0f20001ef0e92</guid>
+<description>From a new email client to new office suite, here are the FOSS apps for Linux desktop we discovered in 2026.</description>
+<pubDate>Tue, 29 Dec 2026 19:39:45 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>NTFS3 Driver Sees Fixes &amp; New Improvements With Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-NTFS3</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-NTFS3</guid>
+<description>Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software...</description>
+<pubDate>Tue, 29 Dec 2026 08:13:40 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations</title>
+<link>https://www.phoronix.com/news/Ur-Project-PGO-LTO</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Ur-Project-PGO-LTO</guid>
+<description>Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel&apos;s former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...</description>
+<pubDate>Tue, 29 Dec 2026 06:22:19 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Zlib Modernization Off To A &quot;Good Start&quot; In Linux 7.5, More Coming In Linux 7.6</title>
+<link>https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5</guid>
+<description>As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib&apos;s DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn&apos;t been updated in many years but thankfully there&apos;s a new maintainer stepping into the role for getting the code updated. The initial updates to Zlib have been merged for Linux 7.5 with more expected to follow in Linux 7.6...</description>
+<pubDate>Tue, 29 Dec 2026 06:11:02 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel</title>
+<link>https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2</guid>
+<description>A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his &quot;-ck&quot; patchset and his work on the MuQSS scheduler that evolved from his former Brain F*** Scheduler initiative. Out for the holidays is an updated -ck patchset with the latest MuQSS scheduler improvements...</description>
+<pubDate>Tue, 29 Dec 2026 05:58:18 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Speeding Up IOremap, vmalloc &amp; vmap With Contiguous Memory</title>
+<link>https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap</guid>
+<description>In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked...</description>
+<pubDate>Tue, 29 Dec 2026 05:45:06 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding</title>
+<link>https://feed.itsfoss.com/link/24361/17578270/linux-man-pages-maintainer-stops-work</link>
+<guid isPermaLink="false">6b3374b288e0f20001ef1541</guid>
+<description>It&apos;s a shame on big tech that they can make billions off Linux but won&apos;t help out the Linux man-pages community project everyone depends on.</description>
+<pubDate>Tue, 29 Dec 2026 15:10:23 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
 <item>
 <title>USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The &quot;Gadget Driver Mess&quot;</title>
 <link>https://www.phoronix.com/news/Linux-7.5-USB</link>
@@ -287,54 +359,6 @@
 <source>Phoronix</source>
 </item>
 <item>
-<title>Google&apos;s GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus</title>
-<link>https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM</guid>
-<description>A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it&apos;s been removed for the next major Mesa release...</description>
-<pubDate>Fri, 25 Dec 2026 15:45:15 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5</title>
-<link>https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5</guid>
-<description>The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection &quot;ESMTP&quot; for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place...</description>
-<pubDate>Fri, 25 Dec 2026 13:35:51 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4&apos;s EXT4 / F2FS / Btrfs / XFS Benchmarks</title>
-<link>https://www.phoronix.com/review/bcachefs-openzfs-2026</link>
-<guid isPermaLink="false">https://www.phoronix.com/review/bcachefs-openzfs-2026</guid>
-<description>Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4&apos;s in-tree EXT4, F2FS, Btrfs, and XFS file-systems.</description>
-<pubDate>Fri, 25 Dec 2026 10:28:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Ruby 4.1 Released With Faster ZJIT, Lower RAM Use &amp; PQC</title>
-<link>https://www.phoronix.com/news/Ruby-4.1-Released</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Ruby-4.1-Released</guid>
-<description>The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year&apos;s Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support...</description>
-<pubDate>Fri, 25 Dec 2026 09:00:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Adapts To Intel TDX Modules Growing Too Large</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Intel-TDX</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Intel-TDX</guid>
-<description>The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules...</description>
-<pubDate>Fri, 25 Dec 2026 08:29:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support</title>
-<link>https://www.phoronix.com/news/Linux-7.5-RISC-V</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-RISC-V</guid>
-<description>The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...</description>
-<pubDate>Fri, 25 Dec 2026 08:08:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</title>
 <link>https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026</link>
 <guid isPermaLink="false">6b2ba1aff97c85000198a951</guid>
@@ -391,14 +415,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Linux Foundation&apos;s Year-End Sale Gives You Up to 75% Off Certification Bundles</title>
-<link>https://feed.itsfoss.com/link/24361/17575444/lf-holiday-deals-26</link>
-<guid isPermaLink="false">6b2b6181f97c85000198a6f8</guid>
-<description>Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS. Offer ends December 31. So hurry up.</description>
-<pubDate>Wed, 23 Dec 2026 14:16:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
 <title>Eolie web browser is back from the dead – thanks to AI</title>
 <link>https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai</link>
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347984</guid>
@@ -421,14 +437,6 @@
 <description>This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .</description>
 <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
 <source>GitHub Blog</source>
-</item>
-<item>
-<title>KDE Joins the &quot;Own Your Phone&quot; Movement in the EU</title>
-<link>https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative</link>
-<guid isPermaLink="false">6b2a16faded51a00019a82bc</guid>
-<description>Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.</description>
-<pubDate>Tue, 22 Dec 2026 18:01:43 +0530</pubDate>
-<source>It&apos;s FOSS</source>
 </item>
 <item>
 <title>Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more</title>
@@ -588,14 +596,6 @@
 <guid isPermaLink="false">https://github.blog/update-on-the-may-2026-github-security-incident</guid>
 <description>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .</description>
 <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
-<source>GitHub Blog</source>
-</item>
-<item>
-<title>GitHub availability report: November 2026</title>
-<link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-<guid isPermaLink="false">https://github.blog/github-availability-report-november-2026</guid>
-<description>In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .</description>
-<pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
 <source>GitHub Blog</source>
 </item>
 <item>
