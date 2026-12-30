@@ -4,8 +4,112 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Wed, 30 Dec 2026 06:23:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:39:06 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option</title>
+<link>https://www.phoronix.com/news/EndeavourOS-Triton</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/EndeavourOS-Triton</guid>
+<description>Before closing out the year, EndeavourOS is out with its new &quot;Triton&quot; release that brings a variety of improvements to this Arch Linux based distribution...</description>
+<pubDate>Wed, 30 Dec 2026 16:08:16 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Stamp, a new GTK4 e-mail client, sees its first official release</title>
+<link>https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=348021</guid>
+<description>The metaphorical Linux doormat was piled high with e-mail clients in 2026, from AI-assisted Geary clones like Hylki and Postcard to the terminal-based Tidemail and an ever-improving Thunderbird. And just before Christmas another one slipped through the letterbox: Stamp. Stamp is a desktop mail client for GNOME that’s been in development for a while, the work of Jan-Michael Brummer, who also maintains GNOME Web (aka Epiphany). But v0.6.0 is the first official release and made available on Flathub. Per the GitLab page, Stamp is built on the Evolution Data Server stack and supports a ‘range of industry standard data formats […] You&apos;re reading Stamp, a new GTK4 e-mail client, sees its first official release , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Wed, 30 Dec 2026 20:11:06 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA&apos;s Driver For 2026</title>
+<link>https://www.phoronix.com/review/nvidia-nouveau-eoy2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/nvidia-nouveau-eoy2026</guid>
+<description>As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.</description>
+<pubDate>Wed, 30 Dec 2026 13:45:55 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Local AI Weekly #16: Small Enough to Keep</title>
+<link>https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16</link>
+<guid isPermaLink="false">6b3529bc9d31ba00018a75f3</guid>
+<description>A 27B model in a 6GB file. Speech-to-text in under 40MB. An image generator hiding inside a font. AI models are getting small enough to keep on your own disk.</description>
+<pubDate>Wed, 30 Dec 2026 22:09:14 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems</title>
+<link>https://www.phoronix.com/news/GNU-Hurd-Q3-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/GNU-Hurd-Q3-2026</guid>
+<description>While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...</description>
+<pubDate>Wed, 30 Dec 2026 11:39:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets</title>
+<link>https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets</guid>
+<description>For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support...</description>
+<pubDate>Wed, 30 Dec 2026 11:19:11 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+<link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+<guid isPermaLink="false">https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026</guid>
+<description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .</description>
+<pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+<source>GitHub Blog</source>
+</item>
+<item>
+<title>Old Input Keypads &amp; Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Input</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Input</guid>
+<description>Linux 7.5 input subsystem updates include the removals of some old device drivers...</description>
+<pubDate>Wed, 30 Dec 2026 10:53:04 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts</guid>
+<description>Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, &quot;I really like these patches, so I&apos;m merging it asap.&quot; I like them too as another nice performance win for Linux 7.5...</description>
+<pubDate>Wed, 30 Dec 2026 06:56:18 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features</title>
+<link>https://www.phoronix.com/news/Niri-26.12-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Niri-26.12-Released</guid>
+<description>Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...</description>
+<pubDate>Wed, 30 Dec 2026 06:37:08 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video</title>
+<link>https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan</guid>
+<description>As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...</description>
+<pubDate>Wed, 30 Dec 2026 06:11:44 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Ceph</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Ceph</guid>
+<description>Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...</description>
+<pubDate>Wed, 30 Dec 2026 05:57:32 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>9 Linux Distros That Made It Big in 2026</title>
+<link>https://feed.itsfoss.com/link/24361/17578671/linux-distros-2026</link>
+<guid isPermaLink="false">6b335f2488e0f20001ef14ef</guid>
+<description>2026 was almost the year of Linux on the desktop. Here are the distros that got the most eyeballs.</description>
+<pubDate>Wed, 30 Dec 2026 14:44:00 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
 <item>
 <title>ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware &amp; Driver Fixes</title>
 <link>https://www.phoronix.com/news/ReactOS-2026-Arbiter</link>
@@ -271,46 +375,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</title>
-<link>https://www.phoronix.com/news/Shotcut-27.1-Alpha</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Shotcut-27.1-Alpha</guid>
-<description>Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...</description>
-<pubDate>Sat, 26 Dec 2026 20:28:20 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Microsoft Helps Optimize Linux Boot Process For Many-Core Systems</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Workqueue</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Workqueue</guid>
-<description>Thank Microsoft for the latest micro-optimization to the Linux kernel&apos;s boot process when booting many-core servers or VMs...</description>
-<pubDate>Sat, 26 Dec 2026 18:11:06 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>NTFS Driver Lands O_TMPFILE Support &amp; Many Fixes For Linux 7.5</title>
-<link>https://www.phoronix.com/news/Linux-7.5-NTFS</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-NTFS</guid>
-<description>The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...</description>
-<pubDate>Sat, 26 Dec 2026 14:55:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Omarchy&apos;s Easy Install Process On Qualcomm Snapdragon X2 Hardware</title>
-<link>https://www.phoronix.com/review/omarchy-snapdragon-x2</link>
-<guid isPermaLink="false">https://www.phoronix.com/review/omarchy-snapdragon-x2</guid>
-<description>One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, graphics, and sound. Few Snapdragon X laptop vendors have upstreamed their system-specific firmware files to linux-firmware.git. Omarchy Linux has rolled out Snapdragon X laptop support with an interesting approach of bypassing the qcom-firmware-extract process and instead downloading the Windows drivers from the vendor website automatically and then extracting them from there.</description>
-<pubDate>Sat, 26 Dec 2026 09:39:09 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Crypto Improvements For Modern Intel &amp; AMD CPUs</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Crypto</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Crypto</guid>
-<description>The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...</description>
-<pubDate>Sat, 26 Dec 2026 08:16:51 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>8 Open Source Projects That Were Discontinued in 2026</title>
 <link>https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26</link>
 <guid isPermaLink="false">6b2cac20f97c85000198b578</guid>
@@ -319,44 +383,12 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Mesa&apos;s ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement</title>
-<link>https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement</guid>
-<description>ACO, the shader compiler originally started by Valve&apos;s developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors...</description>
-<pubDate>Sat, 26 Dec 2026 06:28:09 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Introduces New Drivers For Logitech &amp; HP HyperX Headsets</title>
-<link>https://www.phoronix.com/news/Linux-7.5-HID</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-HID</guid>
-<description>The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux...</description>
-<pubDate>Sat, 26 Dec 2026 06:15:55 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Merges Driver Override Restrictions, Torvalds: &quot;I&apos;m Just A Monkey On Crack&quot;</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Driver-Core</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Driver-Core</guid>
-<description>Merged this week for Linux 7.5 were new restrictions on using the &quot;driver_override&quot; functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug reports and other noise leading to these new restrictions...</description>
-<pubDate>Sat, 26 Dec 2026 06:00:51 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back</title>
 <link>https://feed.itsfoss.com/link/24361/17577091/slax-comeback</link>
 <guid isPermaLink="false">6b2f4f4af97c8500019975a5</guid>
 <description>Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro&apos;s fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.</description>
 <pubDate>Sat, 26 Dec 2026 12:28:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>Happy Holidays 2026</title>
-<link>https://www.phoronix.com/news/Happy-Holidays-2026</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Happy-Holidays-2026</guid>
-<description>Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It&apos;s been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...</description>
-<pubDate>Fri, 25 Dec 2026 21:00:01 -0500</pubDate>
-<source>Phoronix</source>
 </item>
 <item>
 <title>From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</title>
@@ -397,22 +429,6 @@
 <description>Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel update. All three are said to work fine if booting into an earlier kernel update, e.g., 7.3.0-15-generic. The crashes appear to be caused the kernel update, with a fatal error in glibc’s address-resolution code mentioned in code output when trying to run Firefox from the terminal. It’s not clear how many people are impacted, or whether […] You&apos;re reading Firefox crashes on launch in Ubuntu 26.10 after kernel update , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Thu, 24 Dec 2026 01:09:11 +0000</pubDate>
 <source>OMG Ubuntu</source>
-</item>
-<item>
-<title>Local AI Weekly #15: Frontier AI Gets a Guest List</title>
-<link>https://feed.itsfoss.com/link/24361/17575607/local-ai-weekly-15</link>
-<guid isPermaLink="false">6b2bea04f97c85000198aa7c</guid>
-<description>Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.</description>
-<pubDate>Wed, 23 Dec 2026 21:37:32 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027</title>
-<link>https://feed.itsfoss.com/link/24361/17575557/best-foss-android-apps-2026-27</link>
-<guid isPermaLink="false">6b2901e2ded51a00019a7ff3</guid>
-<description>Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.</description>
-<pubDate>Wed, 23 Dec 2026 19:18:36 +0530</pubDate>
-<source>It&apos;s FOSS</source>
 </item>
 <item>
 <title>Eolie web browser is back from the dead – thanks to AI</title>
@@ -588,22 +604,6 @@
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347285</guid>
 <description>Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an existing system). Presently, this screen does little more than offer Ubuntu Pro, surface a few optional toggles and link to the release notes. But could it do more? Canonical developers are working on an improved Flutter-based replacement for GNOME Initial Setup. It’s early days, not finished and not […] You&apos;re reading Ubuntu may swap GNOME Initial Setup for its own tool , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Thu, 10 Dec 2026 23:13:49 +0000</pubDate>
-<source>OMG Ubuntu</source>
-</item>
-<item>
-<title>Update on the May 2026 GitHub security incident</title>
-<link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-<guid isPermaLink="false">https://github.blog/update-on-the-may-2026-github-security-incident</guid>
-<description>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .</description>
-<pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
-<source>GitHub Blog</source>
-</item>
-<item>
-<title>Zorin OS 18.2 released with new default browser</title>
-<link>https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released</link>
-<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347035</guid>
-<description>A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install. Zorin OS 18.2 is based on Ubuntu 24.04 LTS, which is supported until 2029 with critical and high-impact security and software updates from Canonical. Zorin OS is popular with users who switch to Linux from Windows. This update expands the accommodations the distro makes. The distro’s Windows App database has expanded, now equipped to recognise more than 430 Windows apps – up from 230 in Zorin OS 18.1 – that users may try to […] You&apos;re reading Zorin OS 18.2 released with new default browser , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
-<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <source>OMG Ubuntu</source>
 </item>
 </channel>
