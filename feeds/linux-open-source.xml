@@ -4,8 +4,16 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Tue, 29 Dec 2026 19:56:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:23:02 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware &amp; Driver Fixes</title>
+<link>https://www.phoronix.com/news/ReactOS-2026-Arbiter</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/ReactOS-2026-Arbiter</guid>
+<description>The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw some significant work land for enhancing its ability to boot on modern hardware and fixing various driver issues...</description>
+<pubDate>Tue, 29 Dec 2026 19:45:43 -0500</pubDate>
+<source>Phoronix</source>
+</item>
 <item>
 <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
 <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
@@ -348,14 +356,6 @@
 <guid isPermaLink="false">https://www.phoronix.com/news/Happy-Holidays-2026</guid>
 <description>Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It&apos;s been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...</description>
 <pubDate>Fri, 25 Dec 2026 21:00:01 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Sound</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Sound</guid>
-<description>The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026&apos;s AI/LLM activity...</description>
-<pubDate>Fri, 25 Dec 2026 20:38:36 -0500</pubDate>
 <source>Phoronix</source>
 </item>
 <item>

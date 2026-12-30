@@ -4,8 +4,40 @@
 <title>BH Media Feeds - Cybersecurity</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Cybersecurity</description>
-<lastBuildDate>Tue, 29 Dec 2026 19:56:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:22:59 +0000</lastBuildDate>
 <atom:link href="feeds/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
+<link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external</description>
+<pubDate>Wed, 30 Dec 2026 10:48:45 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+<link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
+<description>An intruder gained access to some of the Apache Software Foundation&apos;s internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation&apos;s own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for</description>
+<pubDate>Wed, 30 Dec 2026 08:08:42 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Happy 17th Birthday to KrebsOnSecurity.com</title>
+<link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+<guid isPermaLink="false">https://krebsonsecurity.com/?p=74875</guid>
+<description>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we&apos;ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.</description>
+<pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
+<source>Krebs on Security</source>
+</item>
+<item>
+<title>PaperCut patches seven flaws exploited in zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</guid>
+<description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</description>
+<pubDate>Tue, 29 Dec 2026 15:36:45 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
 <item>
 <title>Hackers exploit critical RCE flaw in ByteDance AI agent</title>
 <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
@@ -287,14 +319,6 @@
 <source>BleepingComputer</source>
 </item>
 <item>
-<title>Microsoft Teams now lets admins block custom file extensions</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</guid>
-<description>Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company&apos;s security requirements. [...]</description>
-<pubDate>Mon, 28 Dec 2026 08:28:56 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
 <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
 <guid isPermaLink="false">/node/26017</guid>
@@ -524,22 +548,6 @@
 <guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</guid>
 <description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm&apos;s Lair, MyRealGames, Ziperto,</description>
 <pubDate>Wed, 23 Dec 2026 20:59:06 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</title>
-<link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</guid>
-<description>A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or</description>
-<pubDate>Wed, 23 Dec 2026 18:26:04 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
-<link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</guid>
-<description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released</description>
-<pubDate>Wed, 23 Dec 2026 17:46:48 +0530</pubDate>
 <source>The Hacker News</source>
 </item>
 <item>
@@ -797,14 +805,6 @@
 <description>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Google Brotli Decoder are affected: CIPOptimize vers:intdot/25.1|26.1 (CVE-2026-111497) Easy Modicon M310 vers:all/* (CVE-2026-111497) Modicon Device Manager vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert Platform vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert vers:all/* (CVE-2026-111497) EcoStruxure™ Machine Expert vers:all/* (CVE-2026-111497) EcoSUI WebHMI vers:intdot/&lt;5.1.0.0, 5.1.0.0 (CVE-2026-111497) Cybersecurity Application Platform vers:all/* (CVE-2026-111497) Plant iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant Integrate iT vers:intdot/&gt;=9.70 (CVE-2026-111497) Plant iT LMS vers:intdot/&gt;=4.0 (C</description>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <source>CISA Advisories</source>
-</item>
-<item>
-<title>Pwned as intended: weaponizing documentation at scale</title>
-<link>https://portswigger.net/research/pwned-as-intended</link>
-<guid isPermaLink="false">pwned-as-intended</guid>
-<description>TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-</description>
-<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
-<source>PortSwigger Research</source>
 </item>
 </channel>
 </rss>

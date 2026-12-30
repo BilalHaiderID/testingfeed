@@ -4,8 +4,56 @@
 <title>BH Media Feeds - Technology &amp; AI</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Technology &amp; AI</description>
-<lastBuildDate>Tue, 29 Dec 2026 19:56:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:23:00 +0000</lastBuildDate>
 <atom:link href="feeds/technology-ai.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+<link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203884</guid>
+<description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
+<pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
+<item>
+<title>Trump’s strikes on Cuba put key energy shipping routes at risk</title>
+<link>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</link>
+<guid isPermaLink="false">https://www.theverge.com/?p=1063453</guid>
+<description>The Trump administration&apos;s attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world&apos;s biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]</description>
+<pubDate>Tue, 29 Dec 2026 18:24:45 -0500</pubDate>
+<source>The Verge</source>
+</item>
+<item>
+<title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+<link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203609</guid>
+<description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
+<pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
+<item>
+<title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+<guid isPermaLink="false">https://www.theverge.com/?p=1063402</guid>
+<description>Alexandr Wang, Meta&apos;s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would &quot;obviously&quot; outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, &quot;We&apos;re such retards. Humans are so […]</description>
+<pubDate>Tue, 29 Dec 2026 17:44:41 -0500</pubDate>
+<source>The Verge</source>
+</item>
+<item>
+<title>Politics overrules personal experience: partisanship and antidepressants</title>
+<link>https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</link>
+<guid isPermaLink="false">https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</guid>
+<description>Reading people info on RFK Jr.&apos;s statements makes an existing polarization worse.</description>
+<pubDate>Tue, 29 Dec 2026 20:41:40 +0000</pubDate>
+<source>Ars Technica</source>
+</item>
+<item>
+<title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
+<link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3202350</guid>
+<description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
+<pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+<source>TechCrunch</source>
+</item>
 <item>
 <title>SpaceX made Future Ventures’ investors a lot of money. Now they want more.</title>
 <link>https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/</link>
@@ -167,14 +215,6 @@
 <source>WIRED</source>
 </item>
 <item>
-<title>Anthropic removes Claude feature that silently scanned your devices</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-<guid isPermaLink="false">https://www.theverge.com/?p=1063167</guid>
-<description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&apos; devices, following backlash that described the inspection feature as &quot;spyware.&quot; The undisclosed &quot;Umber Finch&quot; module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]</description>
-<pubDate>Tue, 29 Dec 2026 06:11:29 -0500</pubDate>
-<source>The Verge</source>
-</item>
-<item>
 <title>I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned</title>
 <link>https://www.wired.com/story/arcteryx-sperro-sv-system-0/</link>
 <guid isPermaLink="false">6b23fefe5b12c21d8290d8e9</guid>
@@ -183,18 +223,18 @@
 <source>WIRED</source>
 </item>
 <item>
-<title>Getting Government Contracts Is the New Government Efficiency</title>
-<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/</link>
-<guid isPermaLink="false">6b1b213d411570fe2906c25a</guid>
-<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<source>WIRED</source>
-</item>
-<item>
 <title>Get Ready for AI in Your Brain</title>
 <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
 <guid isPermaLink="false">6b1b3137be1e8318a5693b5b</guid>
 <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>Getting Government Contracts Is the New Government Efficiency</title>
+<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/</link>
+<guid isPermaLink="false">6b1b213d411570fe2906c25a</guid>
+<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
 <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
 <source>WIRED</source>
 </item>
@@ -287,14 +327,6 @@
 <source>TechCrunch</source>
 </item>
 <item>
-<title>The Apple Watch Series 12 is back to its best price ahead of the new year</title>
-<link>https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale</link>
-<guid isPermaLink="false">https://www.theverge.com/?p=1062901</guid>
-<description>If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]</description>
-<pubDate>Mon, 28 Dec 2026 12:16:06 -0500</pubDate>
-<source>The Verge</source>
-</item>
-<item>
 <title>Why zombie-ant corpses linger longer</title>
 <link>https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</link>
 <guid isPermaLink="false">https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</guid>
@@ -367,18 +399,18 @@
 <source>Ars Technica</source>
 </item>
 <item>
-<title>The 6 Best Laptops for Battery Life</title>
-<link>https://www.wired.com/story/best-laptops-for-battery-life/</link>
-<guid isPermaLink="false">6b2073b8f60c7c4b261cadce</guid>
-<description>Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options</description>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<source>WIRED</source>
-</item>
-<item>
 <title>How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You</title>
 <link>https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/</link>
 <guid isPermaLink="false">6b207b7df88b125ec3c37796</guid>
 <description>Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.</description>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>The 6 Best Laptops for Battery Life</title>
+<link>https://www.wired.com/story/best-laptops-for-battery-life/</link>
+<guid isPermaLink="false">6b2073b8f60c7c4b261cadce</guid>
+<description>Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options</description>
 <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
 <source>WIRED</source>
 </item>
@@ -444,30 +476,6 @@
 <guid isPermaLink="false">https://techcrunch.com/?p=3102406</guid>
 <description>It&apos;s hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.</description>
 <pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<source>TechCrunch</source>
-</item>
-<item>
-<title>Elizabeth Holmes has a new legal team</title>
-<link>https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3203727</guid>
-<description>Elizabeth Holmes’ longtime law firm says it&apos;s withdrawing as the Theranos founder’s legal counsel.</description>
-<pubDate>Sun, 27 Dec 2026 20:46:37 +0000</pubDate>
-<source>TechCrunch</source>
-</item>
-<item>
-<title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
-<link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3203724</guid>
-<description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
-<pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
-<source>TechCrunch</source>
-</item>
-<item>
-<title>Vodafone says cyberattack affected ‘limited information about some customers’</title>
-<link>https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3203722</guid>
-<description>Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.</description>
-<pubDate>Sun, 27 Dec 2026 17:18:49 +0000</pubDate>
 <source>TechCrunch</source>
 </item>
 <item>
@@ -575,18 +583,18 @@
 <source>WIRED</source>
 </item>
 <item>
-<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
-<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/</link>
-<guid isPermaLink="false">6b04ac51c433b8421f8e9d83</guid>
-<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<source>WIRED</source>
-</item>
-<item>
 <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
 <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
 <guid isPermaLink="false">6b2079662b4f72f4b90bcb23</guid>
 <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<source>WIRED</source>
+</item>
+<item>
+<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
+<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/</link>
+<guid isPermaLink="false">6b04ac51c433b8421f8e9d83</guid>
+<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
 <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
 <source>WIRED</source>
 </item>
@@ -780,14 +788,6 @@
 <guid isPermaLink="false">https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</guid>
 <description>Without good prompts, AI writes too many words too quickly.</description>
 <pubDate>Wed, 23 Dec 2026 18:30:32 +0000</pubDate>
-<source>Ars Technica</source>
-</item>
-<item>
-<title>Hundreds of papers include randomly generated data</title>
-<link>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</link>
-<guid isPermaLink="false">https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</guid>
-<description>Only a subset of cases present the random data as genuine, though.</description>
-<pubDate>Wed, 23 Dec 2026 17:50:51 +0000</pubDate>
 <source>Ars Technica</source>
 </item>
 <item>
