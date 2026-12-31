@@ -4,8 +4,80 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Thu, 31 Dec 2026 06:18:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:50:20 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</title>
+<link>https://www.phoronix.com/review/intel-arc-battlemage-linux-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/review/intel-arc-battlemage-linux-2026</guid>
+<description>Motivated by the recent, impressive performance gains for Intel&apos;s Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.</description>
+<pubDate>Thu, 31 Dec 2026 10:23:33 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Security Vulnerabilities, Vibe Coding &amp; Arch Linux Malware Topping 2026 Open-Source News</title>
+<link>https://www.phoronix.com/news/Top-Linux-News-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Top-Linux-News-2026</guid>
+<description>With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware, and other Linux kernel happenings...</description>
+<pubDate>Thu, 31 Dec 2026 09:35:38 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application</title>
+<link>https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53</link>
+<guid isPermaLink="false">6b36678f9d31ba00018b131e</guid>
+<description>echo &quot;happy new year 2027&quot;</description>
+<pubDate>Thu, 31 Dec 2026 20:03:35 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>Experimental Project Gets Debian User-Space Running On Google&apos;s Fuchsia</title>
+<link>https://www.phoronix.com/news/Debian-On-Fuchsia</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Debian-On-Fuchsia</guid>
+<description>In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new, experimental effort for swapping out the Linux kernel while keeping the Debian user-space is Debian-On-Fuchsia...</description>
+<pubDate>Thu, 31 Dec 2026 09:27:51 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life</title>
+<link>https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection</guid>
+<description>While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 &quot;m68k&quot; hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now been brought back to somewhat working order at least on Linux...</description>
+<pubDate>Thu, 31 Dec 2026 06:59:23 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working</title>
+<link>https://www.phoronix.com/news/ReactOS-Layered-Windows</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/ReactOS-Layered-Windows</guid>
+<description>Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year&apos;s Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to work on ReactOS...</description>
+<pubDate>Thu, 31 Dec 2026 06:38:01 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>NVIDIA VA-API Driver &quot;Ultra Direct Edition&quot; Brings Zero-Copy Decoding, No CUDA</title>
+<link>https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct</guid>
+<description>While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API support atop the NVIDIA NVDEC CUDA interfaces. With this independent driver, there is now the &quot;Ultra Direct Edition&quot; where they are foregoing NVIDIA&apos;s video accelerated CUDA APIs and instead interfacing directly with the NVIDIA kernel modules...</description>
+<pubDate>Thu, 31 Dec 2026 06:30:19 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures</title>
+<link>https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5</guid>
+<description>If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the &quot;asus-aura-scsi&quot; driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...</description>
+<pubDate>Thu, 31 Dec 2026 06:15:50 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>All 9 of Our Linux Predictions for 2026 Came True!</title>
+<link>https://feed.itsfoss.com/link/24361/17579237/linux-predictions-2026-came-true</link>
+<guid isPermaLink="false">6b35dedd9d31ba00018a81db</guid>
+<description>We are not clairvoyant and yet we did see the future :) Not bragging but at the start of 2026, we made a few predictions on where things might move for Linux. Little did we know that all of them would be true by the year end.</description>
+<pubDate>Thu, 31 Dec 2026 13:25:04 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
 <item>
 <title>This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn&apos;t Make Any of Them</title>
 <link>https://feed.itsfoss.com/link/24361/17579179/linux-laptop-company-erik</link>
@@ -311,30 +383,6 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>AV2 Decoder Being Written In Rust With Vulkan Compute Shaders</title>
-<link>https://www.phoronix.com/news/AV2-Vulkan</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/AV2-Vulkan</guid>
-<description>It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...</description>
-<pubDate>Mon, 28 Dec 2026 06:22:35 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>LoongArch Sees New BPF JIT Features &amp; Other Improvements For Linux 7.5</title>
-<link>https://www.phoronix.com/news/Linux-7.5-LoongArch</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-LoongArch</guid>
-<description>China&apos;s LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...</description>
-<pubDate>Mon, 28 Dec 2026 06:09:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5</title>
-<link>https://www.phoronix.com/news/Linux-7.5-F2FS</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-F2FS</guid>
-<description>The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...</description>
-<pubDate>Mon, 28 Dec 2026 05:56:30 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>9 Events That Defined 2026 for Ubuntu</title>
 <link>https://feed.itsfoss.com/link/24361/17577649/ubuntu-stories-2026</link>
 <guid isPermaLink="false">6b31e12688e0f20001ef0ddb</guid>
@@ -343,44 +391,12 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>Intel&apos;s Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux</title>
-<link>https://www.phoronix.com/review/intel-jay-linux</link>
-<guid isPermaLink="false">https://www.phoronix.com/review/intel-jay-linux</guid>
-<description>Intel&apos;s Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older &quot;BRW&quot; shader compiler code. With this quarter&apos;s Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.</description>
-<pubDate>Sun, 27 Dec 2026 15:09:00 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</title>
 <link>https://feed.itsfoss.com/link/24361/17577468/yourflix</link>
 <guid isPermaLink="false">6b312530f97c850001997dce</guid>
 <description>An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.</description>
 <pubDate>Sun, 27 Dec 2026 22:31:12 +0530</pubDate>
 <source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</title>
-<link>https://www.phoronix.com/news/APITrace-15.0-Released</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/APITrace-15.0-Released</guid>
-<description>One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...</description>
-<pubDate>Sun, 27 Dec 2026 08:27:10 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>GCC LLM Skills To Help Open-Source Compiler Developers</title>
-<link>https://www.phoronix.com/news/GCC-LLM-Skills</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/GCC-LLM-Skills</guid>
-<description>While the current GCC AI policy blocks any &quot;legally significant&quot; code contributions having LLM-generated content to the GNU Compiler Collection, it doesn&apos;t stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...</description>
-<pubDate>Sun, 27 Dec 2026 08:17:55 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks</guid>
-<description>While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...</description>
-<pubDate>Sun, 27 Dec 2026 06:37:41 -0500</pubDate>
-<source>Phoronix</source>
 </item>
 <item>
 <title>I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</title>
@@ -412,22 +428,6 @@
 <guid isPermaLink="false">6b2ba1aff97c85000198a951</guid>
 <description>What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.</description>
 <pubDate>Fri, 25 Dec 2026 14:42:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff</title>
-<link>https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52</link>
-<guid isPermaLink="false">6b2b7a26f97c85000198a80c</guid>
-<description>Merry Christmas. We have a little gift for you to celebrate the holiday season.</description>
-<pubDate>Thu, 24 Dec 2026 17:38:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>This Open Source Android Auto Alternative Ditches Google, Except for One Certificate</title>
-<link>https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative</link>
-<guid isPermaLink="false">6b2b4eb8f97c85000198a6d3</guid>
-<description>AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google&apos;s own app.</description>
-<pubDate>Thu, 24 Dec 2026 14:22:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
 </item>
 <item>
