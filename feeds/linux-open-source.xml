@@ -4,8 +4,48 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Wed, 30 Dec 2026 23:39:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:18:46 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn&apos;t Make Any of Them</title>
+<link>https://feed.itsfoss.com/link/24361/17579179/linux-laptop-company-erik</link>
+<guid isPermaLink="false">6b35df379d31ba00018a81e1</guid>
+<description>Erik Soroka has been selling Linux laptops in the US for the past 20 years and have helped more than 5,000 people use Linux easily and comfortably through his service.</description>
+<pubDate>Thu, 31 Dec 2026 11:14:42 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
+<item>
+<title>GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD</title>
+<link>https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI</guid>
+<description>While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year&apos;s Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...</description>
+<pubDate>Wed, 30 Dec 2026 21:36:00 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Flathub delivered over 1 BILLION app updates in 2026</title>
+<link>https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=348218</guid>
+<description>Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an even faster rate (45 percent), but it was an update-heavy year, likely because of AI – both directly (LLM coding) and indirectly (security flaws). The following chart, er, charts the growth in both app downloads (inner bar) and update downloads (outer bar) on Flathub between 2020 and 2026: Updates (millions) App downloads (millions) 90.3M […] You&apos;re reading Flathub delivered over 1 BILLION app updates in 2026 , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Thu, 31 Dec 2026 01:52:54 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Intel Graphics, NVIDIA Vera &amp; Ryzen 9 9950X3D2 Topped 2026 For Linux Fans</title>
+<link>https://www.phoronix.com/news/Top-Phoronix-Articles-2026</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Top-Phoronix-Articles-2026</guid>
+<description>So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...</description>
+<pubDate>Wed, 30 Dec 2026 20:46:46 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling</title>
+<link>https://www.phoronix.com/news/Box64-0.4.6-Released</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Box64-0.4.6-Released</guid>
+<description>Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...</description>
+<pubDate>Wed, 30 Dec 2026 19:05:06 -0500</pubDate>
+<source>Phoronix</source>
+</item>
 <item>
 <title>EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option</title>
 <link>https://www.phoronix.com/news/EndeavourOS-Triton</link>
@@ -343,30 +383,6 @@
 <source>Phoronix</source>
 </item>
 <item>
-<title>Dav1d 1.6 Released With Much Greater Scalability For Today&apos;s High Core Count CPUs</title>
-<link>https://www.phoronix.com/news/dav1d-1.6-Released</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/dav1d-1.6-Released</guid>
-<description>As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today&apos;s high core count processors...</description>
-<pubDate>Sun, 27 Dec 2026 06:18:30 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids &amp; Nova Lake</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Perf-Tools</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Perf-Tools</guid>
-<description>All of the tooling updates for Linux&apos;s perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...</description>
-<pubDate>Sun, 27 Dec 2026 06:11:27 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3</title>
-<link>https://www.phoronix.com/news/Asahi-Linux-EOY2026</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Asahi-Linux-EOY2026</guid>
-<description>Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...</description>
-<pubDate>Sun, 27 Dec 2026 06:00:46 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</title>
 <link>https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon</link>
 <guid isPermaLink="false">6b2ce65af97c85000198b783</guid>
@@ -412,14 +428,6 @@
 <guid isPermaLink="false">6b2b4eb8f97c85000198a6d3</guid>
 <description>AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google&apos;s own app.</description>
 <pubDate>Thu, 24 Dec 2026 14:22:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win</title>
-<link>https://feed.itsfoss.com/link/24361/17576347/holiday-hackathons-2026</link>
-<guid isPermaLink="false">6b2b7fe0f97c85000198a82b</guid>
-<description>Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here&apos;s what you can win by building something over the holidays.</description>
-<pubDate>Thu, 24 Dec 2026 10:59:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
 </item>
 <item>
@@ -596,14 +604,6 @@
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347370</guid>
 <description>Downloads and donations have seen record growth for LibreOffice, despite an increase in rival office suites. LibreOffice was downloaded close to 6 million times in November 2026, and the project received more than 22,000 donations – record numbers according to The Document Foundation (TDF), the non-profit that steers the suite’s development. ONLYOFFICE and Nextcloud’s Euro-Office (ONLYOFFICE with a false moustache and an EU lanyard) continue to make waves. And there’s a writhing clump of vibe-coded Microsoft Office clones, each splitting open to birth another before anyone’s had chance to use it. And late November saw Amazon launch an AI-infused online […] You&apos;re reading LibreOffice keeps breaking download and donation records , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Fri, 11 Dec 2026 17:27:48 +0000</pubDate>
-<source>OMG Ubuntu</source>
-</item>
-<item>
-<title>Ubuntu may swap GNOME Initial Setup for its own tool</title>
-<link>https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen</link>
-<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347285</guid>
-<description>Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an existing system). Presently, this screen does little more than offer Ubuntu Pro, surface a few optional toggles and link to the release notes. But could it do more? Canonical developers are working on an improved Flutter-based replacement for GNOME Initial Setup. It’s early days, not finished and not […] You&apos;re reading Ubuntu may swap GNOME Initial Setup for its own tool , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
-<pubDate>Thu, 10 Dec 2026 23:13:49 +0000</pubDate>
 <source>OMG Ubuntu</source>
 </item>
 </channel>
