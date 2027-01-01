@@ -4,8 +4,64 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Fri, 01 Jan 2027 06:52:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:51:35 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Proton Drive’s Linux client is in testing (for a lucky few)</title>
+<link>https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=348289</guid>
+<description>Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users. Some subscribers to Proton Visionary, a premium plan available to the company’s most ardent supporters, can access an early version of the new Proton Drive Linux app. On Reddit, someone with access shared their impressions. ‘I installed the app on Ubuntu 26.04.1’, they said, adding that installation involved ‘many .deb files for now but with a single command [to install it]’. Once setup, their Proton Drive was mounted at /run/user/1000/gvfs/drive. That points to the app using […] You&apos;re reading Proton Drive’s Linux client is in testing (for a lucky few) , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Fri, 01 Jan 2027 16:40:09 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
+<item>
+<title>Linux 7.5 Continues Hardening The Network Code Against Malicious APs</title>
+<link>https://www.phoronix.com/news/Linux-7.5-More-Networking</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-More-Networking</guid>
+<description>Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...</description>
+<pubDate>Fri, 01 Jan 2027 09:58:27 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Igalia Continues Improving AMDGPU HDR Linux Support</title>
+<link>https://www.phoronix.com/news/AMDGPU-HDR-Better-2027</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/AMDGPU-HDR-Better-2027</guid>
+<description>Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year&apos;s Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...</description>
+<pubDate>Fri, 01 Jan 2027 09:30:34 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>systemd&apos;s Security Model Documented With What Constitutes A Security Vulnerability</title>
+<link>https://www.phoronix.com/news/systemd-Security-Model</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/systemd-Security-Model</guid>
+<description>Lennart Poettering has kicked off the New Year with some new documentation for systemd...</description>
+<pubDate>Fri, 01 Jan 2027 06:58:05 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance</title>
+<link>https://www.phoronix.com/news/Felix86-83p-Native-Performance</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Felix86-83p-Native-Performance</guid>
+<description>Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...</description>
+<pubDate>Fri, 01 Jan 2027 06:48:33 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>exFAT Driver Sees Several Fixes For Linux 7.5</title>
+<link>https://www.phoronix.com/news/Linux-7.5-exFAT</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-exFAT</guid>
+<description>In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week&apos;s Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...</description>
+<pubDate>Fri, 01 Jan 2027 06:36:32 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>15 Rising Linux Distros to Watch Out For in 2027</title>
+<link>https://feed.itsfoss.com/link/24361/17580132/rising-distros-watch-2027</link>
+<guid isPermaLink="false">6b34a8679d31ba00018a7369</guid>
+<description>From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027.</description>
+<pubDate>Fri, 01 Jan 2027 13:30:18 +0530</pubDate>
+<source>It&apos;s FOSS</source>
+</item>
 <item>
 <title>Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops</title>
 <link>https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR</link>
@@ -319,36 +375,12 @@
 <source>It&apos;s FOSS</source>
 </item>
 <item>
-<title>USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The &quot;Gadget Driver Mess&quot;</title>
-<link>https://www.phoronix.com/news/Linux-7.5-USB</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-USB</guid>
-<description>Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...</description>
-<pubDate>Mon, 28 Dec 2026 20:47:58 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>Linux music widget CoverGloobus recreated as a GNOME extension</title>
 <link>https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension</link>
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347762</guid>
 <description>If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a GNOME Shell extension with 82 classic themes bundled inside (some made by me in 2009, not that I was asked if it was okay to redistribute them now – tsk). Apps like this (macOS had CoverSutra, Windows users went wild for Rainmeter) weren’t just for eye candy (though looking blingy in screenshot was a big part of the appeal). Back in […] You&apos;re reading Linux music widget CoverGloobus recreated as a GNOME extension , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Tue, 29 Dec 2026 01:14:12 +0000</pubDate>
 <source>OMG Ubuntu</source>
-</item>
-<item>
-<title>Linux Staging Area&apos;s Future Unknown With Running Out Of Low-Hanging Fruit</title>
-<link>https://www.phoronix.com/news/Linux-7.5-Staging</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Staging</guid>
-<description>The Linux kernel&apos;s staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of &quot;low-hanging fruit&quot; that now calls into question the future of the staging area...</description>
-<pubDate>Mon, 28 Dec 2026 15:15:06 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon</title>
-<link>https://www.phoronix.com/review/apple-m6-macos-linux</link>
-<guid isPermaLink="false">https://www.phoronix.com/review/apple-m6-macos-linux</guid>
-<description>Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.</description>
-<pubDate>Mon, 28 Dec 2026 11:51:43 -0500</pubDate>
-<source>Phoronix</source>
 </item>
 <item>
 <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
@@ -365,22 +397,6 @@
 <description>Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely.</description>
 <pubDate>Mon, 28 Dec 2026 20:26:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports</title>
-<link>https://www.phoronix.com/news/OpenSSH-10.7-Released</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/OpenSSH-10.7-Released</guid>
-<description>OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...</description>
-<pubDate>Mon, 28 Dec 2026 09:01:48 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
-<title>The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island</title>
-<link>https://www.phoronix.com/news/Linux-7.5-DRM-Graphics</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-DRM-Graphics</guid>
-<description>The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...</description>
-<pubDate>Mon, 28 Dec 2026 08:24:40 -0500</pubDate>
-<source>Phoronix</source>
 </item>
 <item>
 <title>iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less</title>
@@ -428,14 +444,6 @@
 <guid isPermaLink="false">6b2f4f4af97c8500019975a5</guid>
 <description>Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro&apos;s fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.</description>
 <pubDate>Sat, 26 Dec 2026 12:28:00 +0530</pubDate>
-<source>It&apos;s FOSS</source>
-</item>
-<item>
-<title>From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</title>
-<link>https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026</link>
-<guid isPermaLink="false">6b2ba1aff97c85000198a951</guid>
-<description>What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.</description>
-<pubDate>Fri, 25 Dec 2026 14:42:00 +0530</pubDate>
 <source>It&apos;s FOSS</source>
 </item>
 <item>
@@ -596,14 +604,6 @@
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347450</guid>
 <description>The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out. Erich Eickmeyer left because of a ‘disagreement about code of conduct enforcement’, per Merlijn Sebrecht of the Ubuntu Community Council. While flavour leads do move on, sudden departures are rare. There’s usually forewarning and an orderly handover to a new team, including access to development accounts, domain names and social media profiles. Alas, that hasn’t happen here. Ubuntu Studio’s out-going lead instead took the website offline, a move Sebrechts branded as ‘irresponsible to the […] You&apos;re reading Ubuntu Studio’s lead quit – and took the website offline , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Sun, 13 Dec 2026 17:30:56 +0000</pubDate>
-<source>OMG Ubuntu</source>
-</item>
-<item>
-<title>A Linux to-do app that syncs with Google Tasks (if you want to)</title>
-<link>https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks</link>
-<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347347</guid>
-<description>GTasks is a GNOME app that puts your Google Tasks in a native desktop window, and it can keep local lists too if there are things you&apos;d rather not sync. You&apos;re reading A Linux to-do app that syncs with Google Tasks (if you want to) , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
-<pubDate>Sun, 13 Dec 2026 02:08:06 +0000</pubDate>
 <source>OMG Ubuntu</source>
 </item>
 </channel>
