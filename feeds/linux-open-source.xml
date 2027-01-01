@@ -4,8 +4,24 @@
 <title>BH Media Feeds - Linux &amp; Open Source</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Linux &amp; Open Source</description>
-<lastBuildDate>Thu, 31 Dec 2026 19:50:20 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:52:26 +0000</lastBuildDate>
 <atom:link href="feeds/linux-open-source.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops</title>
+<link>https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR</link>
+<guid isPermaLink="false">https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR</guid>
+<description>While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn&apos;t worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...</description>
+<pubDate>Thu, 31 Dec 2026 19:48:02 -0500</pubDate>
+<source>Phoronix</source>
+</item>
+<item>
+<title>Linux App Release Roundup (December 2026)</title>
+<link>https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-december-2026</link>
+<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=348010</guid>
+<description>The clock has just about run down on 2026, but before we all start writing the wrong year on things (no? just me?), there’s time to sweep up a few of December’s other Linux app updates. As ever, these roundups cover the software releases that didn’t get a dedicated post and over-engineered hero graphic. Plenty did: Mozilla Firefox 162 (resolving a 13-year old request), OpenShot 4.3 (GPU-accelerated video effects) and HandBrake 1.12 (Intel VP9). We also saw Fortnite become playable on Linux, officially, albeit in beta and with a supply drop of kernel-tweak caveats – still, one can’t shouldn’t look […] You&apos;re reading Linux App Release Roundup (December 2026) , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
+<pubDate>Thu, 31 Dec 2026 23:58:01 +0000</pubDate>
+<source>OMG Ubuntu</source>
+</item>
 <item>
 <title>Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</title>
 <link>https://www.phoronix.com/review/intel-arc-battlemage-linux-2026</link>
@@ -367,14 +383,6 @@
 <source>Phoronix</source>
 </item>
 <item>
-<title>Microsoft Engineer Nearly Halves Linux&apos;s SMP Init Time With 3 Lines Of Code</title>
-<link>https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft</link>
-<guid isPermaLink="false">https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft</guid>
-<description>A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...</description>
-<pubDate>Mon, 28 Dec 2026 08:05:59 -0500</pubDate>
-<source>Phoronix</source>
-</item>
-<item>
 <title>iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less</title>
 <link>https://feed.itsfoss.com/link/24361/17577948/iximiuz-labs-lifetime</link>
 <guid isPermaLink="false">6b3237b588e0f20001ef1104</guid>
@@ -596,14 +604,6 @@
 <guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347347</guid>
 <description>GTasks is a GNOME app that puts your Google Tasks in a native desktop window, and it can keep local lists too if there are things you&apos;d rather not sync. You&apos;re reading A Linux to-do app that syncs with Google Tasks (if you want to) , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
 <pubDate>Sun, 13 Dec 2026 02:08:06 +0000</pubDate>
-<source>OMG Ubuntu</source>
-</item>
-<item>
-<title>LibreOffice keeps breaking download and donation records</title>
-<link>https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records</link>
-<guid isPermaLink="false">https://www.omgubuntu.co.uk/?p=347370</guid>
-<description>Downloads and donations have seen record growth for LibreOffice, despite an increase in rival office suites. LibreOffice was downloaded close to 6 million times in November 2026, and the project received more than 22,000 donations – record numbers according to The Document Foundation (TDF), the non-profit that steers the suite’s development. ONLYOFFICE and Nextcloud’s Euro-Office (ONLYOFFICE with a false moustache and an EU lanyard) continue to make waves. And there’s a writhing clump of vibe-coded Microsoft Office clones, each splitting open to birth another before anyone’s had chance to use it. And late November saw Amazon launch an AI-infused online […] You&apos;re reading LibreOffice keeps breaking download and donation records , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.</description>
-<pubDate>Fri, 11 Dec 2026 17:27:48 +0000</pubDate>
 <source>OMG Ubuntu</source>
 </item>
 </channel>

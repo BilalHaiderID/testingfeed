@@ -4,8 +4,32 @@
 <title>BH Media Feeds - Cybersecurity</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Cybersecurity</description>
-<lastBuildDate>Thu, 31 Dec 2026 19:50:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:52:22 +0000</lastBuildDate>
 <atom:link href="feeds/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation</title>
+<link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</guid>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. &quot;</description>
+<pubDate>Fri, 01 Jan 2027 11:17:13 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+<link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</guid>
+<description>Some of the software showing up in this week&apos;s crime reports is stuff you&apos;d happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are</description>
+<pubDate>Fri, 01 Jan 2027 07:33:26 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
+<item>
+<title>Virginia declares state of emergency over escalating AI cyberattacks</title>
+<link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</guid>
+<description>Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]</description>
+<pubDate>Thu, 31 Dec 2026 15:56:54 -0500</pubDate>
+<source>BleepingComputer</source>
+</item>
 <item>
 <title>Anthropic confirms failed cyberattacks amid Google AI breach</title>
 <link>https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/</link>
@@ -252,14 +276,6 @@
 <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</guid>
 <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance&apos;s open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</description>
 <pubDate>Tue, 29 Dec 2026 14:17:32 -0500</pubDate>
-<source>BleepingComputer</source>
-</item>
-<item>
-<title>Wyoming declares state of emergency after flood of cyberattacks</title>
-<link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</guid>
-<description>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]</description>
-<pubDate>Tue, 29 Dec 2026 11:32:43 -0500</pubDate>
 <source>BleepingComputer</source>
 </item>
 <item>
@@ -548,22 +564,6 @@
 <guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
 <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone&apos;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the</description>
 <pubDate>Fri, 25 Dec 2026 12:23:34 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
-<description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&apos;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&apos;s marketplace signing key, researchers found, hours after that key and other CI</description>
-<pubDate>Fri, 25 Dec 2026 11:39:38 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
-<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
-<description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&apos;s anacron that&apos;s capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job</description>
-<pubDate>Fri, 25 Dec 2026 11:16:28 +0530</pubDate>
 <source>The Hacker News</source>
 </item>
 <item>
