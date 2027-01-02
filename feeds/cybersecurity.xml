@@ -4,8 +4,16 @@
 <title>BH Media Feeds - Cybersecurity</title>
 <link>https://github.com/</link>
 <description>Notifications curated by BH Media Feeds: Cybersecurity</description>
-<lastBuildDate>Fri, 01 Jan 2027 19:51:31 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:09:40 +0000</lastBuildDate>
 <atom:link href="feeds/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</title>
+<link>https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html</guid>
+<description>The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&apos;s Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it&apos;s based. Specifically, it leverages a working exploit for CVE-2026-132519 that was</description>
+<pubDate>Sat, 02 Jan 2027 07:22:58 +0530</pubDate>
+<source>The Hacker News</source>
+</item>
 <item>
 <title>New iOS exploit kit &quot;d0wnp0ur&quot; targets iPhones to steal session cookies</title>
 <link>https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/</link>
@@ -556,14 +564,6 @@
 <guid isPermaLink="false">https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</guid>
 <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance</description>
 <pubDate>Sat, 26 Dec 2026 03:40:54 +0530</pubDate>
-<source>The Hacker News</source>
-</item>
-<item>
-<title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-<link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
-<description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&apos;s network as attack infrastructure to target WordPress websites. &quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,&quot; Censys researchers Andrew Northern and</description>
-<pubDate>Fri, 25 Dec 2026 23:58:52 +0530</pubDate>
 <source>The Hacker News</source>
 </item>
 <item>
